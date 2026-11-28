@@ -1,83 +1,123 @@
 {
-  "generatedAt": "2026-11-28T10:20:12.398Z",
+  "generatedAt": "2026-11-28T18:19:25.584Z",
   "source": "Google News (India edition)",
   "headlineCount": 38,
   "headlines": [
-    "Thirupparankundram row: 'Deepathoon' lamp lighting likely at 5:00 p.m.; SC-appointed receivers climb hill",
-    "Delimitation Bill LIVE: INDIA bloc meets ahead of special Parliament session; DMK announces support for Centre's proposal",
-    "India's bottled-water crackdown widens as new Bisleri sample found with bacteria",
+    "Thirupparankundram Karthigai Deepam lit at ‘deepathoon’ in accordance with Supreme Court order",
+    "Delimitation Bill LIVE: 'The number 850 represents murder of democracy,' says Rahul; DMK announces support for Centre's proposal",
     "U.S. announces new 25% tariffs on India, second-highest in the 14 countries against which action has been taken",
-    "Congress reaches out to DMK, other Opposition parties to stall passage of delimitation Bill",
-    "Tamil Nadu may witness extended rainfall activity with fresh weather system in early December",
-    "'Mischievous PM-HM jodi is lying': Special session aimed at delimitation, not women's quota, says Congress",
-    "Terror Plot Foiled In Delhi-NCR: Suspected JeM Operative Arrested, Probe Points To ISI Links",
-    "India-US trade agreement nearing completion: Indian commerce minister",
-    "NCP-SP announces support to delimitation, Congress calls it ‘unfortunate’",
-    "At least six students killed in blast beside school in Afghanistan’s Kunar",
-    "Indian Man Shot In Peru Highway Ambush As Masked Gunmen Fire 30+ Rounds, Steal Gold Jewellery",
-    "Italy bans burqas, niqabs in schools; caps foreign students at 30% in classrooms",
-    "Russia-Ukraine War Highlights: Zelenskyy urges US pressure on Putin, questions Trump’s ‘my friend’ remark",
-    "High Court Rejects Tata Trusts Plea To Stall Crucial Tata Sons Board Meeting",
-    "OpenAI countersues Apple over trade secrets as AI race heats up",
-    "Inflation: How rising food prices are squeezing Indian households",
-    "Adani Group eyes airline investments months after ruling out airline entry",
-    "Today’s Wordle #1988 Hints, Clues And Answer For Saturday, November 28",
-    "Merci, Paris: my Wikimania 2026",
-    "iPhone security alert: Telegram founder Pavel Durov warns outdated iOS could expose user data",
-    "Reliance Digitals Black Friday Sale: Enjoy Up to 50% Off on Smartphones, Laptops, TVs, Home Appliances and More",
-    "Denis Villeneuve is ‘deeply disappointed’ about Avengers Doomsday clashing with his Dune Part Three, compares Marvel film to T Rex | Hollywood",
-    "'Friendship started very organically': Yami Gautam reveals how her love story with Aditya Dhar began; rec",
-    "Shah Rukh Khan says starring with much younger actresses made him want to embrace his age in King, now wants to be a cool 61-year-old hero | Bollywood"
+    "Delimitation debate: What the Justice Kurian Joseph Committee constituted by DMK said",
+    "Israel unity government talks stall: What happens now?",
+    "Kallakurichi TVK MLA Arul Vignesh arrested on charges of harassing IAS officer",
+    "India's bottled-water crackdown widens as new Bisleri sample found with bacteria",
+    "Haryana Gangster's Lover Led His Rivals To Him. He Escapes Firing By Minutes",
+    "Delimitation: TMC issues whip to all MPs amid party split",
+    "Denmark's foreign minister visits Bengaluru to strengthen technology ties, attract Indian talent",
+    "At least 10 students killed in blast beside school in Afghanistan’s Kunar",
+    "\"Found 17 Bodies\": Many Killed After Airstrike Hits Myanmar Wedding Venue",
+    "Will Taiwan vote to revive nuclear power – and why does that matter for AI?",
+    "Two visions of Spain collide as voters weigh PM Sanchez’s record",
+    "SEBI chief on APL Apollo-Tata Steel deal: ‘Need to examine RPT framework, safeguard minority shareholders’ interests’",
+    "Tata Sons files caveats after Bombay HC refuses relief to Tata trusts’ plea",
+    "India sees robust growth momentum, flags El Nino, West Asia risks",
+    "Black Friday: Sensex settles 1,000 pts lower, Nifty ends near 25,600; 5 key factors behind market crash",
+    "ChatGPT Best Model – Which One to Choose for Each Task",
+    "Today’s Wordle Hint, Answers for #1988 on Saturday, November 28, 2026",
+    "Last-Gen iPhone 17 Pro at ₹79,443: What the Flipkart Deal Needs",
+    "The Dermatologist Standard: A Proposed Framework for Evaluating Consumer Skin-Analysis Artificial Intelligence Models",
+    "Gunmaaster G9 Box Office Day 1: Scores Emraan Hashmi’s 2nd-Biggest Post-covid Opening!",
+    "Box Office: Ramayana Helps Ranbir Kapoor & Yash Enter The Elite 3000 Crore Club Alongside Ranveer Singh Post-covid!",
+    "SS Rajamouli sees Sridevi and Jaya Prada’s potential in ‘Aakasamlo Oka Tara’ actress Satvika Veeravalli;"
   ],
   "quiz": [
     {
-      "blanked": "Denis Villeneuve is ‘deeply disappointed’ about Avengers Doomsday clashing with his Dune Part Three, compares ______ film to T Rex | Hollywood",
-      "answer": "Marvel",
+      "blanked": "The Dermatologist ______ A Proposed Framework for Evaluating Consumer Skin-Analysis Artificial Intelligence Models",
+      "answer": "Standard",
       "options": [
-        "Marvel",
-        "Space",
-        "King",
-        "DMK"
+        "Champions",
+        "Nino",
+        "Standard",
+        "Opening"
       ]
     },
     {
-      "blanked": "Russia-Ukraine War Highlights: Zelenskyy urges US pressure on ______ questions Trump’s ‘my friend’ remark",
-      "answer": "Putin",
+      "blanked": "Gunmaaster G9 Box Office Day 1: Scores Emraan Hashmi’s 2nd-Biggest Post-covid ______",
+      "answer": "Opening",
       "options": [
-        "Best",
-        "Putin",
-        "March",
-        "Wordle"
-      ]
-    },
-    {
-      "blanked": "Determinants of ______ Rates on P2P Lending Platforms in India",
-      "answer": "Interest",
-      "options": [
-        "Durov",
-        "Putin",
-        "Paris",
+        "Opening",
+        "Gangsters",
+        "25%",
         "Interest"
       ]
     },
     {
-      "blanked": "Congress reaches out to DMK, other Opposition parties to stall passage of delimitation ______",
-      "answer": "Bill",
+      "blanked": "Today’s Wordle Hint, Answers for #1988 on Saturday, ______ 28, 2026",
+      "answer": "November",
       "options": [
-        "Rukh",
-        "Zelenskyy",
-        "Stuffed",
-        "Bill"
+        "Models",
+        "Task",
+        "Spain",
+        "November"
       ]
     },
     {
-      "blanked": "Today’s ______ #1988 Hints, Clues And Answer For Saturday, November 28",
-      "answer": "Wordle",
+      "blanked": "Delimitation debate: ______ the Justice Kurian Joseph Committee constituted by DMK said",
+      "answer": "What",
       "options": [
         "Wordle",
-        "Mornings",
-        "Laptops",
-        "Earths"
+        "Asia",
+        "Minutes",
+        "What"
+      ]
+    },
+    {
+      "blanked": "\"Found 17 Bodies\": Many Killed After Airstrike Hits ______ Wedding Venue",
+      "answer": "Myanmar",
+      "options": [
+        "Dermatologist",
+        "Beyond",
+        "Oka",
+        "Myanmar"
+      ]
+    },
+    {
+      "blanked": "Thirupparankundram Karthigai ______ lit at ‘deepathoon’ in accordance with Supreme Court order",
+      "answer": "Deepam",
+      "options": [
+        "Deepam",
+        "Ramayana",
+        "March",
+        "Karthigai"
+      ]
+    },
+    {
+      "blanked": "Israel unity government talks stall: ______ happens now?",
+      "answer": "What",
+      "options": [
+        "Wedding",
+        "What",
+        "LIVE",
+        "Hockey"
+      ]
+    },
+    {
+      "blanked": "Last-Gen iPhone 17 Pro at ₹79,443: What the ______ Deal Needs",
+      "answer": "Flipkart",
+      "options": [
+        "November",
+        "Rates",
+        "Trophy",
+        "Flipkart"
+      ]
+    },
+    {
+      "blanked": "India tour of New Zealand 2nd Test Day 2 Sairaj Bahutule rues lack of partnerships as ______ land on thin ice",
+      "answer": "India",
+      "options": [
+        "Bodies",
+        "Zealand",
+        "MLA",
+        "India"
       ]
     },
     {
@@ -85,69 +125,29 @@
       "answer": "Bisleri",
       "options": [
         "Bisleri",
-        "Antarctica",
-        "Rocchiccioli",
-        "Masked"
+        "Kunar",
+        "Rubella",
+        "LIVE"
       ]
     },
     {
-      "blanked": "Merci, ______ my Wikimania 2026",
-      "answer": "Paris",
+      "blanked": "1.5-Million-Year-Old Ice In Antarctica Could Unlock Earth's Climate ______",
+      "answer": "Past",
       "options": [
-        "Antarctica",
-        "Atopic",
-        "Paris",
-        "Board"
+        "Linked",
+        "Risk",
+        "Past",
+        "Joseph"
       ]
     },
     {
-      "blanked": "U.S. announces new 25% tariffs on ______ second-highest in the 14 countries against which action has been taken",
-      "answer": "India",
+      "blanked": "Delimitation: ______ issues whip to all MPs amid party split",
+      "answer": "TMC",
       "options": [
-        "Highway",
-        "Lending",
-        "Pavel",
-        "India"
-      ]
-    },
-    {
-      "blanked": "1.5-Million-Year-Old ______ In Antarctica Could Unlock Earth's Climate Past",
-      "answer": "Ice",
-      "options": [
-        "Unlock",
-        "Office",
-        "Ice",
-        "Rhythm"
-      ]
-    },
-    {
-      "blanked": "High Court Rejects Tata Trusts Plea To Stall ______ Tata Sons Board Meeting",
-      "answer": "Crucial",
-      "options": [
-        "Ice",
-        "Crucial",
-        "Wikimania",
-        "DMK"
-      ]
-    },
-    {
-      "blanked": "Columbus eliminates Miami, Messi from ______ playoffs with stoppage-time winner",
-      "answer": "MLS",
-      "options": [
-        "Man",
-        "MLS",
-        "Plea",
-        "Extend"
-      ]
-    },
-    {
-      "blanked": "Type 2 ______ Diseases Extend Beyond the Atopic March",
-      "answer": "Inflammatory",
-      "options": [
-        "Heres",
-        "Telegram",
-        "Astronaut",
-        "Inflammatory"
+        "Opening",
+        "TMC",
+        "Linked",
+        "TVK"
       ]
     }
   ]
