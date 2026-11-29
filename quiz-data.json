@@ -1,123 +1,133 @@
 {
-  "generatedAt": "2026-11-28T23:50:23.103Z",
+  "generatedAt": "2026-11-29T05:01:05.190Z",
   "source": "Google News (India edition)",
   "headlineCount": 38,
   "headlines": [
-    "Delimitation Bill highlights: 'The number 850 represents murder of democracy,' says Rahul; DMK announces support for Centre's proposal",
+    "Delimitation Bill Live: Rahul calls 850 seats ‘murder of democracy’, Shiv Sena UBT MPs to discuss Bill in Delhi",
+    "Iran used Starlink in attacks on U.S. forces: report",
+    "Thirupparankundram Karthigai Deepam lit at ‘deepathoon’ in accordance with Supreme Court order",
     "Israel unity government talks stall: What happens now?",
-    "India: Security forces deployed at Thiruparankundram ahead of Hindu lamp-lighting at disputed pillar",
-    "U.S. announces new 25% tariffs on India, second-highest in the 14 countries against which action has been taken",
+    "Video: Airport Damaged, Refinery On Fire As Magnitude 5 Earthquake Hits Los Angeles",
+    "Bloodbath at Rohtak hotel: How 'girlfriend' lured gangster into murder trap; 4 men shot dead",
+    "13 Dead As Speeding SUV On Way To Jharkhand Temple Rams Another Vehicle",
+    "NDTV Creators Manch 2026: How Ashutosh Rana Inspired Poet-Lyricist Aalok Shrivastav's Hindi Shiv Tandav",
     "Kallakurichi TVK MLA Arul Vignesh arrested on charges of harassing IAS officer",
-    "Spain elections: What a government with the far right, a first since Franco, could mean | HT Explainers",
-    "Delimitation debate: What the Justice Kurian Joseph Committee constituted by DMK said",
-    "Sonia Gandhi's name was included in voters' list before she became Indian citizen: Delhi Police tells Delhi court",
-    "India's bottled-water crackdown widens as new Bisleri sample found with bacteria",
-    "Supreme Court judge, poll chiefs in the panel poised to redraw every constituency’s boundaries | India News",
-    "Attack on Saudi Aramco's Jazan refinery kills worker, halts some operations",
-    "Israel Live Updates: Netanyahu willing to let Eisenkot serve first as PM in proposed unity government",
+    "Sharad Pawar plays his hand, once again, with delimitation support for BJP",
+    "Dozens reported killed in series of Myanmar air attacks",
+    "Saudi Arabia intercepts missiles as Houthis claim attacks on Riyadh airport, energy sites",
     "A warm-up vote in Taiwan",
-    "COP31 talks fail as EU, others reject any climate deal without language on a fossil fuel phase-out",
-    "Removal of Jensen Huang from Nvidia was potentially government-driven, says Binance’s CZ",
-    "SEBI chief on APL Apollo-Tata Steel deal: ‘Need to examine RPT framework, safeguard minority shareholders’ interests’",
+    "Sheikh Hasina's Planned Bangladesh Return Induces Fear, Unrest In Hometown",
     "India sees robust growth momentum, flags El Nino, West Asia risks",
-    "SEBI mulls separate pre-IPO exchange for companies planning to go public: Tuhin Kanta Pandey",
-    "Today’s NYT Wordle Hints, Answer and Help for Sunday, Nov. 29, #1989",
-    "OpenAI Rolls Out Private Inference to Win Enterprise Clients, but GPT-6.2 Billing Fix Speeds Users' Quota Depletion by 40%",
-    "The Dermatologist Standard: A Proposed Framework for Evaluating Consumer Skin-Analysis Artificial Intelligence Models",
-    "Telegram urges iPhone users to update iOS amid web hack warning",
-    "Gunmaaster G9 Box Office Day 1: Scores Emraan Hashmi’s 2nd-Biggest Post-covid Opening!",
-    "Ramayana Part 1 Box Office Collection Day 23: Ranbir Kapoor film crosses Rs 1,800 cr; sets $30 mn North America record",
-    "Is Bigg Boss 20 Turning Into Lovepreet Gill's Character Assassination as ScoutOP's Latest Remarks Raise Questions?"
+    "India’s November market surge comes with big dose of caution from options traders",
+    "Wall Street's Most Feared Investor Lost $23 Billion. The Mistake Is One Retail Investors Make Too",
+    "Gold price forecast: Analyst spots a major bottom after 104-day cycle, sees prices hitting $10,000 by 2030",
+    "Wordle today: The answer and hints for November 28, 2026",
+    "Determinants of Interest Rates on P2P Lending Platforms in India",
+    "Merci, Paris: my Wikimania 2026",
+    "In 1859, a solar storm made telegraph machines spark and catch fire; some operators discovered they could",
+    "Box Office: Ramayana Helps Ranbir Kapoor & Yash Enter The Elite 3000 Crore Club Alongside Ranveer Singh Post-covid!",
+    "Yeh Prem Mol Liya Box Office Day 1: 2nd Biggest Opening Of Sooraj Barjatya, 4th For Sharvari, 10th For Ayushmann Khurrana’s Career!",
+    "Gunmaaster G9 Box Office Day 1: Scores Emraan Hashmi’s 2nd-Biggest Post-covid Opening!"
   ],
   "quiz": [
     {
-      "blanked": "Delimitation debate: ______ the Justice Kurian Joseph Committee constituted by DMK said",
-      "answer": "What",
+      "blanked": "Saudi Arabia intercepts missiles as ______ claim attacks on Riyadh airport, energy sites",
+      "answer": "Houthis",
       "options": [
-        "Nvidia",
-        "Tuhin",
-        "What",
-        "Bigg"
+        "Survivor",
+        "Damaged",
+        "Houthis",
+        "Prem"
+      ]
+    },
+    {
+      "blanked": "Man United at risk of going bottom of ______ League after 4-0 Brentford loss",
+      "answer": "Premier",
+      "options": [
+        "Miss",
+        "Stats",
+        "Likely",
+        "Premier"
+      ]
+    },
+    {
+      "blanked": "Gunmaaster G9 Box Office Day 1: Scores Emraan Hashmi’s 2nd-Biggest ______ Opening!",
+      "answer": "Post-covid",
+      "options": [
+        "Post-covid",
+        "Diseases",
+        "Survivor",
+        "Asian"
+      ]
+    },
+    {
+      "blanked": "Prasidh comes in as concussion sub for Akash Deep in ______",
+      "answer": "Christchurch",
+      "options": [
+        "Christchurch",
+        "Hits",
+        "Khurranas",
+        "Lost"
+      ]
+    },
+    {
+      "blanked": "Sheikh ______ Planned Bangladesh Return Induces Fear, Unrest In Hometown",
+      "answer": "Hasinas",
+      "options": [
+        "Unrest",
+        "SUV",
+        "Brentford",
+        "Hasinas"
       ]
     },
     {
       "blanked": "Kallakurichi TVK MLA ______ Vignesh arrested on charges of harassing IAS officer",
       "answer": "Arul",
       "options": [
-        "Answer",
-        "Turning",
+        "Deep",
+        "Ranveer",
         "Arul",
-        "Emraan"
+        "Rana"
       ]
     },
     {
-      "blanked": "Is Bigg ______ 20 Turning Into Lovepreet Gill's Character Assassination as ScoutOP's Latest Remarks Raise Questions?",
-      "answer": "Boss",
+      "blanked": "A warm-up vote in ______",
+      "answer": "Taiwan",
       "options": [
-        "Apollo-Tata",
-        "Gandhis",
-        "Could",
-        "Boss"
+        "Taiwan",
+        "Creators",
+        "Dead",
+        "Platforms"
       ]
     },
     {
-      "blanked": "Delimitation ______ highlights: 'The number 850 represents murder of democracy,' says Rahul; DMK announces support for Centre's proposal",
-      "answer": "Bill",
+      "blanked": "Dozens reported killed in series of ______ air attacks",
+      "answer": "Myanmar",
       "options": [
-        "Gills",
-        "Earths",
-        "Bill",
-        "Joseph"
+        "Series",
+        "Myanmar",
+        "Barjatya",
+        "United"
       ]
     },
     {
-      "blanked": "Gunmaaster G9 Box Office Day 1: Scores Emraan Hashmi’s 2nd-Biggest Post-covid ______",
-      "answer": "Opening",
+      "blanked": "NDTV Creators Manch 2026: How Ashutosh Rana Inspired Poet-Lyricist ______ Shrivastav's Hindi Shiv Tandav",
+      "answer": "Aalok",
       "options": [
-        "Likely",
-        "Collection",
-        "Opening",
-        "Speeds"
+        "Sooraj",
+        "Another",
+        "IAS",
+        "Aalok"
       ]
     },
     {
-      "blanked": "'If you are not afraid...': Diljit ______ thanks fans after bomb threat",
-      "answer": "Dosanjh",
+      "blanked": "Live Cricket ______ Schedule, Latest News, Stats & Videos",
+      "answer": "Score",
       "options": [
-        "Dosanjh",
-        "NYT",
-        "Consumer",
-        "Bill"
-      ]
-    },
-    {
-      "blanked": "SEBI mulls separate pre-IPO exchange for companies planning to go public: ______ Kanta Pandey",
-      "answer": "Tuhin",
-      "options": [
-        "Target",
-        "Centres",
-        "Steel",
-        "Tuhin"
-      ]
-    },
-    {
-      "blanked": "Ramayana Part 1 ______ Office Collection Day 23: Ranbir Kapoor film crosses Rs 1,800 cr; sets $30 mn North America record",
-      "answer": "Box",
-      "options": [
-        "Target",
-        "North",
-        "Box",
-        "Annamalai"
-      ]
-    },
-    {
-      "blanked": "What Astronauts Ate This Thanksgiving On The ______ Space Station",
-      "answer": "International",
-      "options": [
-        "Updates",
-        "Scores",
-        "International",
-        "Jensen"
+        "Crewmates",
+        "Day",
+        "Arul",
+        "Score"
       ]
     },
     {
@@ -125,29 +135,19 @@
       "answer": "Alzheimers",
       "options": [
         "Alzheimers",
-        "NYT",
-        "Surprise",
-        "Win"
+        "Most",
+        "Shrivastavs",
+        "1859"
       ]
     },
     {
-      "blanked": "India tour of New Zealand 2nd Test Day 2 Sairaj ______ rues lack of partnerships as India land on thin ice",
-      "answer": "Bahutule",
+      "blanked": "In ______ a solar storm made telegraph machines spark and catch fire; some operators discovered they could",
+      "answer": "1859",
       "options": [
-        "Bahutule",
-        "Elimination",
-        "Huang",
-        "Asia"
-      ]
-    },
-    {
-      "blanked": "Sonia Gandhi's name was included in voters' list before she became Indian citizen: Delhi ______ tells Delhi court",
-      "answer": "Police",
-      "options": [
-        "1800",
-        "Office",
-        "Assassination",
-        "Police"
+        "Taiwan",
+        "Stats",
+        "Box",
+        "1859"
       ]
     }
   ]
