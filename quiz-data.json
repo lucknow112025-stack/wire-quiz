@@ -1,153 +1,153 @@
 {
-  "generatedAt": "2026-12-02T17:50:07.577Z",
+  "generatedAt": "2026-12-03T19:12:26.244Z",
   "source": "Google News (India edition)",
   "headlineCount": 38,
   "headlines": [
-    "Delimitation Bills : How Supreme Court's Passivity On Defection Issues Became Consequential",
-    "Special Parliament session on delimitation LIVE: We have arrived at a pivotal moment for women's empowerment, says PM Modi in Rajya Sabha",
-    "NCP(SP) hit by more resignations over support for delimitation bills",
-    "Got no respect from Congress: Pappu Yadav after voting against Delimitation Bill",
-    "DMK MP Kanimozhi's Delhi Residence Defaced, \"Traitor\" Written On Gate",
-    "Eisenkot seals coalition deal with Netanyahu's rivals to form unity govt in Israel",
-    "230 Warships, 500 Aircraft: Indian Navy's Big Expansion Plan Amid China Challenge",
-    "Delimitation : Why Justice Kurian Joseph Committee Recommended 100-Year Freeze On Lok Sabha Seats",
-    "Neha Bora announces protest march from Ramlila Maidan to Parliament against delimitation, SIR",
-    "Vote for delimitation Bill is not to settle scores with Congress: Stalin",
-    "Russia pounds Ukraine with waves of drones, kills at least 17",
-    "Jensen Huang says Nvidia chips were diverted to China, reversing denials",
-    "UKMTO: LNG tanker struck by unknown projectile while on outbound transit of the Strait of Hormuz",
-    "Russia Helping Iran Build Missiles That Could Put US, Europe In Range: Report",
-    "Warren Buffet: World loses its ‘Oracle of Omaha’",
-    "Why are Sensex, Nifty 50 falling today? 3 key triggers behind D-Street sell-off |Titan, TCS among top laggards",
-    "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
-    "WhatsApp resists India's SIM card rule for messaging apps in latest regulatory spat",
-    "Why Apple’s Latest Accessibility Film “All Day Long” Matters For Disabled Parents",
-    "Strava data reveals 41% of ‘Boomers’ want better core strength – achieve it in 6 simple moves",
-    "IKEA’s latest Bluetooth speaker doubles as a piece of art",
-    "Samsung Galaxy S27 Colors Leak: Black, White, Blue and Light Pink Tipped for Base Model",
-    "Ramayana Box Office: Becomes 3rd Highest-Grossing Film In Karnataka, Beats Kgf Chapter 2",
-    "Mithun Chakraborty, Padmini Kolhapure, Poonam Dhillon Relive The 80s On Kapil Sharma's Show",
-    "Ektaa Kapoor Announces The Dirty Picture 2, Inspired By Zeenat Aman's Life"
+    "Delimitation Bill: Modi, Shah hijacked democracy, says Rahul",
+    "India's parliament approves bills to expand legislatures, redraw electoral map",
+    "Why did the DMK change its stand on Delimitation Bill? | Explained",
+    "Sonia, Rahul dialled Lalu, Tejashwi to secure RJD support against Delimitation Bills over reports of potential cross-voting",
+    "Jensen Huang gets grilled by the Senate as Congress ramps up the pressure on Nvidia — live updates",
+    "Special Session of Parliament: Rajya Sabha debate on Delimitation Bills on December 3, 2026",
+    "'Will bow my head': PM Modi to visit Lord Murugan's abode after deepam row",
+    "'UP Will Remain Undivided Till 2051': Amit Shah Makes It Clear During Delimitation Debate",
+    "PM Modi Tears Into Congress, Samajwadi In Big UP Pitch After Delimitation Victory",
+    "Election Commission denies RTI request for records of 14 disagreements by two election commissioners",
+    "Trump Defends Hegseth With \"Bad Ass\" Praise, Denies Plans To Replace Him",
+    "As Rubio warns Ukraine war could spread, how could NATO be drawn in?",
+    "Eisenkot's path to ousting Netanyahu narrows as coalition ally sets new demand",
+    "'Deliberate, brazen, vile': German embassy hit in Russian hellfire on Kyiv",
+    "Tata Sons creates a taskforce to list in the second half of 2027",
+    "Stock Market Close: Sensex falls for 3rd day, down 263 pts; Nifty ends at 25,649; banks top laggard",
+    "End of Bitcoin? AI crypto panic leads to sharp Bitcoin fall",
+    "Crypto prices sink as US tech companies sound quantum-security alarm",
+    "Meta Weighs a Phone as Muse AI Pulls Shelved Hardware Off the Shelf",
+    "Apple faces iPhone Duo screen and repair parts shortages, says Gurman - GSMArena.com news",
+    "Google tried to wall off its coding agent, Antigravity. Developers had other plans.",
+    "Leak says Galaxy S27 Pro and Ultra will get different Privacy Displays",
+    "Salman Khan’s 'Maatrubhumi' Postponed From December 4 Release; Premiere Cancelled: Reports",
+    "Yeh Prem Mol Liya box office collection day 6: Ayushmann Khurrana, Sharvari's film shows no growth midweek, struggles to cross ₹ 20 crore | Bollywood",
+    "'Ramayana: Rise of a Legend' box office collection day 28: Ranbir Kapoor, Yash's film earns Rs 5.05 cr; m"
   ],
   "quiz": [
     {
-      "blanked": "UKMTO: LNG tanker struck by unknown projectile while on outbound transit of the Strait of ______",
-      "answer": "Hormuz",
+      "blanked": "FIDE World Championship 2026 Game 8: Sindarov Holds ______ Draw, Pressure Builds As Gukesh Trails",
+      "answer": "Quick",
       "options": [
+        "Quick",
+        "Premiere",
+        "Hardware",
+        "IOA"
+      ]
+    },
+    {
+      "blanked": "As Rubio warns Ukraine war could spread, how could ______ be drawn in?",
+      "answer": "NATO",
+      "options": [
+        "Nvidia",
+        "NATO",
+        "Narang",
+        "Muse"
+      ]
+    },
+    {
+      "blanked": "Where to spot Geminid meteor shower in the ______",
+      "answer": "West",
+      "options": [
+        "Postponed",
+        "West",
+        "During",
+        "Builds"
+      ]
+    },
+    {
+      "blanked": "East African Orogen Study: Gondwana ______",
+      "answer": "Supermountain",
+      "options": [
+        "Lord",
+        "Auction",
         "Game",
-        "Maidan",
-        "Hormuz",
-        "How"
+        "Supermountain"
       ]
     },
     {
-      "blanked": "IKEA’s latest ______ speaker doubles as a piece of art",
-      "answer": "Bluetooth",
+      "blanked": "Jensen Huang gets grilled by the Senate as Congress ramps up the pressure on ______ — live updates",
+      "answer": "Nvidia",
       "options": [
-        "England",
-        "Bluetooth",
-        "19902023",
-        "Israel"
+        "Liya",
+        "Nvidia",
+        "Ukraine",
+        "Kyiv"
       ]
     },
     {
-      "blanked": "Why Apple’s Latest Accessibility Film “All Day ______ Matters For Disabled Parents",
-      "answer": "Long",
+      "blanked": "Tata Sons creates a taskforce to list in the second half of ______",
+      "answer": "2027",
       "options": [
-        "Long",
-        "Nifty",
-        "Justice",
-        "Kapil"
+        "Bansode",
+        "2027",
+        "AIDS",
+        "Shah"
       ]
     },
     {
-      "blanked": "James Webb telescope reveals new star formation in galaxy ______ mn light years away",
-      "answer": "500",
+      "blanked": "Apple faces iPhone ______ screen and repair parts shortages, says Gurman - GSMArena.com news",
+      "answer": "Duo",
       "options": [
-        "Canberra",
-        "500",
-        "Netanyahus",
-        "Plan"
+        "Ukraine",
+        "Mangala",
+        "Duo",
+        "Clear"
       ]
     },
     {
-      "blanked": "Obesity Treatments Differ in Cardiovascular ______",
-      "answer": "Benefits",
+      "blanked": "End of ______ AI crypto panic leads to sharp Bitcoin fall",
+      "answer": "Bitcoin",
       "options": [
-        "Israel",
-        "Super",
-        "Canberra",
-        "Benefits"
+        "Lalu",
+        "Privacy",
+        "Bad",
+        "Bitcoin"
       ]
     },
     {
-      "blanked": "Why are Sensex, Nifty 50 falling today? 3 key triggers behind D-Street sell-off |Titan, ______ among top laggards",
-      "answer": "TCS",
+      "blanked": "Tobacco plants engineered to produce cancer drug ______ in biosynthetic tour de force",
+      "answer": "Taxol",
       "options": [
-        "Could",
-        "Blue",
-        "TCS",
-        "Kurian"
+        "Shelf",
+        "Day",
+        "Sindarov",
+        "Taxol"
       ]
     },
     {
-      "blanked": "Geminid meteor shower and a Super ______ Moon: Astronomical events for December",
-      "answer": "Cold",
+      "blanked": "PM Modi Tears Into Congress, ______ In Big UP Pitch After Delimitation Victory",
+      "answer": "Samajwadi",
       "options": [
-        "News",
-        "Indias",
-        "Disabled",
-        "Cold"
+        "Session",
+        "Samajwadi",
+        "Prem",
+        "During"
       ]
     },
     {
-      "blanked": "5th T20I (N), England tour of Australia at Canberra, Dec 2 ______",
-      "answer": "2026",
+      "blanked": "Eisenkot's path to ousting ______ narrows as coalition ally sets new demand",
+      "answer": "Netanyahu",
       "options": [
-        "Tipped",
-        "Office",
-        "2026",
-        "Accessibility"
+        "Khurrana",
+        "Netanyahu",
+        "Yashs",
+        "Kyiv"
       ]
     },
     {
-      "blanked": "Jensen ______ says Nvidia chips were diverted to China, reversing denials",
-      "answer": "Huang",
+      "blanked": "TATA IPL 2027 Player Auction ______ Announced",
+      "answer": "List",
       "options": [
-        "Huang",
-        "Wins",
-        "Box",
-        "Missiles"
-      ]
-    },
-    {
-      "blanked": "Special ______ session on delimitation LIVE: We have arrived at a pivotal moment for women's empowerment, says PM Modi in Rajya Sabha",
-      "answer": "Parliament",
-      "options": [
-        "Huang",
-        "Parliament",
-        "Issues",
-        "Highest-Grossing"
-      ]
-    },
-    {
-      "blanked": "Ramayana Box Office: Becomes 3rd Highest-Grossing Film In Karnataka, Beats Kgf ______ 2",
-      "answer": "Chapter",
-      "options": [
-        "Chapter",
-        "Wins",
-        "Global",
-        "Accenture"
-      ]
-    },
-    {
-      "blanked": "Ambani’s ______ takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
-      "answer": "Jio",
-      "options": [
-        "Beats",
-        "Canberra",
-        "Freeze",
-        "Jio"
+        "List",
+        "Nvidia",
+        "5.05",
+        "Galaxy"
       ]
     }
   ]
