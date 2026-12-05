@@ -1,153 +1,153 @@
 {
-  "generatedAt": "2026-12-04T18:37:48.771Z",
+  "generatedAt": "2026-12-05T01:22:30.244Z",
   "source": "Google News (India edition)",
   "headlineCount": 38,
   "headlines": [
+    "BREAKING| Supreme Court Constitutes 5-Judge Constitution Bench To Hear Challenge To Election Commission...",
     "Why Captain Amarinder Singh’s return may be game changer for Congress in Punjab polls",
-    "Eisenkot’s party insists Netanyahu must go as Israeli PM offers concessions",
-    "Emergency at Russia's main nuclear research centre leaves five dead",
-    "'Betrayed voters': Mamata apologises over MPs cross-voting for delimitation, vows action against Kirti Az",
-    "Trinamool Rebel Ritabrata Banerjee To Be Bengal Opposition Leader In Setback To Mamata Camp",
     "India's parliament approves bills to expand legislatures, redraw electoral map",
-    "PM Modi bows to ‘Matri Shakti’ at Tirupati rally, says women’s reservation a historic feat- top quotes",
-    "Parliament to reconvene for winter session from December 21-30 | India News",
-    "UP: Train splits into two after coupling snag, passengers safe",
-    "'Something Seems Fishy': Congress To Probe Maharashtra MP Prashant Padole's Absence During Delimitation Vot",
-    "Renewable energy is still growing globally, despite collapse of UN climate talks",
-    "US-Iran War LIVE: Pakistan invites Iran and US for talks in Islamabad, offers mediation",
-    "\"Lost His Way\": Ex-Pentagon Aide Reportedly Urged Pete Hegseth to Step Down",
-    "Grenade attack injures Lebanese soldiers amid Hezbollah protests",
-    "Stock Market Highlights, Dec 4: Sensex ends 429 pts higher at 83,796; Nifty closes near 25,700 as RBI hikes repo rate; HCL Tech, Kotak Bank top gainers",
-    "Indian stocks rise, bonds fall as RBI intensifies inflation fight with jumbo hike",
+    "India news: Rajya Sabha approves delimitation bill after fiery debate",
+    "RBI raises repo rate by 50 basis points to 6% to contain rising inflation",
+    "Mahua Moitra recounts the hour before Kirti Azad voted with the BJP",
+    "President Prorogues Lok Sabha, Rajya Sabha After Delimitation Bill Passage",
+    "INDIA bloc ‘indefinitely’ postpones Bhopal rally amid rift over cross-voting by 10 MPs | India News",
+    "Shoot-at-sight for Bangladesh border: Assam Accord panel recommends to government",
+    "'Building new partnership for new era': Canada PM Carney on PM Modi's visit on December 11-12",
+    "US F-16 Goes Down Near Strait Of Hormuz, Trump Says Pilot \"In Great Shape\"",
+    "Militants attack Barrick Mining's Reko Diq project in Pakistan's Balochistan, take foreign nationals host",
+    "France & UK planning nuclear war with Russia: Kremlin",
+    "Emergency at Russia's main nuclear research centre leaves five dead",
     "India's SpiceJet to halt scheduled flights for six days amid cash crunch",
-    "US job market shrinks as economy loses 6,000 jobs",
-    "Google AI Ultra users report 40% quota cut after Dec. 1 reset",
-    "Strange Timez: this Gorillaz-themed cassette boombox has a CB mic for singing over the top - What Hi-Fi?",
-    "Microsoft Confirms Old Disc-Burning Driver Can Brick Windows 11 Boot",
-    "Croma's Everything Apple sale brings iPhone 18 Pro down to Rs 1,05,642 and MacBook Air M5 to Rs 94,872",
+    "Nvidia delays quarterly filing as board probes CEO Huang, export-control practices",
+    "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
+    "US job market shrinks unexpectedly as economy loses 6,000 jobs in November",
+    "Minecraft Deep Freeze Update Release Date Announced",
+    "Galaxy S27 Ultra gets price hike in leaked prices, while the Pro looks pointless",
+    "Google's new Pillowfort tool lets you build 3D games with AI",
+    "Today’s NYT Wordle Hints, Answer and Help for Friday, Dec. 4, #1994",
     "Maatrubhumi Box Office Collection Day 1 early report: Salman Khan film trails Shraddha’s Eetha",
-    "Ramayana Worldwide Box Office Day 29: Makes History As First Indian Film To Enter 1900 Crore Club In Its First Phase Of Release!",
-    "Chris Hemsworth Rushed at ‘Avengers: Doomsday’ Event, Allegedly By Same Serial Crasher Who Grabbed Ariana Grande (Video)"
+    "Eetha Box Office Day 1 (Early Trends): Did Shraddha Kapoor Surpass Opening Day Collection Of Stree, Opening Better Than Maatrubhumi?",
+    "Ramayana Worldwide Box Office Day 29: Makes History As First Indian Film To Enter 1900 Crore Club In Its First Phase Of Release!"
   ],
   "quiz": [
     {
-      "blanked": "Trinamool Rebel Ritabrata ______ To Be Bengal Opposition Leader In Setback To Mamata Camp",
-      "answer": "Banerjee",
+      "blanked": "AI Model ______ Pulmonary Fibrosis Severity",
+      "answer": "Predicts",
       "options": [
-        "Israeli",
-        "Allegedly",
-        "Salman",
-        "Banerjee"
-      ]
-    },
-    {
-      "blanked": "Grenade attack injures ______ soldiers amid Hezbollah protests",
-      "answer": "Lebanese",
-      "options": [
-        "Explained",
-        "Club",
-        "Pipeline",
-        "Lebanese"
-      ]
-    },
-    {
-      "blanked": "IPL ______ auction players list",
-      "answer": "2027",
-      "options": [
-        "2027",
-        "Earth",
-        "Down",
-        "Vot"
-      ]
-    },
-    {
-      "blanked": "India squad for ______ Lanka T20 2026 series - full cricket team",
-      "answer": "Sri",
-      "options": [
-        "Sri",
-        "Brick",
-        "Down",
-        "Step"
-      ]
-    },
-    {
-      "blanked": "Tobacco plants engineered to produce cancer drug ______ in biosynthetic tour de force",
-      "answer": "Taxol",
-      "options": [
-        "Aide",
+        "Predictions",
         "Predicts",
-        "Reportedly",
-        "Taxol"
+        "Wordle",
+        "Lok"
       ]
     },
     {
-      "blanked": "'Something Seems Fishy': Congress To Probe Maharashtra MP Prashant Padole's Absence ______ Delimitation Vot",
-      "answer": "During",
+      "blanked": "Maatrubhumi Box Office Collection Day 1 early report: Salman ______ film trails Shraddha’s Eetha",
+      "answer": "Khan",
       "options": [
-        "During",
-        "Office",
-        "Lights",
+        "Khan",
+        "Clinch",
+        "Surpass",
+        "Court"
+      ]
+    },
+    {
+      "blanked": "Dengue infections have risen 13-fold worldwide since 1990: ______",
+      "answer": "Study",
+      "options": [
+        "Minings",
+        "Study",
+        "Court",
+        "SpiceJet"
+      ]
+    },
+    {
+      "blanked": "Emergency at ______ main nuclear research centre leaves five dead",
+      "answer": "Russias",
+      "options": [
+        "Russias",
+        "Film",
+        "Study",
         "Illuminating"
       ]
     },
     {
-      "blanked": "Croma's Everything ______ sale brings iPhone 18 Pro down to Rs 1,05,642 and MacBook Air M5 to Rs 94,872",
-      "answer": "Apple",
+      "blanked": "Fully In-House Pipeline for ______ Nanofocusing Mirrors at NSLS-II | Newswise",
+      "answer": "X-ray",
       "options": [
-        "Eetha",
-        "Hezbollah",
-        "Apple",
-        "Critics"
+        "Prorogues",
+        "Announced",
+        "X-ray",
+        "Stats"
       ]
     },
     {
-      "blanked": "AI Model Predicts Pulmonary Fibrosis ______",
-      "answer": "Severity",
+      "blanked": "US job market shrinks unexpectedly as economy loses ______ jobs in November",
+      "answer": "6000",
       "options": [
-        "Critics",
-        "Baroda",
-        "Complete",
-        "Severity"
+        "Supreme",
+        "Great",
+        "Low",
+        "6000"
       ]
     },
     {
-      "blanked": "2027 Critics Choice Awards: ______ list of nominations",
-      "answer": "Complete",
+      "blanked": "Google's new ______ tool lets you build 3D games with AI",
+      "answer": "Pillowfort",
       "options": [
-        "Complete",
-        "History",
-        "World",
-        "Shraddhas"
+        "Pillowfort",
+        "Salman",
+        "Khan",
+        "Perijove"
       ]
     },
     {
-      "blanked": "Parliament to reconvene for winter session from December 21-30 | ______ News",
-      "answer": "India",
+      "blanked": "What is PJ.2.1, or ‘Perijove’, the new Covid-19 variant? | ______",
+      "answer": "Explained",
       "options": [
-        "India",
-        "MPs",
-        "Model",
-        "Prashant"
+        "Box",
+        "Explained",
+        "Crashes",
+        "Early"
       ]
     },
     {
-      "blanked": "Eisenkot’s party insists ______ must go as Israeli PM offers concessions",
-      "answer": "Netanyahu",
+      "blanked": "Sindarov Misses Chance To Almost Clinch Match After Gukesh Goes ______ In Game 9",
+      "answer": "All-Out",
       "options": [
-        "Boot",
-        "Rushed",
-        "Netanyahu",
-        "Confirms"
+        "Collection",
+        "All-Out",
+        "Canada",
+        "History"
       ]
     },
     {
-      "blanked": "'Betrayed voters': ______ apologises over MPs cross-voting for delimitation, vows action against Kirti Az",
-      "answer": "Mamata",
+      "blanked": "US F-16 Goes Down Near Strait Of Hormuz, Trump Says ______ \"In Great Shape\"",
+      "answer": "Pilot",
       "options": [
-        "LIVE",
-        "Shakti",
-        "Pete",
-        "Mamata"
+        "Crore",
+        "Early",
+        "Pilot",
+        "Crypto"
+      ]
+    },
+    {
+      "blanked": "President Prorogues Lok Sabha, Rajya Sabha After ______ Bill Passage",
+      "answer": "Delimitation",
+      "options": [
+        "Rajya",
+        "Delimitation",
+        "Taxol",
+        "Cricket"
+      ]
+    },
+    {
+      "blanked": "Shoot-at-sight for Bangladesh border: ______ Accord panel recommends to government",
+      "answer": "Assam",
+      "options": [
+        "Assam",
+        "BJP",
+        "Pulmonary",
+        "Collection"
       ]
     }
   ]
