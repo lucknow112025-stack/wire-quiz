@@ -1,153 +1,153 @@
 {
-  "generatedAt": "2026-12-06T16:47:48.858Z",
+  "generatedAt": "2026-12-06T23:01:32.426Z",
   "source": "Google News (India edition)",
   "headlineCount": 38,
   "headlines": [
-    "PM Modi Showers Flowers From Helicopter On Madurai Hill Pillar Where Deepam Was Lit",
-    "Congress ends BJP's two-term rule in Leh hill council, independents lead in LAHDC Kargil",
+    "Israel's Eisenkot announces new government, set to unseat Netanyahu",
+    "Congress wins big in Ladakh hill council and municipal committee polls",
+    "PM Modi To Visit Madurai Temple Today, Opposition Questions Timing",
     "Pakistan: Militants storm mining project and take foreign hostages",
-    "Israeli strike kills Hamas’ military chief Nafez Sabih in Gaza",
-    "India news: Dozens dead in Odisha after consuming illicit alcohol",
-    "Will future disqualification nullify the Delimitation Bill? | Explained",
-    "'India First': PM Modi joins 2026 yearend Wrapped trend, highlights 2026 milestones from GDP growth to wo",
-    "Delimitation bill's next step: 14 states must ratify it before it reaches President",
-    "Politics is not management, Rahul Gandhi counters criticism after BJP scores in delimitation vote",
-    "I.N.D.I.A. bloc sidelines NCP(SP), RJD from opposition strategy for upcoming winter session of Parliament",
-    "Who Was Nidal Hasan, Ex-US Major Executed By Firing Squad For Killing 13 Troops",
-    "Saudi-led coalition launches response as Houthis threaten Riyadh",
-    "Iran to lose all oil revenue by end of year, says CIA chief John Ratcliffe",
-    "Race to replace Netanyahu: Eisenkot faces Sunday night deadline to form Israel government",
-    "SpiceJet Crisis: Rs 1,843 Crore Loss, Grounded Planes, And A Fight To Survive",
-    "Kaku Nakhate, former Bank of America India chief, dies; Kiran Mazumdar-Shaw expresses grief",
-    "Unreleased OpenAI, Anthropic AI models uncover weaknesses in encryption systems, raising security concern",
-    "Stock market trading hours change from Monday: What equity and F&O traders need to know",
-    "Android 18 Beta 1 for Pixel – what's new and how to install",
+    "Tenth Schedule offers parties 15 days to forgive cross-voting legislators",
+    "Saudi Arabia's iconic skyscraper hit by Houthi drone, video shows aftermath",
+    "Bengaluru Spent Rs 6,028 Crore In 3 Years, But Pothole Menace Continues",
+    "Telangana Eyes Big Investment Push At 3-Day Global Summit Starting Dec 7",
+    "Ahead of Modi’s four-nation mega tour, Foreign Secretary to brief House panel",
+    "Rohini ‘hurt’, RJD notice to Misha: Lalu Yadav family feud deepens amid cross-voting row | India News",
+    "Lebanon’s Aoun urges calm after days of pro-Hezbollah protests",
+    "US F-16 downed by friendly fire? Military probes crash near Strait of Hormuz",
+    "Democrat Chuck Schumer To Retire In 2028, Ending 50 Years In Politics",
+    "Thousands gather on Sydney's Bondi Beach for anniversary of deadly attack",
+    "SpiceJet auditor flags four major accounting irregularities in FY26 results",
+    "Meta says Australia social media ban hit 1.5 million teen accounts in first year",
+    "Warren Buffett buried in small ceremony, public tribute at next year’s Berkshire Hathaway annual meeting | Hindustan Times",
+    "RBI hikes repo rate by 50 bps to 6%: What it means for your loans, EMIs and savings | Explained",
     "Year-End Flagship Rush: iQOO 16, OnePlus Turbo 7, And Vivo S70 Lead December Launches",
-    "Xiaomi 18 Pro Could Arrive Soon, Colour Variants Teased Ahead Of Launch; Check Expected India Price",
-    "Minecraft Deep Freeze to be out this month: Release date, features",
-    "Eetha box office collection day 3 (updated live): Shraddha Kapoor's film packs a solid first weekend, collects over ₹28 crore | Bollywood",
-    "Bigg Boss Bangla Season 3 Winner LIVE Updates: Srijla Guha gets eliminated; Monami Ghosh, Rajveer Dey, Durnibar Saha among top 5",
-    "Diljit Dosanjh shocked to see female fan turn up at his Lucknow concert as a bride hours before her pheras, dances with her. Watch | Hindustan Times"
+    "Samsung Galaxy S27 Ultra leaks point to a 3,000-nits display and virtual 3x zoom",
+    "Ansal Nazar Profile - Cricket Player Kuwait | Stats, Records, Video",
+    "Minecraft Deep Freeze Update Set for December 8 Release",
+    "Salman Khan’s Maatrubhumi Opening Signals a Box Office Shift - Dadasaheb Phalke International Film Festival | DPIFF",
+    "Bigg Boss 20: Uditi Singh gets evicted from the reality show; Arishfa Khan gets emotional",
+    "Ramayana Box Office Day 31: Ranbir Kapoor Is Still 95.15 Crore Away From Hattrick Hgoty Record – Ultimate Throne Amongst Millennial Actors!"
   ],
   "quiz": [
     {
-      "blanked": "Zaheer Abbas gives Gautam Gambhir a lesson from 1971: ‘Sunil Gavaskar is respected in ______ even today’",
-      "answer": "Pakistan",
+      "blanked": "RBI hikes repo rate by 50 bps to 6%: What it means for your loans, ______ and savings | Explained",
+      "answer": "EMIs",
       "options": [
-        "1971",
-        "Kargil",
-        "OnePlus",
-        "Pakistan"
+        "Signals",
+        "Ultimate",
+        "EMIs",
+        "Weighs"
       ]
     },
     {
-      "blanked": "F1 ______ Abu Dhabi Grand Prix race result",
-      "answer": "2026",
+      "blanked": "Does Parkinson’s Disease Lower Cancer Risk? Large Study ______ In",
+      "answer": "Weighs",
       "options": [
-        "First-Line",
-        "Guha",
-        "Pixel",
-        "2026"
+        "Weighs",
+        "Global",
+        "Release",
+        "Diagnosis"
       ]
     },
     {
-      "blanked": "Delimitation bill's next step: 14 states must ratify it before it reaches ______",
-      "answer": "President",
+      "blanked": "Pakistan: ______ storm mining project and take foreign hostages",
+      "answer": "Militants",
       "options": [
-        "Nidal",
-        "Ghosh",
-        "President",
-        "Ex-US"
+        "Ending",
+        "Shipwreck",
+        "Haryanas",
+        "Militants"
       ]
     },
     {
-      "blanked": "Diljit Dosanjh shocked to see female fan turn up at his Lucknow concert as a bride hours before her pheras, dances with her. ______ | Hindustan Times",
-      "answer": "Watch",
+      "blanked": "Geminid meteor shower and a Super Cold Moon: Astronomical events for ______",
+      "answer": "December",
       "options": [
-        "Kiran",
-        "BJPs",
-        "Watch",
-        "Netanyahu"
+        "December",
+        "DPIFF",
+        "Buffett",
+        "95.15"
       ]
     },
     {
-      "blanked": "Eetha box office collection day 3 (updated live): ______ Kapoor's film packs a solid first weekend, collects over ₹28 crore | Bollywood",
-      "answer": "Shraddha",
+      "blanked": "Rohini ‘hurt’, RJD notice to Misha: Lalu ______ family feud deepens amid cross-voting row | India News",
+      "answer": "Yadav",
       "options": [
-        "Arrive",
-        "Shraddha",
-        "Colour",
-        "Abbas"
+        "Videos",
+        "Yadav",
+        "Launches",
+        "Today"
       ]
     },
     {
-      "blanked": "Saudi-led coalition launches response as ______ threaten Riyadh",
-      "answer": "Houthis",
+      "blanked": "Meta says Australia social media ban hit ______ million teen accounts in first year",
+      "answer": "1.5",
       "options": [
-        "Crore",
-        "Durnibar",
-        "Houthis",
-        "Check"
+        "Years",
+        "1.5",
+        "Videos",
+        "Throne"
       ]
     },
     {
-      "blanked": "Congress ends BJP's two-term rule in Leh hill council, independents lead in ______ Kargil",
-      "answer": "LAHDC",
+      "blanked": "Science ______ December 6, 2026",
+      "answer": "Snapshots",
       "options": [
-        "Odisha",
-        "LAHDC",
-        "Chess",
-        "Bollywood"
+        "Unlocked",
+        "Dey",
+        "Stats",
+        "Snapshots"
       ]
     },
     {
-      "blanked": "Does Parkinson’s Disease Lower Cancer Risk? ______ Study Weighs In",
-      "answer": "Large",
+      "blanked": "Bigg Boss Bangla Season 3 Winner LIVE Updates: ______ Dey gets winner’s crown, takes home Rs 25 lakh and a car",
+      "answer": "Rajveer",
       "options": [
-        "News",
-        "Executed",
-        "Large",
-        "Crore"
-      ]
-    },
-    {
-      "blanked": "India news: ______ dead in Odisha after consuming illicit alcohol",
-      "answer": "Dozens",
-      "options": [
-        "Executed",
-        "Dozens",
+        "Hgoty",
+        "Pothole",
         "Rajveer",
-        "Variants"
+        "India"
       ]
     },
     {
-      "blanked": "Gukesh vs Sindarov ______ Latest updates from Game 10 of World Chess Championship",
-      "answer": "LIVE",
+      "blanked": "Democrat Chuck Schumer To Retire In 2028, Ending 50 Years In ______",
+      "answer": "Politics",
       "options": [
-        "Grounded",
-        "Militants",
-        "Crisis",
-        "LIVE"
+        "Politics",
+        "Schumer",
+        "India",
+        "Haryanas"
       ]
     },
     {
-      "blanked": "Politics is not management, Rahul ______ counters criticism after BJP scores in delimitation vote",
-      "answer": "Gandhi",
+      "blanked": "WHO releases first guidelines on ______ 1 diabetes in adults",
+      "answer": "Type",
       "options": [
-        "Hasan",
-        "Study",
-        "Hindustan",
-        "Gandhi"
+        "EMIs",
+        "Opening",
+        "Type",
+        "Stats"
       ]
     },
     {
-      "blanked": "Kaku ______ former Bank of America India chief, dies; Kiran Mazumdar-Shaw expresses grief",
-      "answer": "Nakhate",
+      "blanked": "Minecraft Deep ______ Update Set for December 8 Release",
+      "answer": "Freeze",
       "options": [
-        "Nakhate",
-        "Troops",
-        "Large",
-        "Israel"
+        "Freeze",
+        "Release",
+        "Eyes",
+        "6028"
+      ]
+    },
+    {
+      "blanked": "Telangana Eyes Big Investment Push At 3-Day ______ Summit Starting Dec 7",
+      "answer": "Global",
+      "options": [
+        "Global",
+        "Berkshire",
+        "Pothole",
+        "Updates"
       ]
     }
   ]
