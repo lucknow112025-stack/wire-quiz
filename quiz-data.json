@@ -1,153 +1,153 @@
 {
-  "generatedAt": "2026-12-06T00:22:38.244Z",
+  "generatedAt": "2026-12-06T07:56:26.222Z",
   "source": "Google News (India edition)",
   "headlineCount": 38,
   "headlines": [
-    "Pakistan: Militants storm mining project and take foreign hostages",
-    "Nidal Hasan execution today: Fort Hood shooter set to die by firing squad after Supreme Court rejects las",
-    "All three RJD MPs who voted for delimitation, women's quota bills to be expelled: MP Sudhakar",
-    "Rajya Sabha Secretariat asks State Legislatures to ratify Women’s Reservation Bill before Presidential assent",
-    "Indian-flagged oil tanker targeted in attack near UAE's Fujairah; all 33 crew safe",
-    "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-    "Rs 1,500 Crore For 50,000 Affected Families, Assam Clears Flood Control Bill",
-    "India News Highlights, 5 December 2026: Mallikarjun Kharge says BJP wants to redraw constituencies to win elections",
-    "Opposition targets govt over length of winter session beginning December 21 | India News",
-    "‘What a mockery of democracy’: Sonam Wangchuk questions Ladakh poll process, calls it ‘vote of protest, n",
-    "Over 600,000 Russian Troops Killed In Ukraine In War: UK Spy Agency Chief",
-    "China fired satellite weapon at missile in unprecedented space test, sources say",
-    "MI6 chief says conflict with Russia not ‘inexorable,’ Iran’s actions could restart war",
-    "Live Cricket Score, Schedule, Latest News, Stats & Videos",
-    "RBI hikes repo rate by 50 bps to 6%: What it means for your loans, EMIs and savings | Explained",
-    "Jensen Huang left many questions unanswered when lawmakers queried Nvidia CEO",
-    "LTCG Relief On Cards? 'Lot Of Inputs Have Come, Looking At All,' Says Sitharaman | NDTV Exclusive",
-    "Bland times for India's SpiceJet: Airline halts flights over cash woes",
-    "5 iPhone 18 Pro Max Features That Can Come In Handy While Traveling",
-    "Wordle today: Answer, hints for December 5, 2026",
-    "Minecraft Deep Freeze Update Release Date Announced",
-    "Galaxy S27 prices allegedly leak with more expensive Ultra and a pricey Pro",
-    "Maatrubhumi Box Office Day 1 Live Updates: After Salman Khan’s lowest opening in 17 years, film earns Rs 13.56 cr in India",
-    "Bengali actor Mimi Chakraborty shares dreamy wedding pics with husband Siddhartha",
-    "Critics Choice Awards 2027 Nominations: 'The Odyssey' sets record with 19 nods, 'Ramayana' misses out on"
+    "India slams Pakistan over ‘Indian proxy’ link to Balochistan attack",
+    "'Ayodhya Of The South': What PM's Visit To Madurai Temple Means Amid The Deepam Row",
+    "Indian Woman Found Dead In UK Park By Dog Walker, Was On 6-Month Tourist Visa",
+    "Drug-addict son hammers retired judge father to death at Lucknow home; arrested",
+    "Why are attacks intensifying in the Strait of Hormuz and what’s next?",
+    "Politics is not management, Rahul Gandhi counters criticism after BJP scores in delimitation vote",
+    "Delimitation bill's next hurdle: 14 states must ratify it before it reaches President",
+    "Sharad Pawar in the BJP camp? Why it puts Sunetra Pawar and Shinde in a bind",
+    "Escaped tiger spotted within Vandalur zoo’s rehabilitation centre premises: Forest Minister",
+    "Royal Enfield Hosts Third Edition Of Journeying Across The Himalayas In Delhi",
+    "Firing squad executes former U.S. Army Major Nidal Hasan at Fort Hood",
+    "US Launches H-1B Visa Audit To Investigate If American Workers Are Sidelined",
+    "Iran ready for diplomacy if US agrees to Tehran’s demands, Araghchi says",
+    "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
+    "India news: Dozens dead in Odisha after consuming illicit alcohol",
+    "Gold price over ₹1.30 lakh: How RBI's interest rate hike impacts gold cost; check other factors affecting precious metal",
+    "‘Better wages’: Sitharaman backs PM Modi's call, urges firms to share profits with staff | India News",
+    "Berkshire Hathaway | The power of compounding",
+    "Minecraft Deep Freeze to be out this month: Release date, features",
+    "Samsung Galaxy S27 Ultra Leaks Point to Camera Overhaul as Memory Costs Bite",
+    "Fortnite Servers Face Massive Outage Ahead of Chapter Ending Live Event",
+    "Playing XI - SW vs DV 18th Match | International League T20 Squad",
+    "Who was Rajashree? 'Karuthamma' actress passes away at 49 after prolonged illness",
+    "Maatrubhumi Box Office Collection Day 1: Delivers Salman Khan’s Lowest Opening Since 2009!",
+    "Eetha box office collection day 2: Shraddha Kapoor's film takes the lead over Salman Khan's Maatrubhumi, collects ₹15.65 crore | Bollywood"
   ],
   "quiz": [
     {
-      "blanked": "Kapil Dev says comments from Gautam Gambhir about Gavaskar, ______ were ‘below the belt’",
-      "answer": "Shastri",
+      "blanked": "Why are attacks intensifying in the ______ of Hormuz and what’s next?",
+      "answer": "Strait",
       "options": [
-        "Sudhakar",
-        "Shastri",
-        "Max",
-        "Chakraborty"
+        "Strait",
+        "Servers",
+        "Walker",
+        "Uttarakhand"
       ]
     },
     {
-      "blanked": "Galaxy S27 prices allegedly leak with more expensive ______ and a pricey Pro",
-      "answer": "Ultra",
+      "blanked": "Maatrubhumi Box Office Collection Day 1: Delivers Salman Khan’s Lowest Opening Since ______",
+      "answer": "2009",
       "options": [
-        "Ultra",
-        "World",
-        "WHO",
-        "Explained"
+        "2009",
+        "International",
+        "Woman",
+        "Release"
       ]
     },
     {
-      "blanked": "LTCG Relief On Cards? 'Lot Of Inputs Have Come, Looking At All,' Says ______ | NDTV Exclusive",
-      "answer": "Sitharaman",
+      "blanked": "Royal Enfield Hosts ______ Edition Of Journeying Across The Himalayas In Delhi",
+      "answer": "Third",
       "options": [
-        "Sitharaman",
-        "Dinesh",
-        "Relief",
-        "13.56"
+        "Kher",
+        "Third",
+        "Launches",
+        "Dozens"
       ]
     },
     {
-      "blanked": "MI6 chief says conflict with ______ not ‘inexorable,’ Iran’s actions could restart war",
-      "answer": "Russia",
+      "blanked": "Gautam ______ Press Conference Remarks Divide Indian C... - X",
+      "answer": "Gambhirs",
       "options": [
-        "Russia",
-        "Dev",
-        "Videos",
-        "Ukraine"
+        "Game",
+        "Divide",
+        "Gambhirs",
+        "Bollywood"
       ]
     },
     {
-      "blanked": "Indian-flagged oil tanker targeted in attack near UAE's ______ all 33 crew safe",
-      "answer": "Fujairah",
+      "blanked": "Gold price over ₹1.30 lakh: ______ RBI's interest rate hike impacts gold cost; check other factors affecting precious metal",
+      "answer": "How",
       "options": [
-        "Have",
-        "Russia",
-        "Fujairah",
-        "While"
-      ]
-    },
-    {
-      "blanked": "Rs 1,500 Crore For 50,000 Affected Families, Assam Clears ______ Control Bill",
-      "answer": "Flood",
-      "options": [
-        "NDTV",
-        "Sudhakar",
-        "Flood",
-        "Karthik"
-      ]
-    },
-    {
-      "blanked": "Ramayana at 30 Days: From Record-Breaking ______ Office Collections to Historic Cross-Language Success and New Career Milestones",
-      "answer": "Box",
-      "options": [
-        "Box",
-        "HIV",
-        "Max",
-        "Influences"
-      ]
-    },
-    {
-      "blanked": "The Lancet | World AIDS Day 2026: ending preventable deaths from advanced ______ disease",
-      "answer": "HIV",
-      "options": [
-        "Updates",
-        "Ultra",
-        "HIV",
-        "Russian"
-      ]
-    },
-    {
-      "blanked": "Talk on ‘The Birth of ______",
-      "answer": "Suns",
-      "options": [
-        "Salman",
-        "Suns",
-        "Course",
-        "Legislatures"
-      ]
-    },
-    {
-      "blanked": "All three RJD MPs who voted for delimitation, women's quota bills to be expelled: MP ______",
-      "answer": "Sudhakar",
-      "options": [
-        "Exclusive",
-        "State",
-        "Sudhakar",
-        "Live"
-      ]
-    },
-    {
-      "blanked": "Bengali actor Mimi Chakraborty shares dreamy wedding pics with husband ______",
-      "answer": "Siddhartha",
-      "options": [
-        "Siddhartha",
-        "State",
-        "Lancet",
-        "All"
-      ]
-    },
-    {
-      "blanked": "Nidal Hasan execution today: Fort ______ shooter set to die by firing squad after Supreme Court rejects las",
-      "answer": "Hood",
-      "options": [
-        "Career",
         "Influences",
-        "Reservation",
-        "Hood"
+        "Divide",
+        "How",
+        "Visa"
+      ]
+    },
+    {
+      "blanked": "Minecraft Deep Freeze to be out this month: ______ date, features",
+      "answer": "Release",
+      "options": [
+        "Massive",
+        "Release",
+        "Madurai",
+        "Kambli"
+      ]
+    },
+    {
+      "blanked": "Artemis aims to make ______ a long-term human destination",
+      "answer": "Moon",
+      "options": [
+        "Moon",
+        "News",
+        "South",
+        "Why"
+      ]
+    },
+    {
+      "blanked": "Vinod ______ hospitalised with brain clot, hasn't touched alcohol in 4 years: Wife",
+      "answer": "Kambli",
+      "options": [
+        "Event",
+        "2026",
+        "Kambli",
+        "Means"
+      ]
+    },
+    {
+      "blanked": "‘Better wages’: Sitharaman backs PM ______ call, urges firms to share profits with staff | India News",
+      "answer": "Modis",
+      "options": [
+        "Modis",
+        "Visit",
+        "President",
+        "Cancer"
+      ]
+    },
+    {
+      "blanked": "Politics is not management, ______ Gandhi counters criticism after BJP scores in delimitation vote",
+      "answer": "Rahul",
+      "options": [
+        "Heres",
+        "Indian",
+        "Rahul",
+        "Costs"
+      ]
+    },
+    {
+      "blanked": "How To Watch FIDE World Championship 2026 ______ 10",
+      "answer": "Game",
+      "options": [
+        "Match",
+        "International",
+        "Box",
+        "Game"
+      ]
+    },
+    {
+      "blanked": "Fortnite Servers Face Massive ______ Ahead of Chapter Ending Live Event",
+      "answer": "Outage",
+      "options": [
+        "Kapoors",
+        "Influences",
+        "Modis",
+        "Outage"
       ]
     }
   ]
