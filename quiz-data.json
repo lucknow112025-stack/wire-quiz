@@ -1,153 +1,153 @@
 {
-  "generatedAt": "2026-12-07T04:13:53.064Z",
+  "generatedAt": "2026-12-07T15:26:19.098Z",
   "source": "Google News (India edition)",
   "headlineCount": 38,
   "headlines": [
-    "Israel’s Eisenkot says ready for minority government to oust Netanyahu",
     "Pakistan says huge car bomb used in mine attack, blames India",
-    "PM offers prayers at Thirupparankundram temple, vows to protect Tamil Nadu’s traditions",
-    "US Downs Own F-16 Fighter Jet Near Hormuz In 'Mistargeting' Incident",
-    "Lalu Yadav Writes To Lok Sabha Speaker Over Voting By MPs On Delimitation",
+    "Supreme Court allows Bilkis Bano to be impleaded to contest convicts’ appeal, says victim has to be heard",
+    "Inappropriate for PM Modi to speak on Deepam when matter in SC, says Stalin",
+    "\"Sold Out, Surrendered\": In Rahul Gandhi's 'Thank You Letter' To MPs, A Dig At Ex-Allies",
     "Ahead of Modi’s four-nation mega tour, Foreign Secretary to brief House panel",
-    "BJP loses Ladakh stronghold as Congress wins hill council and municipal polls; Independents lead in Kargil",
-    "1 Killed, 30 Injured As Bus Carrying Employees Overturns In Telangana",
-    "NCP(SP), RJD won’t be part of INDIA bloc strategy meets on winter session",
-    "Kirti Azad Files Criminal Defamation Case Against Mahua Moitra Over 'Traitor' Remark",
-    "Saudi Arabia's iconic Al Faisaliah Tower in Riyadh struck by drone after Houthi threat",
-    "US-registered government plane leaves Moscow after brief stop, flight data show",
+    "Who is Israel’s Gadi Eisenkot, and who might be in his government?",
+    "‘First in bloodline to see someone prostrate on mattress’: PM Modi’s Madurai pranaam draws disbelief",
+    "‘Vote theft here too’: PM Modi inaugurates India Biennale, takes lighthearted dig at oppn",
+    "Supreme Court notes Govt.’s new panel to review UGC diversity rules, declines to press for names",
+    "Opposition's Parliamentary Strategy Minus Lalu Yadav, Sharad Pawar's Parties",
+    "Malaysia repatriates more Myanmar nationals as rights groups question process",
+    "Skyscraper in Saudi Arabia's capital hit by Yemen's Houthi rebels",
+    "US Department of Labor Office launches visa audit, what this means for H-1B and PERM visa applicants",
     "Democrat Chuck Schumer To Retire In 2028, Ending 50 Years In Politics",
-    "US Probes Alice Huang For Foreign Agent Crimes As Nvidia Scandal Deepens",
-    "Stock market outlook today, 7 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
-    "US stocks begin 23-hour trading in new era for Wall Street",
-    "SpiceJet auditor flags four major accounting irregularities in FY26 results",
-    "Gold gains 5% as Bitcoin drops 26% after NSA's quantum directive",
-    "Apple fans wish company went further with new Product(RED) line",
-    "Cricket Photos - DBC vs DV, 21st Match Pictures",
-    "RSNA: Is it time for imaging reports to move from plain text?",
-    "Year-End Flagship Rush: iQOO 16, OnePlus Turbo 7, And Vivo S70 Lead December Launches",
-    "Eetha Box Office Day 2: Registers 58% Growth In 24 Hours, Earns 100% Of Shraddha Kapoor’s Reported Paycheck!",
-    "Salman Khan’s Maatrubhumi Opening Signals a Box Office Shift - Dadasaheb Phalke International Film Festival | DPIFF",
-    "Hrithik Roshan, 52, Shares His Pre-Workout Routine, Flaunts Chiselled Abs In New Workout Post"
+    "Stock Market Highlights, Dec 7: Sensex rises 681 pts to close at 84,478, Nifty 50 jumps to 25,921; Tech Mahindra, HCL Tech top gainers",
+    "Grounded aircraft, mounting debts: Can India's SpiceJet get back in the air?",
+    "Tesla and SpaceX End Merger Talks After Reaching Impasse",
+    "US 23-hour stock trading could intensify competition for Indian savings",
+    "Google releases Android 18 Beta 1 for Pixel phones with new memory management, Photo Picker and privacy...",
+    "Xiaomi sets December 10 launch for Xiaomi 18 compact flagship",
+    "UGREEN takes on Apple’s AirTag with a customizable screen and two-year battery life",
+    "Today's Wordle hints: How to solve the Wordle puzzle for December 7 (#1997) and what is the answer?",
+    "'Why Show Army In Bad Light?' : Supreme Court Rejects Salman Khan Film's Plea Against Direction To Remove ...",
+    "YouTuber Sourav Joshi Faces Backlash After Grandfather Is Pushed Into Pool For Prank Video",
+    "Eetha Box Office Day 2: Registers 58% Growth In 24 Hours, Earns 100% Of Shraddha Kapoor’s Reported Paycheck!"
   ],
   "quiz": [
     {
-      "blanked": "Democrat Chuck Schumer To Retire In ______ Ending 50 Years In Politics",
-      "answer": "2028",
+      "blanked": "US 23-hour stock trading could intensify competition for ______ savings",
+      "answer": "Indian",
       "options": [
+        "Indian",
+        "Sharad",
+        "Joshi",
+        "Phalke"
+      ]
+    },
+    {
+      "blanked": "Tesla and SpaceX End ______ Talks After Reaching Impasse",
+      "answer": "Merger",
+      "options": [
+        "Survival",
+        "Prank",
+        "Merger",
+        "Khans"
+      ]
+    },
+    {
+      "blanked": "Rawat included for ODIs in ______ Africa after Vaishnavi fractures hand",
+      "answer": "South",
+      "options": [
+        "Shift",
+        "1997",
+        "South",
+        "Sourav"
+      ]
+    },
+    {
+      "blanked": "Semaglutide Shows ______ for Alcohol-Related Liver Disease",
+      "answer": "Promise",
+      "options": [
+        "Labor",
+        "Stalin",
+        "Promise",
+        "Prank"
+      ]
+    },
+    {
+      "blanked": "Supreme ______ notes Govt.’s new panel to review UGC diversity rules, declines to press for names",
+      "answer": "Court",
+      "options": [
+        "Survival",
+        "Alcohol-Related",
+        "FIDE",
+        "Court"
+      ]
+    },
+    {
+      "blanked": "Skyscraper in ______ Arabia's capital hit by Yemen's Houthi rebels",
+      "answer": "Saudi",
+      "options": [
+        "Saudi",
+        "Pawars",
+        "Tharanga",
+        "Survival"
+      ]
+    },
+    {
+      "blanked": "Why Fatigue Remains a Top Treatment Priority in ______",
+      "answer": "Lupus",
+      "options": [
+        "Politics",
+        "Lupus",
+        "Department",
+        "84478"
+      ]
+    },
+    {
+      "blanked": "Rumesh Tharanga ends 2026 season with record performance at 50th ______ Sports Festival in Sri Lanka",
+      "answer": "National",
+      "options": [
+        "Hours",
+        "Bad",
+        "National",
+        "681"
+      ]
+    },
+    {
+      "blanked": "\"Sold Out, ______ In Rahul Gandhi's 'Thank You Letter' To MPs, A Dig At Ex-Allies",
+      "answer": "Surrendered",
+      "options": [
+        "Surrendered",
         "Box",
-        "Probes",
-        "2028",
-        "NSAs"
-      ]
-    },
-    {
-      "blanked": "Hrithik ______ 52, Shares His Pre-Workout Routine, Flaunts Chiselled Abs In New Workout Post",
-      "answer": "Roshan",
-      "options": [
-        "Years",
-        "Super",
-        "Roshan",
-        "Secretary"
-      ]
-    },
-    {
-      "blanked": "'Axe should have fallen on Abhishek': Former cricketer questions Sanju Samson's omission from ______ squad",
-      "answer": "India",
-      "options": [
-        "Flaunts",
-        "Alice",
-        "Bus",
-        "India"
+        "FIDE",
+        "Film"
       ]
     },
     {
       "blanked": "Pakistan says huge car bomb used in mine attack, blames ______",
       "answer": "India",
       "options": [
+        "Day",
+        "Faces",
         "India",
-        "26%",
-        "Routine",
-        "Centre"
+        "Xiaomi"
       ]
     },
     {
-      "blanked": "US Probes Alice Huang For Foreign Agent Crimes As Nvidia ______ Deepens",
-      "answer": "Scandal",
+      "blanked": "Today's Wordle hints: How to solve the ______ puzzle for December 7 (#1997) and what is the answer?",
+      "answer": "Wordle",
       "options": [
-        "Voting",
-        "Abhishek",
-        "Box",
-        "Scandal"
+        "Watch",
+        "Court",
+        "Market",
+        "Wordle"
       ]
     },
     {
-      "blanked": "Gold gains 5% as Bitcoin drops ______ after NSA's quantum directive",
-      "answer": "26%",
+      "blanked": "Residents of ______ will be able to observe one of the most intense meteor showers of the year",
+      "answer": "Azerbaijan",
       "options": [
-        "Son",
-        "Paycheck",
-        "Criminal",
-        "26%"
-      ]
-    },
-    {
-      "blanked": "Lalu ______ Writes To Lok Sabha Speaker Over Voting By MPs On Delimitation",
-      "answer": "Yadav",
-      "options": [
-        "Retire",
-        "Dhabi",
-        "Remark",
-        "Yadav"
-      ]
-    },
-    {
-      "blanked": "US ______ Own F-16 Fighter Jet Near Hormuz In 'Mistargeting' Incident",
-      "answer": "Downs",
-      "options": [
-        "Khans",
-        "Downs",
-        "Routine",
-        "Vivo"
-      ]
-    },
-    {
-      "blanked": "PM offers prayers at Thirupparankundram temple, vows to protect Tamil ______ traditions",
-      "answer": "Nadus",
-      "options": [
-        "Lead",
-        "Son",
-        "Stats",
-        "Nadus"
-      ]
-    },
-    {
-      "blanked": "Ahead of Modi’s four-nation mega tour, Foreign ______ to brief House panel",
-      "answer": "Secretary",
-      "options": [
-        "Remark",
-        "Cricket",
-        "Against",
-        "Secretary"
-      ]
-    },
-    {
-      "blanked": "Eetha Box ______ Day 2: Registers 58% Growth In 24 Hours, Earns 100% Of Shraddha Kapoor’s Reported Paycheck!",
-      "answer": "Office",
-      "options": [
-        "Verstappen",
-        "Kapoors",
-        "Office",
-        "Post"
-      ]
-    },
-    {
-      "blanked": "Science Snapshots: December 6, ______",
-      "answer": "2026",
-      "options": [
-        "2026",
-        "MPs",
-        "Criminal",
-        "GIFT"
+        "Army",
+        "Schumer",
+        "Khan",
+        "Azerbaijan"
       ]
     }
   ]
