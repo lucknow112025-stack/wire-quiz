@@ -1,153 +1,153 @@
 {
-  "generatedAt": "2026-12-16T03:42:19.050Z",
+  "generatedAt": "2026-12-16T14:53:24.945Z",
   "source": "Google News (India edition)",
   "headlineCount": 38,
   "headlines": [
-    "Bengal mine explosion LIVE updates: Seven bodies recovered, officials say; Army, Australian teams to join rescue operations",
-    "Ukraine, AI, energy security dominate final day of G20 discussions",
-    "Seafears safety, nuclear power & more: PM Modi’s big push for global cooperation at G20 Summit",
-    "G20 Summit Puts Russia's Putin On Defensive Over Ukraine War",
-    "US, India Sign Trade Deal But Offer Scant Details on Terms",
-    "India and EU fail to conclude investment pact to coincide with trade deal",
-    "Protesters from tribal group lay siege to Chhattisgarh Assembly over reservation, land rights",
-    "Congress hardens stand on seat sharing, Akhilesh says I.N.D.I.A alliance ‘strong’",
-    "'A concrete action plan': PM Modi, Albanese and Carney agree to deepen AI and semiconductor ties at Miami",
-    "Punjab & Haryana High Court rejects Gurmeet Ram Rahim plea for suspension of 20-year rape sentence",
-    "Ex-JPMorgan Banker Had Made Similar Sexual Abuse Claims At Morgan Stanley",
-    "Russia, Ukraine Agree On Biggest Prisoner Swap In Belarus Amid Ceasefire",
-    "Donald Trump hosts Xi Jinping for private dinner in Miami, US-China AI guardrails in focus for talks",
-    "'Greenland is ours, forever': Trump makes stunning claim, thanks Denmark & Nato",
-    "Nvidia plunges 50% from high as Jensen Huang scrutiny lingers over firm",
-    "Maruti Suzuki India to raise prices by up to 30,000 rupees from January 2027",
-    "₹45,99,500 crore wiped out from US stocks in 30 minutes | Fall came amid G20 Leaders' Summit in Miami | Inshorts",
-    "Skoda Volkswagen Loses Court Challenge In Rs. 11,526 Crore Customs Case",
-    "OpenAI’s Skydive brings voice control to Mac apps",
-    "Apple Releases iOS 27.3 and macOS 27.3 To Fix 283 Security Vulnerabilities, Including Critical Remote Code Execution and Keylogging Flaws",
-    "Apple delays AI features that allow Apple Watch to listen to and summarize conversations",
-    "Microsoft 365 outage hits Teams and SharePoint in Europe a day after Azure",
-    "Oscars 2027 shortlist: India's 'Ramayana', 'Gondhal', 'Angh' fail to make cut; 'We Were Here' advances wi",
+    "Europe Today: India's Modi in Brussels to sign 'mother of all trade deals'",
+    "India coal mine blast toll rises to 18, hopes of survivors fade",
+    "Punjab Congress leader shot dead in Chandigarh",
+    "Tribal protesters demanding land and jobs storm India state parliament",
+    "India-US trade deal: What do both sides gain from the $500bn pact?",
+    "India aims to achieve 100 gigawatts of nuclear power capacity by 2047, says PM Modi at G20 Leaders’ Summit",
+    "L&T's chairman emeritus AM Naik dies aged 84",
+    "No Birth Record Of CJP's Saurav Das Found In Puducherry, Parentage Details Inconsistent: Passport Office...",
+    "India stood by us during ‘darkest hours’: Sheikh Hasina’s Victory Day message ahead of Bangladesh return | World News",
+    "Influencer Arrested In Mumbai With Drugs Worth Rs 45 Lakh",
+    "Xi Jinping, Japan PM's 90-Second Chat Is Longest Encounter In Over A Year",
+    "Russian missile attack kills seven in Kyiv, Zelenskiy says Moscow hurting peace efforts",
+    "Chip war thaw? Xi-Trump strike surprise cooperation deal in high-stakes talks",
+    "G-20 Doral Declaration reflects Indian positions: Foreign Secretary",
+    "Stock Market Highlights, December 16: Sensex tanks 922 pts, Nifty slips to 25,666 led by IT stocks, financials",
+    "Gold rate in Bengaluru today: Check the latest 24K, 22K and 18K prices per 10 grams and weekly price movement",
+    "Laxmi Prasad Palaypu-led Cow Group to submit formal takeover interest for troubled SpiceJet by December 18",
+    "Tata To Invest Rs 4,000 Crore In New Sanand Manufacturing Unit",
+    "LG ELECTRONICS UNVEILS QUAD COLOR MICRO RGB AI TV FEATURING WORLD'S FIRST ULTRA DENSITY RGB COLOR TECH WITH QUAD COLOR ENHANCER",
+    "Apple Seeds iOS 27.4 Beta 1 With Safari Image Search, Expanded Siri Controls",
+    "Cricket Photos - ST vs AS, 3rd Match Pictures",
+    "Dune: Part Three Gets Its Very Own Smart Ring",
+    "'Avengers: Doomsday' advance booking: Robert Downey Jr and Chris Evans starrer hits Rs 250 crore in India",
     "Avengers: Doomsday (2026)",
-    "Firing reported outside Ekta Kapoor's Balaji Telefilms office in Mumbai"
+    "Tamil Nadu CM Vijay inaugurates 100th music festival of Music Academy"
   ],
   "quiz": [
     {
-      "blanked": "IND vs SL, 2nd ODI: Will ______ Siraj get a go at familiar Chinnaswamy?",
-      "answer": "Mohammed",
+      "blanked": "Europe Today: India's Modi in ______ to sign 'mother of all trade deals'",
+      "answer": "Brussels",
       "options": [
-        "Mohammed",
-        "News-Medical",
-        "Rahim",
-        "Prisoner"
+        "Seeds",
+        "Space",
+        "Nifty",
+        "Brussels"
       ]
     },
     {
-      "blanked": "Sugary drinks and cancer risk: does the rest of your diet matter? - ______",
+      "blanked": "India stood by us during ‘darkest hours’: ______ Hasina’s Victory Day message ahead of Bangladesh return | World News",
+      "answer": "Sheikh",
+      "options": [
+        "Crore",
+        "Japan",
+        "Unit",
+        "Sheikh"
+      ]
+    },
+    {
+      "blanked": "Stock Market Highlights, December 16: Sensex tanks ______ pts, Nifty slips to 25,666 led by IT stocks, financials",
+      "answer": "922",
+      "options": [
+        "Pathirana",
+        "Summit",
+        "JWST",
+        "922"
+      ]
+    },
+    {
+      "blanked": "Xi Jinping, Japan PM's 90-Second Chat Is Longest Encounter In Over A ______",
+      "answer": "Year",
+      "options": [
+        "Image",
+        "Pictures",
+        "Puducherry",
+        "Year"
+      ]
+    },
+    {
+      "blanked": "Dune: Part Three ______ Its Very Own Smart Ring",
+      "answer": "Gets",
+      "options": [
+        "Zobair",
+        "Bangladesh",
+        "Gets",
+        "Score"
+      ]
+    },
+    {
+      "blanked": "India aims to achieve 100 gigawatts of nuclear power capacity by ______ says PM Modi at G20 Leaders’ Summit",
+      "answer": "2047",
+      "options": [
+        "2047",
+        "FIRST",
+        "2026",
+        "UNVEILS"
+      ]
+    },
+    {
+      "blanked": "MI make Pathirana most expensive IPL buy at INR 28 ______",
+      "answer": "Crore",
+      "options": [
+        "Cow",
+        "Crore",
+        "922",
+        "Palaypu-led"
+      ]
+    },
+    {
+      "blanked": "Tata To Invest Rs 4,000 Crore In New Sanand Manufacturing ______",
+      "answer": "Unit",
+      "options": [
+        "Ways",
+        "Market",
+        "Cricket",
+        "Unit"
+      ]
+    },
+    {
+      "blanked": "Avengers: ______ (2026)",
+      "answer": "Doomsday",
+      "options": [
+        "Stats",
+        "Moscow",
+        "Doomsday",
+        "DENSITY"
+      ]
+    },
+    {
+      "blanked": "Plant-based diet quality may matter more than ultra-processing - ______",
       "answer": "News-Medical",
       "options": [
-        "27.3",
-        "Mac",
-        "Angh",
-        "News-Medical"
+        "Found",
+        "Sheikh",
+        "News-Medical",
+        "TECH"
       ]
     },
     {
-      "blanked": "Seafears safety, nuclear power & more: PM Modi’s big push for global cooperation at G20 ______",
-      "answer": "Summit",
+      "blanked": "80s reunion: Khushbu, Suhasini, ______ and Ramya Krishnan come together for nostalgic evening in Mahabalip",
+      "answer": "Arjun",
       "options": [
-        "Summit",
-        "Troponin",
-        "Suzuki",
-        "Trump"
+        "Year",
+        "Arjun",
+        "Nadu",
+        "Nebula"
       ]
     },
     {
-      "blanked": "Apple delays AI features that allow Apple ______ to listen to and summarize conversations",
-      "answer": "Watch",
+      "blanked": "'Avengers: Doomsday' advance booking: Robert Downey Jr and Chris Evans starrer hits Rs ______ crore in India",
+      "answer": "250",
       "options": [
-        "Skydive",
-        "Indias",
-        "Watch",
-        "Facts"
-      ]
-    },
-    {
-      "blanked": "Maruti ______ India to raise prices by up to 30,000 rupees from January 2027",
-      "answer": "Suzuki",
-      "options": [
-        "Agree",
-        "Suzuki",
-        "27.3",
-        "2026"
-      ]
-    },
-    {
-      "blanked": "Ex-JPMorgan Banker Had Made Similar Sexual Abuse Claims At ______ Stanley",
-      "answer": "Morgan",
-      "options": [
-        "Morgan",
-        "Rahim",
-        "Vulnerabilities",
-        "365"
-      ]
-    },
-    {
-      "blanked": "IPL ______ Auction: 18 new names added to register; 4 players removed",
-      "answer": "2027",
-      "options": [
-        "2027",
-        "Hospital",
-        "Skydive",
-        "Ram"
-      ]
-    },
-    {
-      "blanked": "US, India ______ Trade Deal But Offer Scant Details on Terms",
-      "answer": "Sign",
-      "options": [
-        "Army",
-        "Security",
-        "Saturns",
-        "Sign"
-      ]
-    },
-    {
-      "blanked": "Avengers: Doomsday ______",
-      "answer": "2026",
-      "options": [
-        "High",
-        "Shower",
-        "2026",
-        "Ukraine"
-      ]
-    },
-    {
-      "blanked": "Punjab & Haryana ______ Court rejects Gurmeet Ram Rahim plea for suspension of 20-year rape sentence",
-      "answer": "High",
-      "options": [
-        "Sexual",
-        "High",
-        "2026",
-        "Sign"
-      ]
-    },
-    {
-      "blanked": "Molecule that could lead to amino acids detected on Saturn's moon ______ | The findings were published in 'ApJL' | Inshorts",
-      "answer": "Titan",
-      "options": [
-        "Titan",
-        "27.3",
-        "Apple",
-        "2027"
-      ]
-    },
-    {
-      "blanked": "OpenAI’s Skydive brings voice control to ______ apps",
-      "answer": "Mac",
-      "options": [
-        "SharePoint",
-        "January",
-        "Mac",
-        "Putin"
+        "250",
+        "TECH",
+        "Robert",
+        "Passport"
       ]
     }
   ]
