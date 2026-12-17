@@ -1,153 +1,153 @@
 {
-  "generatedAt": "2026-12-17T08:52:52.182Z",
+  "generatedAt": "2026-12-17T15:32:36.306Z",
   "source": "Google News (India edition)",
   "headlineCount": 38,
   "headlines": [
-    "India coal mine blast toll rises to 33, dozens trapped",
-    "EU and India Sign Trade Agreement in Shift Away From Trump",
+    "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
+    "Bengal mine explosion LIVE: Centre to undertake safety audit of all mines across country, says Union Minister Kishan Reddy",
+    "'Russia continues to block the proposal by India': Zelenskyy meets PM Modi in Brussels, agree to stay in",
+    "Interim India-US trade deal: India to face 17% tariff, but buys $500 billion US goods over five years",
     "Oil tanker sunk, four crew missing after attack off Djibouti",
-    "Indian-origin investor shoots wife, daughter, then kills self at California home",
-    "India agrees to spend $500 billion to buy American products: Trump",
-    "G20 to G2: Trump and Xi turn summit into a two-man show",
-    "Vijay Gives 123 Mahindra Scorpios To Tamil Nadu MLAs, DMK, AIADMK Say No",
-    "Delhi-NCR wakes up to dense fog, biting cold as winter tightens grip across North India",
-    "'Not a single Muslim nominated’: Iltija Mufti’s question sharpens row over five J&K MLAs",
-    "Tribal women punished with squats for collecting wood in MP forest; Rahul slams BJP",
-    "Iran Talks Stalled, Team Trump Ropes In India-Born 'Conman' For Negotiation",
-    "Nepal calls for investigation of deadly Israeli strike on UN peacekeepers in Syria",
-    "Canada spy chief flags foreign interference threats from Russia, Iran and China, does not mention India",
-    "Security Council fails to break deadlock over next UN secretary-general",
-    "Gold Rate Today, December 17: Check 24K, 22K And 18K Gold Prices In Mumbai, Delhi, Chennai, Bengaluru And Hyderabad",
-    "Stock Market Highlights, December 16: Sensex tanks 922 pts, Nifty slips to 25,666 led by IT stocks, financials",
-    "India's Reliance joins Repsol, ONGC in heavy oil project in Venezuela",
-    "Honasa Consumer shares surge 8% after Rs 1,636-crore block deal; stock doubles in 2026",
+    "Why Was CM Vijay's NOC Application Fast-Tracked When 34,000 Similar Applications Pending? Madras High...",
+    "‘Only Congress stood like a rock’: Rahul Gandhi slams non-NDA MPs who cross-voted in favour of delimitation | India News",
+    "One killed as BSF foils infiltration bid along India-Pakistan border in Ferozepur",
+    "Union ministers to receive Modi at Delhi airport",
+    "Exclusive: Assam Rifles personnel ‘shared real-time convoy info’ with insurgents before Biren ambush—NIA",
+    "UK To Replace House Of Lords With Elected Senate, Says PM Andy Burnham",
+    "Indian-origin father killed wife & daughter before suicide in California: Family was under debt, $3.5M home faced foreclosure",
+    "\"I Wouldn't Let The Guy Around My Wife\": US Senator On Jensen Huang's Affairs With Foreign Women",
+    "Trump administration used fraud-accused Indian-origin businessman as unofficial US-Iran backchannel: Report",
+    "Gold Rate Today December 17: Check latest Gold prices in Delhi, Mumbai, Kolkata, Chennai, Bengaluru, Hyderabad, Pune & Other Cities",
+    "EXCLUSIVE: India's Adani in talks with IndiGo co-founder Gangwal over airline venture, sources say",
+    "CNBC anchor Becky Quick reveals why Warren Buffett named her in his will and $20 million emergency trust;",
+    "Vikas Bansal resigns as Amazon Pay CEO to pursue opportunity outside",
+    "\"Dead Product\": Vision Pro Headset Has Almost Vanished From US Apple Stores",
+    "LG's new 45-inch Tandem OLED gaming monitor can help you beat tough bosses",
     "Google launches Gemini Titanium AI model to detect software vulnerabilities and counter cyberattacks",
-    "Cricket Photos - AUS vs NZ, 2nd Test Pictures",
-    "Quordle Hint Today: Thursday, December 17 Clues And Answers",
-    "Mint Mobile has discounted the Pixel 11 Pro to $594",
-    "Avengers Doomsday Movie Review LIVE Updates: Doomsday post-credits scene only for Infinity Vision shows; Robert Downey Jr-starrer makes over Rs 62 cr by 1 pm",
-    "Dune 3 North America Box Office: Set To Outgross Dune's Entire Domestic Run In Less Than 5 Days?",
-    "KIFF returns to Kolkata with a star-studded inauguration for its 32nd edition"
+    "Superheat's $799/mo water heater uses two RTX 4090s to run AI",
+    "Avengers: Doomsday, Dune 3 face opening-day challenge to enter India's biggest blockbusters list",
+    "Avengers Doomsday Review, Collection LIVE Updates: Weakest Avengers film earns Rs 91.15 cr by 5 pm, reviews call it ‘desperate’",
+    "‘Dune: Part Three’ Spicing Up $17M+ U.S. Previews – Box Office Update"
   ],
   "quiz": [
     {
-      "blanked": "Avengers Doomsday Movie Review LIVE Updates: Doomsday post-credits scene only for Infinity Vision shows; Robert Downey ______ makes over Rs 62 cr by 1 pm",
-      "answer": "Jr-starrer",
+      "blanked": "Vikas Bansal resigns as Amazon Pay ______ to pursue opportunity outside",
+      "answer": "CEO",
       "options": [
-        "Market",
-        "Bengaluru",
-        "Jr-starrer",
-        "Mahindra"
+        "Cities",
+        "CEO",
+        "Today",
+        "Mohammed"
       ]
     },
     {
-      "blanked": "G20 to G2: ______ and Xi turn summit into a two-man show",
-      "answer": "Trump",
+      "blanked": "\"I Wouldn't ______ The Guy Around My Wife\": US Senator On Jensen Huang's Affairs With Foreign Women",
+      "answer": "Let",
       "options": [
-        "Jaipur",
-        "December",
-        "Scorpios",
-        "Trump"
+        "Interview",
+        "Collection",
+        "Women",
+        "Let"
       ]
     },
     {
-      "blanked": "Kishan on ______ 'We all feel for him and we all want him to get those wickets'",
-      "answer": "Siraj",
+      "blanked": "LG's new 45-inch ______ OLED gaming monitor can help you beat tough bosses",
+      "answer": "Tandem",
       "options": [
-        "Retirement",
-        "Teams",
-        "Siraj",
-        "Pixel"
+        "April",
+        "India-Pakistan",
+        "Tandem",
+        "Pro"
       ]
     },
     {
-      "blanked": "Cricket Photos - ______ vs NZ, 2nd Test Pictures",
-      "answer": "AUS",
+      "blanked": "Interim India-US trade deal: India to face 17% tariff, but buys ______ billion US goods over five years",
+      "answer": "500",
       "options": [
-        "AUS",
-        "Shift",
-        "Ekta",
-        "Rate"
+        "Product",
+        "500",
+        "Quicks",
+        "Rahul"
       ]
     },
     {
-      "blanked": "Delhi-NCR wakes up to dense fog, biting cold as winter tightens grip across ______ India",
-      "answer": "North",
+      "blanked": "Union ministers to receive ______ at Delhi airport",
+      "answer": "Modi",
       "options": [
-        "North",
-        "South",
-        "Kolkata",
-        "Delhi"
+        "17%",
+        "Modi",
+        "US-Iran",
+        "Younossi"
       ]
     },
     {
-      "blanked": "NASA’s ______ Space Telescope just captured 300 million stars in a single image",
-      "answer": "Roman",
+      "blanked": "Bengal mine explosion LIVE: Centre to undertake safety audit of all mines across country, says Union Minister Kishan ______",
+      "answer": "Reddy",
       "options": [
-        "Liver",
-        "Market",
-        "Photos",
-        "Roman"
+        "Durham",
+        "Reddy",
+        "Family",
+        "Comeback"
       ]
     },
     {
-      "blanked": "Mint Mobile has discounted the Pixel 11 Pro to ______",
-      "answer": "594",
+      "blanked": "APOD: 2026 December 17 - ______ Between Winter Walnut Trees",
+      "answer": "Geminids",
       "options": [
-        "Repsol",
-        "594",
-        "Review",
-        "American"
+        "Adani",
+        "Geminids",
+        "Vijays",
+        "RTX"
+      ]
+    },
+    {
+      "blanked": "The popular idea of ‘masked’ autism and ______ doesn’t add up",
+      "answer": "ADHD",
+      "options": [
+        "BSF",
+        "Applications",
+        "Schedule",
+        "ADHD"
+      ]
+    },
+    {
+      "blanked": "Indian-origin father killed wife & daughter before suicide in California: ______ was under debt, $3.5M home faced foreclosure",
+      "answer": "Family",
+      "options": [
+        "Pending",
+        "Gangwal",
+        "Family",
+        "ADHD"
       ]
     },
     {
       "blanked": "Oil tanker sunk, four crew missing after attack off ______",
       "answer": "Djibouti",
       "options": [
-        "Patients",
-        "Council",
-        "Move",
-        "Djibouti"
+        "Footfalls",
+        "Schedule",
+        "Djibouti",
+        "Sets"
       ]
     },
     {
-      "blanked": "Vijay Gives ______ Mahindra Scorpios To Tamil Nadu MLAs, DMK, AIADMK Say No",
-      "answer": "123",
+      "blanked": "'It's a sign of times to come': ______ Africa skipper Temba Bavuma on Marco Jansen's IPL retirement",
+      "answer": "South",
       "options": [
-        "Bengaluru",
-        "123",
-        "Telefilms",
-        "Kapoors"
+        "Applications",
+        "South",
+        "Spicing",
+        "Report"
       ]
     },
     {
-      "blanked": "KIFF returns to ______ with a star-studded inauguration for its 32nd edition",
-      "answer": "Kolkata",
+      "blanked": "Exclusive: ______ Rifles personnel ‘shared real-time convoy info’ with insurgents before Biren ambush—NIA",
+      "answer": "Assam",
       "options": [
-        "Kolkata",
-        "Muftis",
-        "Hyderabad",
-        "Office"
-      ]
-    },
-    {
-      "blanked": "Cricket South Africa Rejects Marco Jansen's Potential PSL Move After ______ Retirement: Report",
-      "answer": "IPL",
-      "options": [
-        "Hyderabad",
-        "Sharma",
-        "IPL",
-        "Players"
-      ]
-    },
-    {
-      "blanked": "Iran Talks Stalled, Team Trump Ropes In ______ 'Conman' For Negotiation",
-      "answer": "India-Born",
-      "options": [
-        "America",
-        "Jr-starrer",
-        "India-Born",
-        "Sign"
+        "NOC",
+        "Assam",
+        "Englishmen",
+        "Titanium"
       ]
     }
   ]
