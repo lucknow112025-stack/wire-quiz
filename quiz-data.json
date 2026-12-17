@@ -1,153 +1,153 @@
 {
-  "generatedAt": "2026-12-17T19:57:59.108Z",
+  "generatedAt": "2026-12-17T23:23:21.252Z",
   "source": "Google News (India edition)",
   "headlineCount": 38,
   "headlines": [
     "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
-    "Bengal mine explosion LIVE: Officials say three more bodies recovered, death toll rises to 36",
-    "'HC Is Broadly Correct, But It's Better We Also Say Something': Supreme Court On Plea Against...",
+    "Bengal mine explosion HIGHLIGHTS: Officials say 18 more bodies recovered, death toll rises to 36",
     "What to Know as Howard Lutnick Testifies About Nvidia and Chip Controls",
-    "Indian-origin father killed wife & daughter before suicide in California: Family was under debt, $3.5M ho",
+    "Trump’s new H-1B wage rule explained: The road to a US job gets steep for Indian techies",
     "Interim India-US trade deal: India to face 17% tariff, but buys $500 billion US goods over five years",
-    "Zelenskyy meets PM Modi in Brussels, says ‘ready for de-escalation and appropriate reciprocal steps’",
+    "Debt-Ridden Indian-Origin Man Kills Wife, Daughter, Then Shoots Self In US",
     "Indian Railways to manufacture new bullet train of 350 kmph speed",
-    "After Z-Plus Cover, Lalu Yadav May Get VVIP Zone Bungalow In Patna: Sources",
+    "UP CM Kamla Yojana Registration 2026 Live: Check Direct Link to Apply Online, Eligibility, and Latest A to Z Details Here",
     "Veeramani case: Madras High Court calls for suspension of IPS officer Arun, six other police personnel",
-    "UK’s Burnham announces plan to replace House of Lords with elected senate",
-    "Iran hits at least eight oil tankers in a day, sources say",
+    "Haryana Gangster's 'Lover' Arrested From Thailand In Rohtak Shootout Case",
+    "Andy Burnham says U.K. will abolish Parliament's unelected House of Lords",
     "Trump says Taiwan wasn't discussed much in his meeting with China's Xi",
+    "Nepal demands probe after Israeli attack kills UN peacekeepers in Syria",
     "‘Nonsense’: Zelenskyy reacts as Trump says Putin wants to end war but Ukraine doesn't",
-    "New York City Council votes on delivery bill today: What Mayor Zohran Mamdani’s office said amid Amazon’s",
+    "Indian Billionaire Mukesh Ambani’s Reliance, Partners To Develop Oilfield In Venezuela",
     "EXCLUSIVE: India's Adani in talks with IndiGo co-founder Gangwal over airline venture, sources say",
-    "Gold Rate Today December 17: Check latest Gold prices in Delhi, Mumbai, Kolkata, Chennai, Bengaluru, Hyderabad, Pune & Other Cities",
-    "How to use ChatGPT Skydive for beginners: A step-by-step guide",
-    "Spotify now lets users upload and stream their own audio across devices",
-    "Leaked Lenovo Legion 7n Could Be First Gaming Laptop to Carry NVIDIA's RTX Spark Superchip",
-    "LG’s New UltraGear 45GX950C OLED Monitor Hits 1,700 Nits Of Peak Brightness, Up From 1,300 Nits On The Original 45GX950A",
-    "Google launches Gemini Titanium AI model to detect software vulnerabilities and counter cyberattacks",
+    "New York City Council votes on delivery bill today: What Mayor Zohran Mamdani’s office said amid Amazon’s",
+    "Markets News, Dec. 17, 2026: Nasdaq Jumps 4%, S&P 500 Rises 3%, Dow Climbs More Than 1,000 Points as Nvidia Paces AI Rally",
+    "2026/27 DBC vs GG Match Squads | ILT20 Sqauds",
+    "Google will let users publish 10 apps for free via Antigravity",
+    "cybersecurity frontier model News and Updates",
+    "Google’s EmbeddingGemma for Biomedicine lifts MedGemma 2",
     "‘Avengers: Doomsday’ Has Already Crossed $101M At Overseas Box Office",
     "Shah Rukh Khan’s KING Distributors Demand Maximum Screens, Ramayana-Style Ticket Prices and 6 AM Shows - Dadasaheb Phalke International Film Festival | DPIFF",
     "Chor Nikal Ke Bhaga 2 Movie Review: Yami Gautam & Sunny Kaushal's Double Crosses Make Abbas-Mastan Thrillers Look Easy To Solve, I Empathize Sharad Kelkar!"
   ],
   "quiz": [
     {
-      "blanked": "Astronomers discover most 'chemically pristine' galaxy ever seen | A Durham University researcher led the study | ______",
-      "answer": "Inshorts",
+      "blanked": "Andy Burnham says U.K. will abolish ______ unelected House of Lords",
+      "answer": "Parliaments",
       "options": [
-        "Inshorts",
-        "Broadly",
-        "VVIP",
-        "Testifies"
-      ]
-    },
-    {
-      "blanked": "New York City Council votes on delivery bill today: ______ Mayor Zohran Mamdani’s office said amid Amazon’s",
-      "answer": "What",
-      "options": [
-        "What",
-        "IPS",
-        "Supreme",
-        "Kelkar"
-      ]
-    },
-    {
-      "blanked": "'HC Is Broadly Correct, But It's Better We Also Say Something': Supreme Court On ______ Against...",
-      "answer": "Plea",
-      "options": [
-        "SRHs",
-        "Burnham",
-        "Plea",
-        "High"
-      ]
-    },
-    {
-      "blanked": "UK’s Burnham announces plan to replace ______ of Lords with elected senate",
-      "answer": "House",
-      "options": [
-        "Believe",
-        "House",
-        "Know",
-        "Movie"
-      ]
-    },
-    {
-      "blanked": "Unwrapped ______ Festive Brain Teaser",
-      "answer": "2026",
-      "options": [
-        "Cover",
-        "City",
-        "2026",
-        "Woke"
-      ]
-    },
-    {
-      "blanked": "Google launches ______ Titanium AI model to detect software vulnerabilities and counter cyberattacks",
-      "answer": "Gemini",
-      "options": [
-        "Broadly",
-        "DPIFF",
-        "Gemini",
-        "Yeswanth"
-      ]
-    },
-    {
-      "blanked": "‘Avengers: Doomsday’ Has Already Crossed $101M At Overseas ______ Office",
-      "answer": "Box",
-      "options": [
-        "Supreme",
-        "WHO",
-        "Son",
-        "Box"
-      ]
-    },
-    {
-      "blanked": "Shah Rukh Khan’s KING Distributors Demand Maximum Screens, Ramayana-Style Ticket Prices and 6 AM Shows - ______ Phalke International Film Festival | DPIFF",
-      "answer": "Dadasaheb",
-      "options": [
-        "Chennai",
-        "Delhi",
-        "Dadasaheb",
-        "Also"
-      ]
-    },
-    {
-      "blanked": "‘Nonsense’: Zelenskyy reacts as ______ says Putin wants to end war but Ukraine doesn't",
-      "answer": "Trump",
-      "options": [
-        "Gautam",
+        "Long-Term",
         "Gangwal",
-        "Make",
-        "Trump"
+        "Rohit",
+        "Parliaments"
       ]
     },
     {
-      "blanked": "Cancer Risk Rises Among People ______ Long-Term Dialysis",
-      "answer": "Receiving",
+      "blanked": "Earth's ______ Glint Will Help the Habitable Worlds Observatory in its Search",
+      "answer": "Ocean",
       "options": [
-        "Titanium",
-        "IndiGo",
-        "Demand",
-        "Receiving"
+        "Distributors",
+        "Taiwan",
+        "Ocean",
+        "Mukesh"
       ]
     },
     {
-      "blanked": "Modi’s mega trade deals could turn ______ into a $2 trillion export powerhouse",
-      "answer": "India",
+      "blanked": "Unwrapped 2026: Festive ______ Teaser",
+      "answer": "Brain",
       "options": [
-        "Already",
-        "India",
-        "Look",
-        "VVIP"
+        "Festive",
+        "Updates",
+        "Brain",
+        "IndiGo"
+      ]
+    },
+    {
+      "blanked": "Cancer ______ Rises Among People Receiving Long-Term Dialysis",
+      "answer": "Risk",
+      "options": [
+        "Billionaire",
+        "Post",
+        "KING",
+        "Risk"
+      ]
+    },
+    {
+      "blanked": "Astronomers discover chemically most pristine galaxy created after ______ Bang",
+      "answer": "Big",
+      "options": [
+        "Rises",
+        "Railways",
+        "Cancer",
+        "Big"
       ]
     },
     {
       "blanked": "Strange, unknown radio signal detected from a star close to ______ with an enormous alien world in orbit",
       "answer": "Earth",
       "options": [
-        "Chennai",
-        "Earth",
-        "Teaser",
-        "Among"
+        "Ness",
+        "Observatory",
+        "Pereira",
+        "Earth"
+      ]
+    },
+    {
+      "blanked": "Nepal demands probe after ______ attack kills UN peacekeepers in Syria",
+      "answer": "Israeli",
+      "options": [
+        "Brain",
+        "Direct",
+        "Israeli",
+        "Officials"
+      ]
+    },
+    {
+      "blanked": "Chor Nikal Ke Bhaga 2 Movie Review: Yami Gautam & Sunny ______ Double Crosses Make Abbas-Mastan Thrillers Look Easy To Solve, I Empathize Sharad Kelkar!",
+      "answer": "Kaushals",
+      "options": [
+        "Kaushals",
+        "Rally",
+        "Roeper",
+        "17%"
+      ]
+    },
+    {
+      "blanked": "Debt-Ridden Indian-Origin Man Kills Wife, ______ Then Shoots Self In US",
+      "answer": "Daughter",
+      "options": [
+        "Daughter",
+        "Crosses",
+        "Man",
+        "KING"
+      ]
+    },
+    {
+      "blanked": "Google’s ______ for Biomedicine lifts MedGemma 2",
+      "answer": "EmbeddingGemma",
+      "options": [
+        "Sajdehs",
+        "EmbeddingGemma",
+        "Than",
+        "Avengers"
+      ]
+    },
+    {
+      "blanked": "‘Nonsense’: Zelenskyy reacts as Trump says Putin wants to end war but ______ doesn't",
+      "answer": "Ukraine",
+      "options": [
+        "Sqauds",
+        "Ukraine",
+        "Kills",
+        "Crosses"
+      ]
+    },
+    {
+      "blanked": "Trump’s new H-1B wage rule explained: The road to a US job gets steep for ______ techies",
+      "answer": "Indian",
+      "options": [
+        "Putin",
+        "Indian",
+        "Ambanis",
+        "Receiving"
       ]
     }
   ]
