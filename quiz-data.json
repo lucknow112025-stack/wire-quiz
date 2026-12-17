@@ -1,153 +1,153 @@
 {
-  "generatedAt": "2026-12-17T15:32:36.306Z",
+  "generatedAt": "2026-12-17T19:57:59.108Z",
   "source": "Google News (India edition)",
   "headlineCount": 38,
   "headlines": [
     "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
-    "Bengal mine explosion LIVE: Centre to undertake safety audit of all mines across country, says Union Minister Kishan Reddy",
-    "'Russia continues to block the proposal by India': Zelenskyy meets PM Modi in Brussels, agree to stay in",
+    "Bengal mine explosion LIVE: Officials say three more bodies recovered, death toll rises to 36",
+    "'HC Is Broadly Correct, But It's Better We Also Say Something': Supreme Court On Plea Against...",
+    "What to Know as Howard Lutnick Testifies About Nvidia and Chip Controls",
+    "Indian-origin father killed wife & daughter before suicide in California: Family was under debt, $3.5M ho",
     "Interim India-US trade deal: India to face 17% tariff, but buys $500 billion US goods over five years",
-    "Oil tanker sunk, four crew missing after attack off Djibouti",
-    "Why Was CM Vijay's NOC Application Fast-Tracked When 34,000 Similar Applications Pending? Madras High...",
-    "‘Only Congress stood like a rock’: Rahul Gandhi slams non-NDA MPs who cross-voted in favour of delimitation | India News",
-    "One killed as BSF foils infiltration bid along India-Pakistan border in Ferozepur",
-    "Union ministers to receive Modi at Delhi airport",
-    "Exclusive: Assam Rifles personnel ‘shared real-time convoy info’ with insurgents before Biren ambush—NIA",
-    "UK To Replace House Of Lords With Elected Senate, Says PM Andy Burnham",
-    "Indian-origin father killed wife & daughter before suicide in California: Family was under debt, $3.5M home faced foreclosure",
-    "\"I Wouldn't Let The Guy Around My Wife\": US Senator On Jensen Huang's Affairs With Foreign Women",
-    "Trump administration used fraud-accused Indian-origin businessman as unofficial US-Iran backchannel: Report",
-    "Gold Rate Today December 17: Check latest Gold prices in Delhi, Mumbai, Kolkata, Chennai, Bengaluru, Hyderabad, Pune & Other Cities",
+    "Zelenskyy meets PM Modi in Brussels, says ‘ready for de-escalation and appropriate reciprocal steps’",
+    "Indian Railways to manufacture new bullet train of 350 kmph speed",
+    "After Z-Plus Cover, Lalu Yadav May Get VVIP Zone Bungalow In Patna: Sources",
+    "Veeramani case: Madras High Court calls for suspension of IPS officer Arun, six other police personnel",
+    "UK’s Burnham announces plan to replace House of Lords with elected senate",
+    "Iran hits at least eight oil tankers in a day, sources say",
+    "Trump says Taiwan wasn't discussed much in his meeting with China's Xi",
+    "‘Nonsense’: Zelenskyy reacts as Trump says Putin wants to end war but Ukraine doesn't",
+    "New York City Council votes on delivery bill today: What Mayor Zohran Mamdani’s office said amid Amazon’s",
     "EXCLUSIVE: India's Adani in talks with IndiGo co-founder Gangwal over airline venture, sources say",
-    "CNBC anchor Becky Quick reveals why Warren Buffett named her in his will and $20 million emergency trust;",
-    "Vikas Bansal resigns as Amazon Pay CEO to pursue opportunity outside",
-    "\"Dead Product\": Vision Pro Headset Has Almost Vanished From US Apple Stores",
-    "LG's new 45-inch Tandem OLED gaming monitor can help you beat tough bosses",
+    "Gold Rate Today December 17: Check latest Gold prices in Delhi, Mumbai, Kolkata, Chennai, Bengaluru, Hyderabad, Pune & Other Cities",
+    "How to use ChatGPT Skydive for beginners: A step-by-step guide",
+    "Spotify now lets users upload and stream their own audio across devices",
+    "Leaked Lenovo Legion 7n Could Be First Gaming Laptop to Carry NVIDIA's RTX Spark Superchip",
+    "LG’s New UltraGear 45GX950C OLED Monitor Hits 1,700 Nits Of Peak Brightness, Up From 1,300 Nits On The Original 45GX950A",
     "Google launches Gemini Titanium AI model to detect software vulnerabilities and counter cyberattacks",
-    "Superheat's $799/mo water heater uses two RTX 4090s to run AI",
-    "Avengers: Doomsday, Dune 3 face opening-day challenge to enter India's biggest blockbusters list",
-    "Avengers Doomsday Review, Collection LIVE Updates: Weakest Avengers film earns Rs 91.15 cr by 5 pm, reviews call it ‘desperate’",
-    "‘Dune: Part Three’ Spicing Up $17M+ U.S. Previews – Box Office Update"
+    "‘Avengers: Doomsday’ Has Already Crossed $101M At Overseas Box Office",
+    "Shah Rukh Khan’s KING Distributors Demand Maximum Screens, Ramayana-Style Ticket Prices and 6 AM Shows - Dadasaheb Phalke International Film Festival | DPIFF",
+    "Chor Nikal Ke Bhaga 2 Movie Review: Yami Gautam & Sunny Kaushal's Double Crosses Make Abbas-Mastan Thrillers Look Easy To Solve, I Empathize Sharad Kelkar!"
   ],
   "quiz": [
     {
-      "blanked": "Vikas Bansal resigns as Amazon Pay ______ to pursue opportunity outside",
-      "answer": "CEO",
+      "blanked": "Astronomers discover most 'chemically pristine' galaxy ever seen | A Durham University researcher led the study | ______",
+      "answer": "Inshorts",
       "options": [
-        "Cities",
-        "CEO",
-        "Today",
-        "Mohammed"
+        "Inshorts",
+        "Broadly",
+        "VVIP",
+        "Testifies"
       ]
     },
     {
-      "blanked": "\"I Wouldn't ______ The Guy Around My Wife\": US Senator On Jensen Huang's Affairs With Foreign Women",
-      "answer": "Let",
+      "blanked": "New York City Council votes on delivery bill today: ______ Mayor Zohran Mamdani’s office said amid Amazon’s",
+      "answer": "What",
       "options": [
-        "Interview",
-        "Collection",
-        "Women",
-        "Let"
+        "What",
+        "IPS",
+        "Supreme",
+        "Kelkar"
       ]
     },
     {
-      "blanked": "LG's new 45-inch ______ OLED gaming monitor can help you beat tough bosses",
-      "answer": "Tandem",
+      "blanked": "'HC Is Broadly Correct, But It's Better We Also Say Something': Supreme Court On ______ Against...",
+      "answer": "Plea",
       "options": [
-        "April",
-        "India-Pakistan",
-        "Tandem",
-        "Pro"
+        "SRHs",
+        "Burnham",
+        "Plea",
+        "High"
       ]
     },
     {
-      "blanked": "Interim India-US trade deal: India to face 17% tariff, but buys ______ billion US goods over five years",
-      "answer": "500",
+      "blanked": "UK’s Burnham announces plan to replace ______ of Lords with elected senate",
+      "answer": "House",
       "options": [
-        "Product",
-        "500",
-        "Quicks",
-        "Rahul"
+        "Believe",
+        "House",
+        "Know",
+        "Movie"
       ]
     },
     {
-      "blanked": "Union ministers to receive ______ at Delhi airport",
-      "answer": "Modi",
+      "blanked": "Unwrapped ______ Festive Brain Teaser",
+      "answer": "2026",
       "options": [
-        "17%",
-        "Modi",
-        "US-Iran",
-        "Younossi"
+        "Cover",
+        "City",
+        "2026",
+        "Woke"
       ]
     },
     {
-      "blanked": "Bengal mine explosion LIVE: Centre to undertake safety audit of all mines across country, says Union Minister Kishan ______",
-      "answer": "Reddy",
+      "blanked": "Google launches ______ Titanium AI model to detect software vulnerabilities and counter cyberattacks",
+      "answer": "Gemini",
       "options": [
-        "Durham",
-        "Reddy",
-        "Family",
-        "Comeback"
+        "Broadly",
+        "DPIFF",
+        "Gemini",
+        "Yeswanth"
       ]
     },
     {
-      "blanked": "APOD: 2026 December 17 - ______ Between Winter Walnut Trees",
-      "answer": "Geminids",
+      "blanked": "‘Avengers: Doomsday’ Has Already Crossed $101M At Overseas ______ Office",
+      "answer": "Box",
       "options": [
-        "Adani",
-        "Geminids",
-        "Vijays",
-        "RTX"
+        "Supreme",
+        "WHO",
+        "Son",
+        "Box"
       ]
     },
     {
-      "blanked": "The popular idea of ‘masked’ autism and ______ doesn’t add up",
-      "answer": "ADHD",
+      "blanked": "Shah Rukh Khan’s KING Distributors Demand Maximum Screens, Ramayana-Style Ticket Prices and 6 AM Shows - ______ Phalke International Film Festival | DPIFF",
+      "answer": "Dadasaheb",
       "options": [
-        "BSF",
-        "Applications",
-        "Schedule",
-        "ADHD"
+        "Chennai",
+        "Delhi",
+        "Dadasaheb",
+        "Also"
       ]
     },
     {
-      "blanked": "Indian-origin father killed wife & daughter before suicide in California: ______ was under debt, $3.5M home faced foreclosure",
-      "answer": "Family",
+      "blanked": "‘Nonsense’: Zelenskyy reacts as ______ says Putin wants to end war but Ukraine doesn't",
+      "answer": "Trump",
       "options": [
-        "Pending",
+        "Gautam",
         "Gangwal",
-        "Family",
-        "ADHD"
+        "Make",
+        "Trump"
       ]
     },
     {
-      "blanked": "Oil tanker sunk, four crew missing after attack off ______",
-      "answer": "Djibouti",
+      "blanked": "Cancer Risk Rises Among People ______ Long-Term Dialysis",
+      "answer": "Receiving",
       "options": [
-        "Footfalls",
-        "Schedule",
-        "Djibouti",
-        "Sets"
+        "Titanium",
+        "IndiGo",
+        "Demand",
+        "Receiving"
       ]
     },
     {
-      "blanked": "'It's a sign of times to come': ______ Africa skipper Temba Bavuma on Marco Jansen's IPL retirement",
-      "answer": "South",
+      "blanked": "Modi’s mega trade deals could turn ______ into a $2 trillion export powerhouse",
+      "answer": "India",
       "options": [
-        "Applications",
-        "South",
-        "Spicing",
-        "Report"
+        "Already",
+        "India",
+        "Look",
+        "VVIP"
       ]
     },
     {
-      "blanked": "Exclusive: ______ Rifles personnel ‘shared real-time convoy info’ with insurgents before Biren ambush—NIA",
-      "answer": "Assam",
+      "blanked": "Strange, unknown radio signal detected from a star close to ______ with an enormous alien world in orbit",
+      "answer": "Earth",
       "options": [
-        "NOC",
-        "Assam",
-        "Englishmen",
-        "Titanium"
+        "Chennai",
+        "Earth",
+        "Teaser",
+        "Among"
       ]
     }
   ]
