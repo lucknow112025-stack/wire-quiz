@@ -1,153 +1,153 @@
 {
-  "generatedAt": "2026-12-17T02:40:28.343Z",
+  "generatedAt": "2026-12-17T08:52:52.182Z",
   "source": "Google News (India edition)",
   "headlineCount": 38,
   "headlines": [
-    "PM Modi four-nation tour HIGHLIGHTS: ‘A historic turning point’ in India-EU relations, says PM as FTA is signed",
-    "India coal mine blast toll rises to 18, hopes of survivors fade",
-    "India aims to achieve 100 gigawatts of nuclear power capacity by 2047, says PM Modi at G20 Leaders’ Summit",
-    "India-US trade deal: What do both sides gain from the $500bn pact?",
-    "Punjab Congress leader shot dead in Chandigarh, puts Punjab, Chandigarh’s poor law and order in spotlight",
-    "Crab cocktails, sea bass and apple mousse: What's on Donald Trump's lavish G20 dinner menu?",
-    "Belgian PM keeps promise, delivers chocolate replica of India Gate to PM Modi",
-    "Plea In Supreme Court Challenges Constitution 107th Amendment, Delimitation Acts; Alleges Bills Passed...",
-    "No Birth Record Of CJP's Saurav Das Found In Puducherry, Parentage Details Inconsistent: Passport Office...",
-    "UP CM Kamla Yojana Registration 2026 Live: Check Direct Link to Apply Online, Eligibility, and Latest A to Z Details Here",
-    "Two Indians arrested with Nvidia chips worth over $200 million in stolen trucks",
+    "India coal mine blast toll rises to 33, dozens trapped",
+    "EU and India Sign Trade Agreement in Shift Away From Trump",
+    "Oil tanker sunk, four crew missing after attack off Djibouti",
+    "Indian-origin investor shoots wife, daughter, then kills self at California home",
+    "India agrees to spend $500 billion to buy American products: Trump",
     "G20 to G2: Trump and Xi turn summit into a two-man show",
-    "Saudi Arabia intercepts cruise missile launched by Yemen's Houthis towards Riyadh",
+    "Vijay Gives 123 Mahindra Scorpios To Tamil Nadu MLAs, DMK, AIADMK Say No",
+    "Delhi-NCR wakes up to dense fog, biting cold as winter tightens grip across North India",
+    "'Not a single Muslim nominated’: Iltija Mufti’s question sharpens row over five J&K MLAs",
+    "Tribal women punished with squats for collecting wood in MP forest; Rahul slams BJP",
+    "Iran Talks Stalled, Team Trump Ropes In India-Born 'Conman' For Negotiation",
+    "Nepal calls for investigation of deadly Israeli strike on UN peacekeepers in Syria",
     "Canada spy chief flags foreign interference threats from Russia, Iran and China, does not mention India",
+    "Security Council fails to break deadlock over next UN secretary-general",
+    "Gold Rate Today, December 17: Check 24K, 22K And 18K Gold Prices In Mumbai, Delhi, Chennai, Bengaluru And Hyderabad",
     "Stock Market Highlights, December 16: Sensex tanks 922 pts, Nifty slips to 25,666 led by IT stocks, financials",
-    "Cow Group to submit formal expression of interest for SpiceJet by December 18",
-    "Motherson To Acquire IMI In Philippines And Akebono Brake In Japan",
-    "Meta launches Muse AI agent in India, days after booting rival agents off WhatsApp",
-    "Apple may stop selling the Vision Pro for good, report says.",
-    "Cricket Photos - ST vs AS, 3rd Match Pictures",
-    "Apple Releases iOS 27.3 and macOS 27.3 To Fix 283 Security Vulnerabilities, Including Critical Remote Code Execution and Keylogging Flaws",
-    "Apple delays Watch AI features that capture nearby conversations",
-    "'Avengers: Doomsday' advance booking: Robert Downey Jr and Chris Evans starrer hits Rs 250 crore in India",
-    "Dune 3 India Box Office Day 1 Advance Booking: With 61K Sold Tickets, Timothee Chalamet Delivers 6th Biggest Hollywood Opener Of 2026 Already!",
-    "Tamil Nadu CM Vijay inaugurates 100th music festival of Music Academy"
+    "India's Reliance joins Repsol, ONGC in heavy oil project in Venezuela",
+    "Honasa Consumer shares surge 8% after Rs 1,636-crore block deal; stock doubles in 2026",
+    "Google launches Gemini Titanium AI model to detect software vulnerabilities and counter cyberattacks",
+    "Cricket Photos - AUS vs NZ, 2nd Test Pictures",
+    "Quordle Hint Today: Thursday, December 17 Clues And Answers",
+    "Mint Mobile has discounted the Pixel 11 Pro to $594",
+    "Avengers Doomsday Movie Review LIVE Updates: Doomsday post-credits scene only for Infinity Vision shows; Robert Downey Jr-starrer makes over Rs 62 cr by 1 pm",
+    "Dune 3 North America Box Office: Set To Outgross Dune's Entire Domestic Run In Less Than 5 Days?",
+    "KIFF returns to Kolkata with a star-studded inauguration for its 32nd edition"
   ],
   "quiz": [
     {
-      "blanked": "Crab cocktails, sea bass and apple mousse: What's on ______ Trump's lavish G20 dinner menu?",
-      "answer": "Donald",
+      "blanked": "Avengers Doomsday Movie Review LIVE Updates: Doomsday post-credits scene only for Infinity Vision shows; Robert Downey ______ makes over Rs 62 cr by 1 pm",
+      "answer": "Jr-starrer",
       "options": [
-        "Riyadh",
-        "Music",
-        "Vulnerabilities",
-        "Donald"
-      ]
-    },
-    {
-      "blanked": "Two ______ arrested with Nvidia chips worth over $200 million in stolen trucks",
-      "answer": "Indians",
-      "options": [
-        "Timothee",
-        "Outcomes",
-        "Already",
-        "Indians"
-      ]
-    },
-    {
-      "blanked": "Cricket ______ - ST vs AS, 3rd Match Pictures",
-      "answer": "Photos",
-      "options": [
-        "Hollywood",
-        "Photos",
-        "Vulnerabilities",
-        "Bills"
-      ]
-    },
-    {
-      "blanked": "Tamil Nadu CM ______ inaugurates 100th music festival of Music Academy",
-      "answer": "Vijay",
-      "options": [
-        "Watch",
-        "Many",
-        "Vijay",
-        "Court"
-      ]
-    },
-    {
-      "blanked": "'So Many ______ In Bae I Wish I Possessed'",
-      "answer": "Virtues",
-      "options": [
-        "Iran",
-        "Virtues",
-        "Trumps",
-        "Alleges"
-      ]
-    },
-    {
-      "blanked": "'Avengers: Doomsday' advance booking: ______ Downey Jr and Chris Evans starrer hits Rs 250 crore in India",
-      "answer": "Robert",
-      "options": [
-        "Chandigarhs",
-        "Zobair",
-        "Robert",
-        "Riyadh"
-      ]
-    },
-    {
-      "blanked": "Apple delays ______ AI features that capture nearby conversations",
-      "answer": "Watch",
-      "options": [
-        "IceCube",
-        "Leaders",
-        "Challenges",
-        "Watch"
+        "Market",
+        "Bengaluru",
+        "Jr-starrer",
+        "Mahindra"
       ]
     },
     {
       "blanked": "G20 to G2: ______ and Xi turn summit into a two-man show",
       "answer": "Trump",
       "options": [
-        "Bhutan",
-        "Congress",
-        "Trump",
-        "Summit"
+        "Jaipur",
+        "December",
+        "Scorpios",
+        "Trump"
       ]
     },
     {
-      "blanked": "UP CM Kamla Yojana Registration 2026 Live: Check ______ Link to Apply Online, Eligibility, and Latest A to Z Details Here",
-      "answer": "Direct",
+      "blanked": "Kishan on ______ 'We all feel for him and we all want him to get those wickets'",
+      "answer": "Siraj",
       "options": [
-        "Direct",
-        "Inconsistent",
-        "Modi",
-        "How"
+        "Retirement",
+        "Teams",
+        "Siraj",
+        "Pixel"
       ]
     },
     {
-      "blanked": "Rethinking Metabolic Liver ______ Interview with Zobair Younossi",
-      "answer": "Disease",
+      "blanked": "Cricket Photos - ______ vs NZ, 2nd Test Pictures",
+      "answer": "AUS",
       "options": [
-        "Day",
-        "Advance",
-        "Disease",
-        "Remote"
+        "AUS",
+        "Shift",
+        "Ekta",
+        "Rate"
       ]
     },
     {
-      "blanked": "India aims to achieve 100 gigawatts of nuclear power capacity by 2047, says PM ______ at G20 Leaders’ Summit",
-      "answer": "Modi",
+      "blanked": "Delhi-NCR wakes up to dense fog, biting cold as winter tightens grip across ______ India",
+      "answer": "North",
       "options": [
-        "OSIRIS-APEX",
-        "Modi",
-        "Trumps",
-        "FTA"
+        "North",
+        "South",
+        "Kolkata",
+        "Delhi"
       ]
     },
     {
-      "blanked": "Plea In Supreme ______ Challenges Constitution 107th Amendment, Delimitation Acts; Alleges Bills Passed...",
-      "answer": "Court",
+      "blanked": "NASA’s ______ Space Telescope just captured 300 million stars in a single image",
+      "answer": "Roman",
+      "options": [
+        "Liver",
+        "Market",
+        "Photos",
+        "Roman"
+      ]
+    },
+    {
+      "blanked": "Mint Mobile has discounted the Pixel 11 Pro to ______",
+      "answer": "594",
+      "options": [
+        "Repsol",
+        "594",
+        "Review",
+        "American"
+      ]
+    },
+    {
+      "blanked": "Oil tanker sunk, four crew missing after attack off ______",
+      "answer": "Djibouti",
       "options": [
         "Patients",
-        "Chandigarh",
-        "2027",
-        "Court"
+        "Council",
+        "Move",
+        "Djibouti"
+      ]
+    },
+    {
+      "blanked": "Vijay Gives ______ Mahindra Scorpios To Tamil Nadu MLAs, DMK, AIADMK Say No",
+      "answer": "123",
+      "options": [
+        "Bengaluru",
+        "123",
+        "Telefilms",
+        "Kapoors"
+      ]
+    },
+    {
+      "blanked": "KIFF returns to ______ with a star-studded inauguration for its 32nd edition",
+      "answer": "Kolkata",
+      "options": [
+        "Kolkata",
+        "Muftis",
+        "Hyderabad",
+        "Office"
+      ]
+    },
+    {
+      "blanked": "Cricket South Africa Rejects Marco Jansen's Potential PSL Move After ______ Retirement: Report",
+      "answer": "IPL",
+      "options": [
+        "Hyderabad",
+        "Sharma",
+        "IPL",
+        "Players"
+      ]
+    },
+    {
+      "blanked": "Iran Talks Stalled, Team Trump Ropes In ______ 'Conman' For Negotiation",
+      "answer": "India-Born",
+      "options": [
+        "America",
+        "Jr-starrer",
+        "India-Born",
+        "Sign"
       ]
     }
   ]
