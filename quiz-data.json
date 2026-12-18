@@ -1,153 +1,153 @@
 {
-  "generatedAt": "2026-12-18T15:32:09.679Z",
+  "generatedAt": "2026-12-18T23:40:23.166Z",
   "source": "Google News (India edition)",
   "headlineCount": 38,
   "headlines": [
-    "India coal mine blast kills 42, few hopes left for trapped workers",
-    "IAF clears Tejas Mk1A for induction, first five jets likely by December-end",
+    "Death toll at explosion-hit coal mine in eastern India rises to 42",
+    "Trump vetoes Epstein files bill, House overrides: What happens next?",
+    "Exclusive | IAF clears Tejas Mk1A for induction, first five jets likely by December-end",
+    "Canada to commit $250 billion in India investments under trade deal, minister says",
+    "Modi speaks to new Israel PM, commits to strengthening bilateral ties",
     "Three trade deals will propel economy to new heights, says PM Modi",
-    "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
-    "Day after getting SUV from Vijay, Tamil Nadu MLA's Scorpio meets with accident",
-    "Iran releases first footage of naval mines in Strait of Hormuz, warns shipping",
-    "Amit Shah meets Sharad Pawar at NCP (SP) chief's Mumbai residence",
-    "Jahnvi Malik, who lured gangster before Rohtak dhaba shootout, deported to India",
-    "RSS chief Bhagwat says Hindus have never harmed anyone, urges community to take pride in identity",
-    "PM Modi’s shoes worth Rs 1.65 lakh made from skin of calf of ‘gau mata’, says Rahul Gandhi",
-    "Biden ate your homework? US senator corners Lutnick over Nvidia chips reaching China",
-    "Earthquake of magnitude 7.2 strikes Japan's Hokkaido, no danger of tsunami",
-    "‘Grabbed her neck, bit her chest’: Pakistani media mogul accused of violent rape in Las Vegas",
-    "UK Man Goes To Pakistan To Marry, Relatives Kill Him Two Days After Wedding",
-    "Mercedes-Benz cuts imported car prices by up to ₹65 lakh following India–EU FTA",
-    "EXCLUSIVE: India's Adani in talks with IndiGo co-founder Gangwal over airline venture, sources say",
-    "Gold Rate Today December 18: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Other Cities",
-    "Ueda Speech: BoJ Governor discusses policy outlook after the expected interest rate hike",
-    "Microsoft rolls back Windows update after bug, asks users to reinstall Windows",
-    "Google Issues Second Emergency Chrome Update This Week Over 'Critical' Vulnerability",
-    "Strava’s new chatbot will discuss your fitness data with you",
-    "GG vs DBC live score, ILT20 2026/27: GG 40/1 (4.1 ov, Sagar Kalyan 6*, Rahmanullah Gurbaz 17*, Hassan Khan 0/1, Qualifier 2, Sharjah Cricket Stadium, December 18, 2026",
-    "Avengers Doomsday Collection Day 1 Live Updates: Lowest-rated Avengers film grosses over Rs 221 cr in India; crosses Rs 55 cr mark on Friday",
-    "'AbRam Loves Fight Scenes And His Sister\": Shah Rukh Khan On King",
-    "'Golmaal 5' trailer out: Akshay Kumar's villain role, Ajay Devgn's 'bolo zubaan kesari' and Rohit Shetty'"
+    "India's Big Role In Rs 1,050-Crore Drug Seizure. 4 Pakistanis Were On Boat",
+    "India, US sign pact on Submarine Rescue Support under defence partnership",
+    "Elephant that killed four in Kodagu traced to Nagarahole; 350 forest personnel deployed",
+    "Amit Shah meets Sharad Pawar at Silver Oak in Mumbai, fueling realignment speculation",
+    "US Planning Military Operation In Cuba, Pentagon Held Secret Meetings: Report",
+    "Luigi Mangione gets over 35 years in prison for killing UnitedHealthcare CEO Brian Thompson",
+    "Turkey wants to dispose of Russian S-400s, defence minister says",
+    "US-Iran War : Iran’s IRGC warns tankers over unauthorised ship-to-ship oil transfers in Hormuz",
+    "Adani Group in talks with IndiGo co-founder for airline venture - Team-BHP",
+    "WhatsApp rolls out SIM binding in India, warns of deactivation",
+    "EXCLUSIVE: India proposes airport slot shake-up to help new airlines as Adani eyes entry",
+    "Inflation At 6.1% Wasn't The Only Worry: RBI Minutes Flag A Deeper Problem After 75 Bps Rate Hike",
+    "iPhone 18 camera redesign suggests a Samsung Galaxy S23 approach",
+    "Ball by Ball Commentary & Live Score - NZ-W vs BAN-W, 2nd T20I",
+    "The Best Video Games of 2026",
+    "Oppo Reno17 is coming to India alongside the Reno17c, here's when - GSMArena.com news",
+    "'Avengers: Doomsday' hit by 1.077 million ticket refunds in China as box office estimates fall by nearly",
+    "Dune Part Three box office collection day 1: Timothee Chalamet film swept away by Doomsday craze, opens at just ₹6 crore | Hollywood",
+    "Nagarjuna clarifies buzz around buying Tabu a house, calls Netflix clip clickbait"
   ],
   "quiz": [
     {
-      "blanked": "Nearly 4 in 10 participants in 27-city study found to have fatty liver; Pacific OneHealth marks Gut Health ______",
-      "answer": "Week",
+      "blanked": "Elephant that killed four in ______ traced to Nagarahole; 350 forest personnel deployed",
+      "answer": "Kodagu",
       "options": [
-        "Week",
-        "Visakhapatnam",
-        "MRI",
-        "Functional"
+        "Irans",
+        "ADHD",
+        "Best",
+        "Kodagu"
       ]
     },
     {
-      "blanked": "RSS chief ______ says Hindus have never harmed anyone, urges community to take pride in identity",
-      "answer": "Bhagwat",
+      "blanked": "Modi speaks to new ______ PM, commits to strengthening bilateral ties",
+      "answer": "Israel",
       "options": [
-        "Bhagwat",
-        "Dialysis",
-        "Mohammed",
-        "Two"
+        "You",
+        "Report",
+        "Israel",
+        "Every"
       ]
     },
     {
-      "blanked": "Astronomers discover most pristinegalaxy created after Big ______",
-      "answer": "Bang",
+      "blanked": "Can You Have Autism Or ADHD And ______ Know It? Experts Explain Masking",
+      "answer": "Not",
       "options": [
-        "Bang",
-        "Hokkaido",
-        "Scorpio",
-        "Shetty"
+        "Russian",
+        "Test",
+        "HPV",
+        "Not"
       ]
     },
     {
-      "blanked": "Microsoft rolls back Windows update after bug, asks users to reinstall ______",
-      "answer": "Windows",
+      "blanked": "Nagarjuna clarifies buzz around buying ______ a house, calls Netflix clip clickbait",
+      "answer": "Tabu",
       "options": [
-        "Windows",
-        "Long-Term",
-        "401",
-        "221"
+        "Abhishek",
+        "Cardiovascular",
+        "Tabu",
+        "Support"
       ]
     },
     {
-      "blanked": "Jahnvi ______ who lured gangster before Rohtak dhaba shootout, deported to India",
-      "answer": "Malik",
+      "blanked": "Aishwarya Rai, Abhishek Bachchan twin at ______ school annual day; Kareena, Suriya attend",
+      "answer": "Ambani",
       "options": [
-        "Cup",
-        "Rahul",
-        "Akshay",
-        "Malik"
+        "PSL",
+        "Team-BHP",
+        "Ambani",
+        "Video"
       ]
     },
     {
-      "blanked": "The Future of Functional MRI – Interview with Peter ______",
-      "answer": "Bandettini",
+      "blanked": "Cancer ______ Rises Among People Receiving Long-Term Dialysis",
+      "answer": "Risk",
       "options": [
-        "Bandettini",
-        "Speech",
-        "Kumars",
+        "Submarine",
+        "People",
+        "SkyFall",
         "Risk"
       ]
     },
     {
-      "blanked": "IAF clears Tejas Mk1A for induction, first five jets likely by ______",
-      "answer": "December-end",
+      "blanked": "CA chief offers support to ______ amid IPL vs PSL power struggle",
+      "answer": "Marsh",
       "options": [
-        "December-end",
-        "December",
-        "Audiences",
-        "Week"
+        "Timely",
+        "Report",
+        "RBI",
+        "Marsh"
       ]
     },
     {
-      "blanked": "'Golmaal 5' trailer out: Akshay ______ villain role, Ajay Devgn's 'bolo zubaan kesari' and Rohit Shetty'",
-      "answer": "Kumars",
+      "blanked": "Adani Group in talks with ______ co-founder for airline venture - Team-BHP",
+      "answer": "IndiGo",
       "options": [
-        "Kumars",
-        "7.2",
-        "MLAs",
-        "Lowest-rated"
-      ]
-    },
-    {
-      "blanked": "Amit Shah meets ______ Pawar at NCP (SP) chief's Mumbai residence",
-      "answer": "Sharad",
-      "options": [
-        "Sharad",
-        "Syria",
-        "Rohit",
-        "Star"
-      ]
-    },
-    {
-      "blanked": "Nathan Smith and ______ Head leave Adelaide Test evenly poised",
-      "answer": "Travis",
-      "options": [
-        "Nadu",
-        "Travis",
-        "Second",
-        "Something"
-      ]
-    },
-    {
-      "blanked": "AI is Decoding the Language of Animals, Something Humans Have ______ Been Able to!",
-      "answer": "Never",
-      "options": [
-        "DBC",
-        "World",
-        "Never",
-        "Stalemate"
-      ]
-    },
-    {
-      "blanked": "Biden ate your homework? US senator corners Lutnick over ______ chips reaching China",
-      "answer": "Nvidia",
-      "options": [
-        "Kata",
-        "Siraj",
+        "Best",
+        "Brian",
         "IndiGo",
-        "Nvidia"
+        "Team"
+      ]
+    },
+    {
+      "blanked": "Inflation At 6.1% Wasn't The Only ______ RBI Minutes Flag A Deeper Problem After 75 Bps Rate Hike",
+      "answer": "Worry",
+      "options": [
+        "Chalamet",
+        "Tabu",
+        "Worry",
+        "Score"
+      ]
+    },
+    {
+      "blanked": "Death toll at explosion-hit coal mine in eastern ______ rises to 42",
+      "answer": "India",
+      "options": [
+        "Held",
+        "India",
+        "ADHD",
+        "250"
+      ]
+    },
+    {
+      "blanked": "Linagliptin Shows ______ Rates of Recurrent Cardiovascular Events",
+      "answer": "Similar",
+      "options": [
+        "Canada",
+        "Similar",
+        "Thompson",
+        "Video"
+      ]
+    },
+    {
+      "blanked": "Cervical Cancer: Why HPV Vaccination, Early Screening And ______ Treatment Matter For Every Woman",
+      "answer": "Timely",
+      "options": [
+        "Matter",
+        "Secret",
+        "Timely",
+        "Mars"
       ]
     }
   ]
