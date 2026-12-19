@@ -1,153 +1,153 @@
 {
-  "generatedAt": "2026-12-19T18:49:32.464Z",
+  "generatedAt": "2026-12-19T21:49:04.154Z",
   "source": "Google News (India edition)",
   "headlineCount": 38,
   "headlines": [
-    "'False And Baseless': India Border Force Rebuffs Pak's 'Civilian Killed' Claim",
     "Grief and anger mount as death toll rises to 50 in India mine blast",
     "Sonia Gandhi booked over alleged fraudulent inclusion of name in 1980 voter list, FIR registered",
-    "'It's Endgame': PM Modi invokes 'Avengers: Doomsday' to list 11 challenges India...",
-    "Man grabs 8-year-old girl out with her mother, slams her head on road in Gurugram",
-    "Iran attacks most tankers in single day since start of war",
-    "NCPCR releases draft guidelines on social media use by children; seeks public comments",
-    "60 vs 85: It's Now Between Rahul Gandhi, Akhilesh Yadav As UP Seat Talks Crawl",
-    "Egg donation case: Malkajgiri Police name KTR’s wife for the first time",
-    "Journalists allegedly attacked, threatened by Minister Keerthana’s supporters outside Srivilliputhur temple",
-    "‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria",
-    "Watch: Shops boarded up in Paris as France prepares for fresh protests, possible looting; 70,000 police d",
-    "Head 151, Inglis 99 keep New Zealand's lead in check",
+    "'False And Baseless': India Border Force Rebuffs Pak's 'Civilian Killed' Claim",
+    "US planning possible military operation in Cuba, high-level meeting held: Report",
     "The Don is done: Trump empire begins to crumble",
+    "India to allow 15 EU bank branches over four years under FTA",
+    "2-day BJP national executive meet from today, focus on state polls",
+    "'It's Endgame': PM Modi invokes 'Avengers: Doomsday' to list 11 challenges India...",
+    "'BJP could strip right to vote': Akhilesh Yadav calls UP polls 'election for entire nation'",
+    "Egg donation case: Malkajgiri Police name KTR’s wife for the first time",
+    "Watch: Shops boarded up in Paris as France prepares for fresh protests, possible looting; 70,000 police d",
+    "‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria",
+    "Head 151, Inglis 99 keep New Zealand's lead in check",
+    "Four Bangladeshi Men Arrested Over 'Spying' For Foreign Agencies, One Linked To Hasina's Awami League",
+    "Essar Ports wins bid for Rs 8,000-crore largest-ever logistics hub in Greater Noida",
     "RBI Governor calls for ‘firm and forceful’ response to inflation; MPC minutes reveal 5-1 Vote for 50-bps Hike",
-    "Essar Ports wins Rs 8,000-crore contract for India's largest multi-modal logistics hub in Dadri,...",
+    "IndiGo board approves agreements with CFM for 1,000+ LEAP-1A engines, dedicated MRO facility",
     "RBI Governor Malhotra asks banks to step up financial inclusion, cover unbanked population",
-    "Aurobindo Pharma acquires 70% stake in US supplements firm Lightning Intermediate I for $115.5 million",
     "Tech Wrap: From Vivo V80 FE to OnePlus Turbo, top launches this week",
     "iPhone Air 2, 18 and 18e dummy units detail their design changes - GSMArena.com news",
-    "Galaxy S26 Ultra vs Galaxy S24 Ultra: Upgrade Now or Wait for the S27?",
-    "Fortnite Infinite Hours (December 19, 2026): Timings for all regions",
+    "5 Reasons Upgrading To The Galaxy S26 Ultra Is Worth It",
+    "Google launches Gemini Helium, touting “best-in-class intelligence” for high volume workflows",
     "Dune 3 Box Office Collection Day 1: Avengers Doomsday Leaves Timothee Chalamet's Film In The Dust, Earns Rs 12 Crore",
-    "Navya Naveli Nanda graduates from IIM Ahmedabad with family by her side; mom Shweta Bachchan writes, 'I k",
+    "'Avengers: Doomsday' box office collection Day 2: Robert Downey Jr starrer crosses Rs 232 crore mark in I",
     "AbRam recreates Raj from DDLJ for school annual day, Shah Rukh Khan dances to Deewangi Deewangi with kids | Bollywood"
   ],
   "quiz": [
     {
-      "blanked": "iPhone ______ 2, 18 and 18e dummy units detail their design changes - GSMArena.com news",
-      "answer": "Air",
+      "blanked": "Head 151, ______ 99 keep New Zealand's lead in check",
+      "answer": "Inglis",
       "options": [
-        "Naveli",
-        "Air",
-        "Long-Term",
-        "Border"
+        "Inglis",
+        "News",
+        "Dune",
+        "Arrested"
       ]
     },
     {
-      "blanked": "Aurobindo Pharma acquires ______ stake in US supplements firm Lightning Intermediate I for $115.5 million",
-      "answer": "70%",
+      "blanked": "‘We need justice’: ______ mourn Nepali soldiers killed by Israel in Syria",
+      "answer": "Families",
       "options": [
-        "Wait",
-        "Long-Term",
-        "Receiving",
-        "70%"
+        "Wrap",
+        "Player",
+        "Families",
+        "MRO"
       ]
     },
     {
-      "blanked": "Galaxy S26 Ultra vs Galaxy S24 ______ Upgrade Now or Wait for the S27?",
-      "answer": "Ultra",
+      "blanked": "RBI Governor ______ asks banks to step up financial inclusion, cover unbanked population",
+      "answer": "Malhotra",
       "options": [
-        "Astronaut",
-        "South",
-        "Ultra",
-        "Fatty"
+        "MPC",
+        "MRO",
+        "Among",
+        "Malhotra"
       ]
     },
     {
-      "blanked": "Lancet Study Finds 4 in 10 Indians Have Fatty Liver ______",
-      "answer": "Disease",
+      "blanked": "Live Cricket ______ Schedule, Latest News, Stats & Videos",
+      "answer": "Score",
       "options": [
-        "Vivo",
         "Disease",
-        "Being",
-        "Have"
+        "Videos",
+        "People",
+        "Score"
       ]
     },
     {
-      "blanked": "'False And Baseless': India Border Force Rebuffs Pak's 'Civilian Killed' ______",
-      "answer": "Claim",
+      "blanked": "Joe ______ channels Sachin Tendulkar and memories of grandad in emotional century",
+      "answer": "Root",
       "options": [
-        "1980",
-        "Claim",
-        "Patients",
+        "Endgame",
+        "Root",
+        "Lama",
         "Wrap"
       ]
     },
     {
-      "blanked": "2nd ODI (D/N), ______ Women tour of South Africa at Cape Town, Dec 19 2026",
-      "answer": "India",
-      "options": [
-        "Women",
-        "Office",
-        "India",
-        "Rajkot"
-      ]
-    },
-    {
-      "blanked": "RBI Governor calls for ‘firm and forceful’ response to inflation; MPC minutes reveal 5-1 Vote for 50-bps ______",
-      "answer": "Hike",
-      "options": [
-        "Long-Term",
-        "Old",
-        "Nadu",
-        "Hike"
-      ]
-    },
-    {
-      "blanked": "Dublagadi's Women Are Saving Odisha's ______ Crabs",
-      "answer": "Horseshoe",
-      "options": [
-        "Horseshoe",
-        "Border",
-        "Dev",
-        "One"
-      ]
-    },
-    {
-      "blanked": "Egg donation case: Malkajgiri Police name ______ wife for the first time",
-      "answer": "KTRs",
-      "options": [
-        "Crabs",
-        "Four",
-        "KTRs",
-        "Inglis"
-      ]
-    },
-    {
-      "blanked": "Gill and ______ hit tons as India sew up series",
-      "answer": "Kohli",
+      "blanked": "AbRam recreates Raj from DDLJ for school annual day, Shah Rukh ______ dances to Deewangi Deewangi with kids | Bollywood",
+      "answer": "Khan",
       "options": [
         "Doomsday",
-        "70%",
-        "Kohli",
-        "Wait"
+        "Khan",
+        "Stats",
+        "Controversy"
       ]
     },
     {
-      "blanked": "Grief and anger mount as death toll rises to 50 in ______ mine blast",
-      "answer": "India",
+      "blanked": "China Cancels Dune 3 Advance Screenings After Costume Designer's Dalai Lama Remark ______ Controversy",
+      "answer": "Sparks",
       "options": [
-        "India",
-        "Among",
-        "Air",
-        "South"
+        "Don",
+        "Families",
+        "Sparks",
+        "Four"
       ]
     },
     {
-      "blanked": "Fortnite Infinite Hours ______ 19, 2026): Timings for all regions",
-      "answer": "December",
+      "blanked": "Watch: Shops boarded up in ______ as France prepares for fresh protests, possible looting; 70,000 police d",
+      "answer": "Paris",
       "options": [
-        "Shah",
-        "Trump",
-        "Air",
-        "December"
+        "Titans",
+        "Paris",
+        "Police",
+        "Yadav"
+      ]
+    },
+    {
+      "blanked": "5 Reasons Upgrading To The Galaxy S26 Ultra Is ______ It",
+      "answer": "Worth",
+      "options": [
+        "Timothee",
+        "Worth",
+        "Earns",
+        "Claim"
+      ]
+    },
+    {
+      "blanked": "Prebiotic Molecule Methanimine Detected In Titan’s ______",
+      "answer": "Atmosphere",
+      "options": [
+        "Horseshoe",
+        "Atmosphere",
+        "Awami",
+        "Office"
+      ]
+    },
+    {
+      "blanked": "Dune 3 Box Office Collection Day 1: Avengers Doomsday Leaves ______ Chalamet's Film In The Dust, Earns Rs 12 Crore",
+      "answer": "Timothee",
+      "options": [
+        "Liver",
+        "Earns",
+        "Timothee",
+        "Advance"
+      ]
+    },
+    {
+      "blanked": "'It's Endgame': PM ______ invokes 'Avengers: Doomsday' to list 11 challenges India...",
+      "answer": "Modi",
+      "options": [
+        "Syria",
+        "Costume",
+        "Modi",
+        "Methanimine"
       ]
     }
   ]
