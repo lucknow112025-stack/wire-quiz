@@ -1,153 +1,153 @@
 {
-  "generatedAt": "2026-12-19T14:38:38.206Z",
+  "generatedAt": "2026-12-19T18:49:32.464Z",
   "source": "Google News (India edition)",
   "headlineCount": 38,
   "headlines": [
-    "BREAKING | Delhi Court Orders FIR Against Sonia Gandhi Over Alleged Voter Roll Entry Before Citizenship",
-    "Hopes for India coal-mine blast survivors fade as flooding hampers rescue",
-    "\"Attention-Seeking\": BJP Hits Back At Rahul Gandhi Over Attack On PM Modi's Shoes",
+    "'False And Baseless': India Border Force Rebuffs Pak's 'Civilian Killed' Claim",
+    "Grief and anger mount as death toll rises to 50 in India mine blast",
+    "Sonia Gandhi booked over alleged fraudulent inclusion of name in 1980 voter list, FIR registered",
+    "'It's Endgame': PM Modi invokes 'Avengers: Doomsday' to list 11 challenges India...",
     "Man grabs 8-year-old girl out with her mother, slams her head on road in Gurugram",
-    "Iran reportedly hits at least 8 oil tankers across Mideast within 24 hours",
-    "India to get its first woman CJI in 2027: Why BV Nagarathna’s 36-day tenure will matter",
+    "Iran attacks most tankers in single day since start of war",
     "NCPCR releases draft guidelines on social media use by children; seeks public comments",
-    "Delhi court grants Umar Khalid interim bail for 4 days to attend to his ailing mother",
-    "'We will hunt you': 4 JeM associates arrested in Pulwama; arms, grenades recovered",
-    "\"You will be laying foundation of new India\": Azam Khan hails Akhilesh, says SP will have historic win in UP polls",
-    "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says",
+    "60 vs 85: It's Now Between Rahul Gandhi, Akhilesh Yadav As UP Seat Talks Crawl",
+    "Egg donation case: Malkajgiri Police name KTR’s wife for the first time",
+    "Journalists allegedly attacked, threatened by Minister Keerthana’s supporters outside Srivilliputhur temple",
     "‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria",
-    "Four Bangladeshi Men Arrested Over 'Spying' For Foreign Agencies, One Linked To Hasina's Awami League",
     "Watch: Shops boarded up in Paris as France prepares for fresh protests, possible looting; 70,000 police d",
-    "Second Google engineer resigns publicly amid AI concerns",
-    "Essar Ports wins Rs 8,000-crore contract to develop multi-modal logistics hub in Greater Noida",
-    "From airports to airlines, India's Adani eyes aviation empire",
-    "India rate panel favoured forceful hike to anchor inflation expectations, minutes show",
+    "Head 151, Inglis 99 keep New Zealand's lead in check",
+    "The Don is done: Trump empire begins to crumble",
+    "RBI Governor calls for ‘firm and forceful’ response to inflation; MPC minutes reveal 5-1 Vote for 50-bps Hike",
+    "Essar Ports wins Rs 8,000-crore contract for India's largest multi-modal logistics hub in Dadri,...",
+    "RBI Governor Malhotra asks banks to step up financial inclusion, cover unbanked population",
+    "Aurobindo Pharma acquires 70% stake in US supplements firm Lightning Intermediate I for $115.5 million",
+    "Tech Wrap: From Vivo V80 FE to OnePlus Turbo, top launches this week",
     "iPhone Air 2, 18 and 18e dummy units detail their design changes - GSMArena.com news",
-    "Vivo's new mid-range smartphone with Zeiss camera and 7,000 mAh battery gets wider release",
-    "Google launches Gemini Helium, touting “best-in-class intelligence” for high volume workflows",
-    "5 Reasons Upgrading To The Galaxy S26 Ultra Is Worth It",
-    "Navya Naveli Nanda Receives Her IIM Ahmedabad Degree, Proud Mom Shweta Bachchan Pens Heartfelt Note",
-    "Isha Koppikar Takes A Dig At Alia Bhatt-Ranveer Singh's Mockery Of Ibrahim Ali Khan: '4-5 Hit Films Don't Give You The Right To Demean'",
-    "Makers of Shah Rukh Khan's 'King' introduce Suhana Khan's fierce avatar with motion poster: 'Watch her be"
+    "Galaxy S26 Ultra vs Galaxy S24 Ultra: Upgrade Now or Wait for the S27?",
+    "Fortnite Infinite Hours (December 19, 2026): Timings for all regions",
+    "Dune 3 Box Office Collection Day 1: Avengers Doomsday Leaves Timothee Chalamet's Film In The Dust, Earns Rs 12 Crore",
+    "Navya Naveli Nanda graduates from IIM Ahmedabad with family by her side; mom Shweta Bachchan writes, 'I k",
+    "AbRam recreates Raj from DDLJ for school annual day, Shah Rukh Khan dances to Deewangi Deewangi with kids | Bollywood"
   ],
   "quiz": [
     {
-      "blanked": "Makers of Shah Rukh Khan's 'King' introduce ______ Khan's fierce avatar with motion poster: 'Watch her be",
-      "answer": "Suhana",
+      "blanked": "iPhone ______ 2, 18 and 18e dummy units detail their design changes - GSMArena.com news",
+      "answer": "Air",
+      "options": [
+        "Naveli",
+        "Air",
+        "Long-Term",
+        "Border"
+      ]
+    },
+    {
+      "blanked": "Aurobindo Pharma acquires ______ stake in US supplements firm Lightning Intermediate I for $115.5 million",
+      "answer": "70%",
+      "options": [
+        "Wait",
+        "Long-Term",
+        "Receiving",
+        "70%"
+      ]
+    },
+    {
+      "blanked": "Galaxy S26 Ultra vs Galaxy S24 ______ Upgrade Now or Wait for the S27?",
+      "answer": "Ultra",
+      "options": [
+        "Astronaut",
+        "South",
+        "Ultra",
+        "Fatty"
+      ]
+    },
+    {
+      "blanked": "Lancet Study Finds 4 in 10 Indians Have Fatty Liver ______",
+      "answer": "Disease",
+      "options": [
+        "Vivo",
+        "Disease",
+        "Being",
+        "Have"
+      ]
+    },
+    {
+      "blanked": "'False And Baseless': India Border Force Rebuffs Pak's 'Civilian Killed' ______",
+      "answer": "Claim",
+      "options": [
+        "1980",
+        "Claim",
+        "Patients",
+        "Wrap"
+      ]
+    },
+    {
+      "blanked": "2nd ODI (D/N), ______ Women tour of South Africa at Cape Town, Dec 19 2026",
+      "answer": "India",
+      "options": [
+        "Women",
+        "Office",
+        "India",
+        "Rajkot"
+      ]
+    },
+    {
+      "blanked": "RBI Governor calls for ‘firm and forceful’ response to inflation; MPC minutes reveal 5-1 Vote for 50-bps ______",
+      "answer": "Hike",
+      "options": [
+        "Long-Term",
+        "Old",
+        "Nadu",
+        "Hike"
+      ]
+    },
+    {
+      "blanked": "Dublagadi's Women Are Saving Odisha's ______ Crabs",
+      "answer": "Horseshoe",
+      "options": [
+        "Horseshoe",
+        "Border",
+        "Dev",
+        "One"
+      ]
+    },
+    {
+      "blanked": "Egg donation case: Malkajgiri Police name ______ wife for the first time",
+      "answer": "KTRs",
+      "options": [
+        "Crabs",
+        "Four",
+        "KTRs",
+        "Inglis"
+      ]
+    },
+    {
+      "blanked": "Gill and ______ hit tons as India sew up series",
+      "answer": "Kohli",
+      "options": [
+        "Doomsday",
+        "70%",
+        "Kohli",
+        "Wait"
+      ]
+    },
+    {
+      "blanked": "Grief and anger mount as death toll rises to 50 in ______ mine blast",
+      "answer": "India",
+      "options": [
+        "India",
+        "Among",
+        "Air",
+        "South"
+      ]
+    },
+    {
+      "blanked": "Fortnite Infinite Hours ______ 19, 2026): Timings for all regions",
+      "answer": "December",
       "options": [
         "Shah",
-        "Dig",
-        "Noida",
-        "Suhana"
-      ]
-    },
-    {
-      "blanked": "'We will hunt you': 4 ______ associates arrested in Pulwama; arms, grenades recovered",
-      "answer": "JeM",
-      "options": [
-        "JeM",
-        "Disease",
-        "Degree",
-        "Rahul"
-      ]
-    },
-    {
-      "blanked": "Delhi Capitals' ₹24-crore buy Sonny Baker stuns South ______ batters with his pace in Johannesburg Test | Cricket",
-      "answer": "Africa",
-      "options": [
-        "Africa",
-        "Paris",
-        "Videos",
-        "Awami"
-      ]
-    },
-    {
-      "blanked": "From airports to airlines, ______ Adani eyes aviation empire",
-      "answer": "Indias",
-      "options": [
-        "Fatty",
-        "Nagarathnas",
-        "Hits",
-        "Indias"
-      ]
-    },
-    {
-      "blanked": "Delhi court grants ______ Khalid interim bail for 4 days to attend to his ailing mother",
-      "answer": "Umar",
-      "options": [
-        "Receives",
-        "Azam",
-        "Google",
-        "Umar"
-      ]
-    },
-    {
-      "blanked": "Second ______ engineer resigns publicly amid AI concerns",
-      "answer": "Google",
-      "options": [
-        "Nagarathnas",
-        "Azam",
-        "Google",
-        "What"
-      ]
-    },
-    {
-      "blanked": "Cancer Risk Rises Among People Receiving Long-Term ______",
-      "answer": "Dialysis",
-      "options": [
-        "Dialysis",
-        "Shoes",
-        "IIM",
-        "Iran"
-      ]
-    },
-    {
-      "blanked": "‘We need justice’: Families mourn Nepali soldiers killed by ______ in Syria",
-      "answer": "Israel",
-      "options": [
-        "Alleged",
-        "Proud",
-        "Israel",
-        "Videos"
-      ]
-    },
-    {
-      "blanked": "Vivo's new mid-range smartphone with ______ camera and 7,000 mAh battery gets wider release",
-      "answer": "Zeiss",
-      "options": [
-        "70000",
-        "Capitals",
-        "Zeiss",
-        "Takes"
-      ]
-    },
-    {
-      "blanked": "Live Cricket ______ Schedule, Latest News, Stats & Videos",
-      "answer": "Score",
-      "options": [
-        "Shops",
-        "Modis",
-        "Score",
-        "Head"
-      ]
-    },
-    {
-      "blanked": "Isha ______ Takes A Dig At Alia Bhatt-Ranveer Singh's Mockery Of Ibrahim Ali Khan: '4-5 Hit Films Don't Give You The Right To Demean'",
-      "answer": "Koppikar",
-      "options": [
-        "Mitchell",
-        "Dig",
-        "Attack",
-        "Koppikar"
-      ]
-    },
-    {
-      "blanked": "EXCLUSIVE: US ______ will probe how Trump took US to war in Iran, senior lawmaker says",
-      "answer": "Senate",
-      "options": [
-        "Senate",
-        "Zeiss",
-        "Worth",
-        "Voter"
+        "Trump",
+        "Air",
+        "December"
       ]
     }
   ]
