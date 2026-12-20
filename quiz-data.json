@@ -1,153 +1,153 @@
 {
-  "generatedAt": "2026-12-19T21:49:04.154Z",
+  "generatedAt": "2026-12-20T00:20:50.404Z",
   "source": "Google News (India edition)",
   "headlineCount": 38,
   "headlines": [
-    "Grief and anger mount as death toll rises to 50 in India mine blast",
     "Sonia Gandhi booked over alleged fraudulent inclusion of name in 1980 voter list, FIR registered",
-    "'False And Baseless': India Border Force Rebuffs Pak's 'Civilian Killed' Claim",
+    "Grief and anger mount as death toll rises to 50 in India mine blast",
     "US planning possible military operation in Cuba, high-level meeting held: Report",
+    "Uddhav signals Shiv Sena (UBT) may part ways with Pawar's NCP (SP) as MVA rift widens",
     "The Don is done: Trump empire begins to crumble",
     "India to allow 15 EU bank branches over four years under FTA",
-    "2-day BJP national executive meet from today, focus on state polls",
+    "‘Intruder opened fire’: India rejects Pakistan’s claim over ‘civilian killing’ at border",
+    "Cops Recover Missing Woman's Body Buried Behind Her House In Assam",
     "'It's Endgame': PM Modi invokes 'Avengers: Doomsday' to list 11 challenges India...",
-    "'BJP could strip right to vote': Akhilesh Yadav calls UP polls 'election for entire nation'",
-    "Egg donation case: Malkajgiri Police name KTR’s wife for the first time",
-    "Watch: Shops boarded up in Paris as France prepares for fresh protests, possible looting; 70,000 police d",
+    "BJP appoints Ravi Shankar Prasad, Tejasvi Surya to National Executive Committee",
     "‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria",
+    "Shin Bet weighs whether to bar Netanyahu from right-wing Tel Aviv protest over security fears",
     "Head 151, Inglis 99 keep New Zealand's lead in check",
-    "Four Bangladeshi Men Arrested Over 'Spying' For Foreign Agencies, One Linked To Hasina's Awami League",
+    "Watch: Shops boarded up in Paris as France prepares for fresh protests, possible looting; 70,000 police d",
     "Essar Ports wins bid for Rs 8,000-crore largest-ever logistics hub in Greater Noida",
-    "RBI Governor calls for ‘firm and forceful’ response to inflation; MPC minutes reveal 5-1 Vote for 50-bps Hike",
-    "IndiGo board approves agreements with CFM for 1,000+ LEAP-1A engines, dedicated MRO facility",
     "RBI Governor Malhotra asks banks to step up financial inclusion, cover unbanked population",
-    "Tech Wrap: From Vivo V80 FE to OnePlus Turbo, top launches this week",
+    "RBI Governor calls for ‘firm and forceful’ response to inflation; MPC minutes reveal 5-1 Vote for 50-bps Hike",
+    "Atomberg shares extend listing gains to 49%; should you buy, sell or hold?",
     "iPhone Air 2, 18 and 18e dummy units detail their design changes - GSMArena.com news",
+    "Tech Wrap: From Vivo V80 FE to OnePlus Turbo, top launches this week",
+    "Alice & Bob Lowers Quantum Resource Estimates for Factoring RSA-2048",
     "5 Reasons Upgrading To The Galaxy S26 Ultra Is Worth It",
-    "Google launches Gemini Helium, touting “best-in-class intelligence” for high volume workflows",
-    "Dune 3 Box Office Collection Day 1: Avengers Doomsday Leaves Timothee Chalamet's Film In The Dust, Earns Rs 12 Crore",
-    "'Avengers: Doomsday' box office collection Day 2: Robert Downey Jr starrer crosses Rs 232 crore mark in I",
-    "AbRam recreates Raj from DDLJ for school annual day, Shah Rukh Khan dances to Deewangi Deewangi with kids | Bollywood"
+    "Avengers Doomsday box office collection day 2: Marvel film crosses ₹190 crore in no time, outpaces Ramayana, Jawan | Hollywood",
+    "China Cancels Dune 3 Advance Screenings After Costume Designer's Dalai Lama Remark Sparks Controversy",
+    "What to watch before seeing ‘Avengers: Doomsday:’ The ultimate guide"
   ],
   "quiz": [
     {
-      "blanked": "Head 151, ______ 99 keep New Zealand's lead in check",
-      "answer": "Inglis",
+      "blanked": "China Cancels ______ 3 Advance Screenings After Costume Designer's Dalai Lama Remark Sparks Controversy",
+      "answer": "Dune",
       "options": [
-        "Inglis",
-        "News",
         "Dune",
-        "Arrested"
+        "News",
+        "Women",
+        "Prasad"
       ]
     },
     {
-      "blanked": "‘We need justice’: ______ mourn Nepali soldiers killed by Israel in Syria",
-      "answer": "Families",
+      "blanked": "‘Intruder opened fire’: India rejects ______ claim over ‘civilian killing’ at border",
+      "answer": "Pakistans",
       "options": [
-        "Wrap",
-        "Player",
-        "Families",
-        "MRO"
-      ]
-    },
-    {
-      "blanked": "RBI Governor ______ asks banks to step up financial inclusion, cover unbanked population",
-      "answer": "Malhotra",
-      "options": [
-        "MPC",
-        "MRO",
-        "Among",
-        "Malhotra"
-      ]
-    },
-    {
-      "blanked": "Live Cricket ______ Schedule, Latest News, Stats & Videos",
-      "answer": "Score",
-      "options": [
-        "Disease",
-        "Videos",
-        "People",
-        "Score"
+        "Report",
+        "Pakistans",
+        "Shankar",
+        "Recover"
       ]
     },
     {
       "blanked": "Joe ______ channels Sachin Tendulkar and memories of grandad in emotional century",
       "answer": "Root",
       "options": [
-        "Endgame",
         "Root",
-        "Lama",
-        "Wrap"
+        "Greater",
+        "Rises",
+        "Shiv"
       ]
     },
     {
-      "blanked": "AbRam recreates Raj from DDLJ for school annual day, Shah Rukh ______ dances to Deewangi Deewangi with kids | Bollywood",
-      "answer": "Khan",
+      "blanked": "What to watch before seeing ______ Doomsday:’ The ultimate guide",
+      "answer": "Avengers",
       "options": [
-        "Doomsday",
-        "Khan",
-        "Stats",
-        "Controversy"
-      ]
-    },
-    {
-      "blanked": "China Cancels Dune 3 Advance Screenings After Costume Designer's Dalai Lama Remark ______ Controversy",
-      "answer": "Sparks",
-      "options": [
-        "Don",
-        "Families",
-        "Sparks",
-        "Four"
-      ]
-    },
-    {
-      "blanked": "Watch: Shops boarded up in ______ as France prepares for fresh protests, possible looting; 70,000 police d",
-      "answer": "Paris",
-      "options": [
+        "Avengers",
         "Titans",
-        "Paris",
-        "Police",
-        "Yadav"
-      ]
-    },
-    {
-      "blanked": "5 Reasons Upgrading To The Galaxy S26 Ultra Is ______ It",
-      "answer": "Worth",
-      "options": [
-        "Timothee",
-        "Worth",
-        "Earns",
-        "Claim"
-      ]
-    },
-    {
-      "blanked": "Prebiotic Molecule Methanimine Detected In Titan’s ______",
-      "answer": "Atmosphere",
-      "options": [
-        "Horseshoe",
-        "Atmosphere",
-        "Awami",
-        "Office"
-      ]
-    },
-    {
-      "blanked": "Dune 3 Box Office Collection Day 1: Avengers Doomsday Leaves ______ Chalamet's Film In The Dust, Earns Rs 12 Crore",
-      "answer": "Timothee",
-      "options": [
-        "Liver",
-        "Earns",
-        "Timothee",
+        "151",
         "Advance"
       ]
     },
     {
-      "blanked": "'It's Endgame': PM ______ invokes 'Avengers: Doomsday' to list 11 challenges India...",
-      "answer": "Modi",
+      "blanked": "RBI Governor calls for ‘firm and forceful’ response to inflation; MPC minutes reveal 5-1 Vote for 50-bps ______",
+      "answer": "Hike",
       "options": [
-        "Syria",
-        "Costume",
-        "Modi",
-        "Methanimine"
+        "Committee",
+        "Hike",
+        "National",
+        "Ramayana"
+      ]
+    },
+    {
+      "blanked": "Dublagadi's Women Are Saving Odisha's Horseshoe ______",
+      "answer": "Crabs",
+      "options": [
+        "Crabs",
+        "Worth",
+        "Vivo",
+        "Liver"
+      ]
+    },
+    {
+      "blanked": "Prebiotic Molecule Methanimine Detected In ______ Atmosphere",
+      "answer": "Titans",
+      "options": [
+        "Ravi",
+        "House",
+        "UBT",
+        "Titans"
+      ]
+    },
+    {
+      "blanked": "US planning possible military operation in ______ high-level meeting held: Report",
+      "answer": "Cuba",
+      "options": [
+        "Wrap",
+        "Cuba",
+        "Indians",
+        "Governor"
+      ]
+    },
+    {
+      "blanked": "Sonia ______ booked over alleged fraudulent inclusion of name in 1980 voter list, FIR registered",
+      "answer": "Gandhi",
+      "options": [
+        "Gandhi",
+        "Resource",
+        "Player",
+        "India"
+      ]
+    },
+    {
+      "blanked": "Shin ______ weighs whether to bar Netanyahu from right-wing Tel Aviv protest over security fears",
+      "answer": "Bet",
+      "options": [
+        "OnePlus",
+        "Bet",
+        "Doomsday",
+        "India"
+      ]
+    },
+    {
+      "blanked": "Atomberg shares extend listing gains to ______ should you buy, sell or hold?",
+      "answer": "49%",
+      "options": [
+        "49%",
+        "Committee",
+        "Womans",
+        "Odishas"
+      ]
+    },
+    {
+      "blanked": "BJP appoints Ravi Shankar ______ Tejasvi Surya to National Executive Committee",
+      "answer": "Prasad",
+      "options": [
+        "Tejasvi",
+        "Reasons",
+        "Prasad",
+        "Sparks"
       ]
     }
   ]
