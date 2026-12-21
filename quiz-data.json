@@ -1,153 +1,153 @@
 {
-  "generatedAt": "2026-12-21T09:39:44.519Z",
+  "generatedAt": "2026-12-21T19:26:34.644Z",
   "source": "Google News (India edition)",
   "headlineCount": 38,
   "headlines": [
-    "Parliament Winter Session Begins Today With A Test For Opposition Unity",
-    "Congress calls FIR against Sonia Gandhi 'petty politics', alleges bid to divert attention from public issues",
-    "In Christmas Surprise, China's New Stealth Jet Takes To The Skies",
-    "Flooding stalls recovery of missing miners after India coal mine blast",
-    "With 466-year-old letter from India, the Maldives claims Chagos Islands from UK",
-    "Kirti Azad's Lok Sabha seat changed days after cross-voting on delimitation",
-    "Last-ditch bid to save Congress-SP alliance? Kharge, Priyanka meet Akhilesh in Parliament",
-    "Inside U.P.’s rush for ₹10,000: Midnight OTPs, Aadhaar queues, and household tiffs",
-    "India to get its first homegrown quantum chip in Amaravati today: Why it matters in the tech race beyond AI",
+    "Desperate families clash with police as India mine rescue drags into ninth day",
+    "Eight killed, 35 injured as speeding DTC bus ploughs into vehicles, pedestrians in south Delhi’s Sangam Vihar",
+    "Immigration Rules Amended: Foreigners Banned From Protesting Against Government, Its Projects",
+    "Gisele Pelicot-like horror in UK: 'Perfect husband' drugged and advertised Joanne Young online to attract",
     "Woman dies after jumping from 16th-floor flat as fire engulfs Gurugram high-rise; husband, child critical",
-    "Unmarked boxes, pretend customers & replica servers: How Nvidia chips reach China despite US curbs",
-    "Middle East respiratory syndrome (MERS) - China",
-    "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
-    "174 ships turned back: US tightens naval blockade on Iran as USS Levin patrols Arabian Sea",
-    "Indian shares fall tracking higher crude; state banks, pharma drag",
-    "Tata Sons may induct Chandra as additional director if AGM deadline missed",
-    "Adani Enterprises shares fall 6% after equity worth ₹10,682 crore changes hands in block deal",
-    "Trade Spotlight: How should you trade Avalon Technologies, Alkem Labs, Data Patterns, Aegis Logistics,...",
+    "Killing of Pakistani man by India border forces deepens diplomatic tensions",
+    "Parliament Winter Session highlights: Both Houses adjourned for the day amid Opposition disruptions",
+    "Winter Session of Parliament: Govt introduces three GST Bills to put into effect compliance, regulatory reforms",
+    "Comedian Kunal Kamra to perform in Mumbai in January, Shiv Sena says 'will book front seats' | India News",
+    "AI 171 crash report to be made public after probe: Centre",
+    "Malaysian PM Anwar Ibrahim says government still has ‘comfortable majority’",
+    "Several Indian workers killed in UAE's Sharjah as truck rams bus",
+    "Violent Israel protests continue as demonstrators torch tree near deputy PM Yair Golan's home, assault Arab driver | World News",
+    "South Korea says it held no talks with US on troop withdrawal or cuts",
+    "Chair of India's crisis-hit SpiceJet tells staff airline not shutting down, sources say",
+    "Stock Market Today: Major Indexes Tick Higher as Market Looks to Extend Rally; Alphabet, Microsoft Lead Tech Gains",
+    "Falling gold prices trigger over 50,000 notices from banks to borrowers",
+    "US court upholds $1.7 billion bond on Zoho's Sridhar Vembu in divorce case",
+    "Someone figured out how to run DLSS 5 in a web browser, earns endorsement from NVIDIA’s DLSS research director",
+    "Best gaming smartphones of 2026: iPhone 18 Pro Max, Samsung Galaxy S26 Ultra, POCO X8 Pro Max and more",
+    "Oppo Reno 17 and Reno 17c Will Launch in India on January 7",
     "Iran bans GTA VI over violence, sex and 'unconventional relationships'",
-    "Samsung Electronics Teases 'AI TV' Ahead of CES 2027 with Video Tracing 50 Years of TV Innovation",
-    "News by CNBC TV18 on TradingView, 2026-12-21 — cnbctv:f715e01c0094b:0",
-    "Atomberg-backer Jungle Ventures earmarks up to $100 million for deeptech bets in India",
-    "‘Avengers: Doomsday’ Box Office: All the Records Smashed in Opening Weekend",
-    "Bigg Boss 20 winner is Yung DSA; Qazi Touqeer is runner-up",
-    "Qazi Touqeer Finishes As Runner-Up In Big Boss, Fans In J&K Dejected"
+    "‘Avengers: Doomsday’ breaks box office records despite terrible reviews",
+    "'Tujhe Meri Kasam' actor Raja Bherwani dies at 55 due to cardiac arrest, a day after attending Sohail Kha",
+    "Dune 3 India Box Office Day 2: Surpasses Dune 2’s Entire Week 1 Collection!"
   ],
   "quiz": [
     {
-      "blanked": "Live Cricket ______ Schedule, Latest News, Stats & Videos",
-      "answer": "Score",
+      "blanked": "US measles cases may exceed ______ warns expert",
+      "answer": "20000",
       "options": [
-        "Score",
-        "10682",
-        "Nvidia",
-        "All"
+        "Arab",
+        "20000",
+        "Headlines",
+        "Delhis"
       ]
     },
     {
-      "blanked": "Middle ______ respiratory syndrome (MERS) - China",
-      "answer": "East",
+      "blanked": "Parliament Winter Session highlights: Both Houses adjourned for the day amid ______ disruptions",
+      "answer": "Opposition",
       "options": [
-        "Sea",
-        "China",
-        "East",
-        "Suppurativa"
-      ]
-    },
-    {
-      "blanked": "Atomberg-backer Jungle Ventures earmarks up to ______ million for deeptech bets in India",
-      "answer": "100",
-      "options": [
-        "Unity",
-        "100",
-        "Ventures",
-        "Finishes"
-      ]
-    },
-    {
-      "blanked": "Narine, ______ Allen seal Abu Dhabi Knight Riders' first ILT20 title",
-      "answer": "Fletcher",
-      "options": [
-        "Fletcher",
-        "Big",
-        "Morning",
-        "Boss"
-      ]
-    },
-    {
-      "blanked": "‘Avengers: Doomsday’ Box Office: All the Records Smashed in Opening ______",
-      "answer": "Weekend",
-      "options": [
-        "Patterns",
-        "Suppurativa",
-        "Weekend",
-        "Morning"
-      ]
-    },
-    {
-      "blanked": "Bigg Boss 20 winner is Yung ______ Qazi Touqeer is runner-up",
-      "answer": "DSA",
-      "options": [
-        "Suppurativa",
-        "DSA",
-        "Alkem",
-        "Arthritis"
-      ]
-    },
-    {
-      "blanked": "Trade Spotlight: How should you trade Avalon Technologies, Alkem Labs, Data Patterns, ______ Logistics,...",
-      "answer": "Aegis",
-      "options": [
-        "Aegis",
-        "All",
-        "Nvidia",
-        "Lok"
-      ]
-    },
-    {
-      "blanked": "In Christmas Surprise, ______ New Stealth Jet Takes To The Skies",
-      "answer": "Chinas",
-      "options": [
-        "Kharge",
-        "AGM",
-        "Gills",
-        "Chinas"
-      ]
-    },
-    {
-      "blanked": "Qazi Touqeer ______ As Runner-Up In Big Boss, Fans In J&K Dejected",
-      "answer": "Finishes",
-      "options": [
-        "Montana",
-        "2027",
-        "Maldives",
-        "Finishes"
-      ]
-    },
-    {
-      "blanked": "Inside U.P.’s rush for ₹10,000: ______ OTPs, Aadhaar queues, and household tiffs",
-      "answer": "Midnight",
-      "options": [
-        "Surprise",
+        "January",
         "Box",
-        "Midnight",
-        "Fans"
+        "Opposition",
+        "Raja"
       ]
     },
     {
-      "blanked": "Congress calls ______ against Sonia Gandhi 'petty politics', alleges bid to divert attention from public issues",
-      "answer": "FIR",
+      "blanked": "Falling gold prices trigger over ______ notices from banks to borrowers",
+      "answer": "50000",
       "options": [
-        "Love",
-        "FIR",
-        "Scientists",
-        "Smashed"
+        "Breakthroughs",
+        "Government",
+        "50000",
+        "Pelicot-like"
       ]
     },
     {
-      "blanked": "‘IPL needs to have stricter player regulations’: ______ India captain and coach Ravi Shastri",
-      "answer": "Former",
+      "blanked": "Several Indian workers killed in UAE's ______ as truck rams bus",
+      "answer": "Sharjah",
       "options": [
-        "Aegis",
-        "Former",
-        "Skies",
-        "Avalon"
+        "Sharjah",
+        "Projects",
+        "Weight-Loss",
+        "Korea"
+      ]
+    },
+    {
+      "blanked": "Violent Israel protests continue as demonstrators torch tree near deputy PM Yair ______ home, assault Arab driver | World News",
+      "answer": "Golans",
+      "options": [
+        "Golans",
+        "Dies",
+        "Market",
+        "ADA"
+      ]
+    },
+    {
+      "blanked": "Desperate families clash with police as ______ mine rescue drags into ninth day",
+      "answer": "India",
+      "options": [
+        "Immunity",
+        "Galaxy",
+        "India",
+        "Market"
+      ]
+    },
+    {
+      "blanked": "India vs Sri ______ T20 2026: Know series schedule, where to watch IND vs SL live streaming and telecast",
+      "answer": "Lanka",
+      "options": [
+        "Kolkata",
+        "Lanka",
+        "Indian",
+        "Kamra"
+      ]
+    },
+    {
+      "blanked": "Ursid meteor shower 2026: ______ and how to see it",
+      "answer": "When",
+      "options": [
+        "Cases",
+        "Vembu",
+        "Pelicot-like",
+        "When"
+      ]
+    },
+    {
+      "blanked": "Diljit Dosanjh recites Rabindranath Tagore's 'Ekla ______ Re' as he performs in Kolkata",
+      "answer": "Chalo",
+      "options": [
+        "Ekla",
+        "Indexes",
+        "Chalo",
+        "Gurugram"
+      ]
+    },
+    {
+      "blanked": "Dune 3 India Box Office Day 2: Surpasses Dune 2’s Entire Week 1 ______",
+      "answer": "Collection",
+      "options": [
+        "Guidelines",
+        "Indias",
+        "Collection",
+        "Banned"
+      ]
+    },
+    {
+      "blanked": "SpaceX ______ confirms docking",
+      "answer": "SPCX",
+      "options": [
+        "SPCX",
+        "Vihar",
+        "Dose",
+        "News"
+      ]
+    },
+    {
+      "blanked": "Ben Stokes to lead KKR in ______ 2027",
+      "answer": "IPL",
+      "options": [
+        "Schedule",
+        "Both",
+        "Lead",
+        "IPL"
       ]
     }
   ]
