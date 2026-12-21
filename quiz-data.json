@@ -1,153 +1,153 @@
 {
-  "generatedAt": "2026-12-20T23:29:40.639Z",
+  "generatedAt": "2026-12-21T02:30:18.495Z",
   "source": "Google News (India edition)",
   "headlineCount": 38,
   "headlines": [
-    "At BJP National Executive, Focus On Winning Formula For Next Year's Polls",
-    "West Bengal mine explosion updates: Compensation to be disbursed through DMs, says Minister; 35 of 42 bodies brought to surface",
+    "Families prepare for worst as India coal mine rescue enters final phase",
+    "Demographic fears shared priority of Hindu, Christian nationalists in India, U.S.",
     "PM Modi's 'Biscuits From Varanasi' Example On What Trade Deals Can Do For India",
-    "'No Netanyahu intifada’: Eisenkot vows ‘won’t surrender’ as violent protests rock Israel",
-    "6 killed in Bangladesh clashes as Hasina's banned Awami League calls lockdown",
-    "Exclusive: IAF plans massive Tejas Mk2 order, to seek Defence Ministry nod",
-    "Punjab Police Bust Terror Modules, Arrest 25 Operatives In 50-Day Crackdown",
-    "21 injured, one critical after tourist bus skids off road in Sonamarg",
+    "At BJP National Executive, Focus On Winning Formula For Next Year's Polls",
+    "'Like Jallianwala Bagh': Hasina warns 'counter-blow' as 8 die in Bangladesh violence",
+    "Twenty-nine police injured as protests against new Israeli Government turns violent",
     "All-party meet: Opposition pushes for debate on SIR, tribal rights, inflation ahead of Winter Session",
-    "Andhra Pradesh to unveil India's indigenous quantum chip, announce first exports to US and Europe",
-    "Russian Strikes Kill 4 In Ukraine, Kyiv Responds With 200 Drones And Missiles",
+    "India at historic juncture with women’s reservation and trade deals: PM Modi",
+    "First Made-In-India Quantum Chip To Debut In Andhra On Monday: What This Means",
+    "AAP calls FIR against Sonia Gandhi ‘jointly staged political drama’; Saurabh Bharadwaj says no jail, trial or conviction will follow",
+    "'Expel American ambassador': Over 70,000 protest in Lebanon's Beirut in Hezbollah's biggest anti-governme",
+    "LIVE! US forces divert 174 vessels, disable 7 attempting to breach Iran blockade",
     "Girls gang-raped, tortured in UK care homes, whistleblower tells inquiry",
     "Head 151, Inglis 99 keep New Zealand's lead in check",
-    "Yemen's Houthis hit Saudi gas company with drone",
+    "Why is the world fighting over AI chips?",
+    "PSU Bank Privatisation On Winter Session Agenda",
+    "Air India’s Massive Airbus A350-1000 Takes Off: Is This US Route Coming?",
     "FIR lodged in Bank of Maharashtra cyber fraud, ill-gotten money was routed through 11,000 accounts",
-    "Ahead of Market: 10 things that will decide stock market action on Monday",
-    "‘Some Legitimate Research Will Be Blocked’: Anthropic Adds Unpopular New ’Safegaurd’",
-    "5 Smallcap Stocks with a Strong Competitive Advantage to Watch in 2027",
-    "Iran bans GTA VI over violence, sex and 'unconventional relationships'",
+    "Iran bans GTA VI over violence, nudity: gaming regulator",
     "Alphabet (GOOGL) Launches Gemini Helium To Push Harder Into AI Coding",
     "Vivo V80 FE vs Vivo V80 vs Vivo V70 FE: Price, Camera, Display, Battery - All Specs Compared",
-    "\"Biggest Change Since The Mouse\": Dell CEO On OpenAI, Anthropic's New AI Tools",
-    "Bigg Boss 20 grand finale: JioHotstar streaming and timings",
-    "Box Office: ‘Avengers: Doomsday’ Assembles Second-Biggest Global Debut Ever With $975 Million",
-    "Bigg Boss Telugu 10 Winner LIVE Updates: Mukesh wins Nagarjuna’s show"
+    "In India, astrology apps have overtaken dating apps, with a boost from AI",
+    "Yung DSA Wins Bigg Boss 20; Qazi Touqeer Finishes as Runner-Up, ScoutOP Third",
+    "Bigg Boss Telugu 10 Winner LIVE Updates: Mukesh wins Nagarjuna’s show",
+    "Box Office: ‘Avengers: Doomsday’ Assembles Second-Biggest Global Debut Ever With $975 Million"
   ],
   "quiz": [
     {
-      "blanked": "Iran bans ______ VI over violence, sex and 'unconventional relationships'",
-      "answer": "GTA",
+      "blanked": "Seasons ______ Earthlings! NASA Unveils Reindeer, Angel, and Christmas Tree Made of Stars",
+      "answer": "Greetings",
       "options": [
-        "Kill",
-        "GTA",
-        "Cup",
-        "Deals"
+        "All",
+        "Bagh",
+        "Greetings",
+        "Dhabi"
       ]
     },
     {
-      "blanked": "Bigg ______ Telugu 10 Winner LIVE Updates: Mukesh wins Nagarjuna’s show",
-      "answer": "Boss",
+      "blanked": "Yung DSA Wins ______ Boss 20; Qazi Touqeer Finishes as Runner-Up, ScoutOP Third",
+      "answer": "Bigg",
       "options": [
-        "Vivo",
-        "Display",
-        "Boss",
-        "Terror"
+        "Hezbollahs",
+        "All",
+        "Bigg",
+        "Hindu"
       ]
     },
     {
-      "blanked": "Vivo V80 FE vs Vivo V80 vs Vivo V70 FE: Price, Camera, Display, Battery - All Specs ______",
-      "answer": "Compared",
+      "blanked": "Twenty-nine police injured as protests against new Israeli ______ turns violent",
+      "answer": "Government",
       "options": [
-        "Missiles",
-        "Compared",
-        "Astronomy",
-        "Executive"
+        "Lebanons",
+        "Stars",
+        "American",
+        "Government"
       ]
     },
     {
-      "blanked": "Vrushakarma ______ Box Office: Naga Chaitanya's film set to wind up entire run at Rs 58 crore in India",
-      "answer": "Final",
+      "blanked": "Families prepare for worst as ______ coal mine rescue enters final phase",
+      "answer": "India",
       "options": [
-        "Formula",
-        "Galaxy",
-        "Boss",
-        "Final"
+        "Modi",
+        "Hasina",
+        "Event",
+        "India"
       ]
     },
     {
-      "blanked": "Yemen's Houthis hit ______ gas company with drone",
-      "answer": "Saudi",
+      "blanked": "Astronomers may have found the ‘Heart of a Lost Galaxy’ inside the Milky Way: What is Omega ______",
+      "answer": "Centauri",
+      "options": [
+        "Exposure",
+        "Years",
+        "Qazi",
+        "Centauri"
+      ]
+    },
+    {
+      "blanked": "Arsenal 3-2 Man ______ Pochettino's side beaten by leaders to stay rock-bottom - as it happened",
+      "answer": "United",
       "options": [
         "Omega",
-        "Coding",
-        "Saudi",
-        "Debut"
+        "Beirut",
+        "United",
+        "Christmas"
       ]
     },
     {
-      "blanked": "At BJP National Executive, Focus On Winning ______ For Next Year's Polls",
-      "answer": "Formula",
+      "blanked": "AAP calls ______ against Sonia Gandhi ‘jointly staged political drama’; Saurabh Bharadwaj says no jail, trial or conviction will follow",
+      "answer": "FIR",
       "options": [
-        "Formula",
-        "Specs",
-        "Price",
-        "Bangladesh"
+        "FIR",
+        "Hasina",
+        "Christmas",
+        "Harder"
       ]
     },
     {
-      "blanked": "Asia Cup: India U-19 cricket women’s team refuses to receive trophy from Mohsin ______",
-      "answer": "Naqvi",
+      "blanked": "India at historic juncture with women’s reservation and trade deals: PM ______",
+      "answer": "Modi",
       "options": [
-        "Watch",
-        "Enterprise",
-        "Debut",
-        "Naqvi"
-      ]
-    },
-    {
-      "blanked": "Punjab Police Bust Terror Modules, ______ 25 Operatives In 50-Day Crackdown",
-      "answer": "Arrest",
-      "options": [
-        "Winning",
-        "Multan",
-        "Arrest",
-        "Ministry"
-      ]
-    },
-    {
-      "blanked": "Early-Life Allergen Exposure May Not Increase Childhood ______",
-      "answer": "Asthma",
-      "options": [
-        "PSL",
-        "Coding",
-        "Galaxy",
-        "Asthma"
-      ]
-    },
-    {
-      "blanked": "West Bengal mine explosion updates: Compensation to be disbursed through ______ says Minister; 35 of 42 bodies brought to surface",
-      "answer": "DMs",
-      "options": [
-        "Office",
-        "DMs",
-        "Amazon",
-        "Preconception"
+        "Modi",
+        "Not",
+        "Hindu",
+        "Chic"
       ]
     },
     {
       "blanked": "FIR lodged in ______ of Maharashtra cyber fraud, ill-gotten money was routed through 11,000 accounts",
       "answer": "Bank",
       "options": [
-        "Zealands",
         "Bank",
-        "Nagarjunas",
-        "Bengal"
+        "Omega",
+        "GOOGL",
+        "Tree"
       ]
     },
     {
-      "blanked": "Narine, Fletcher, Allen seal ______ Dhabi Knight Riders' first ILT20 title",
-      "answer": "Abu",
+      "blanked": "Alphabet (GOOGL) Launches Gemini Helium To ______ Harder Into AI Coding",
+      "answer": "Push",
       "options": [
-        "Abu",
-        "Advantage",
-        "Launches",
-        "Adds"
+        "Increase",
+        "151",
+        "Allen",
+        "Push"
+      ]
+    },
+    {
+      "blanked": "Falcon 9 Launches ______ Leo as Starship Is Stacked",
+      "answer": "Amazon",
+      "options": [
+        "GTA",
+        "FIR",
+        "Monday",
+        "Amazon"
+      ]
+    },
+    {
+      "blanked": "Head 151, Inglis 99 keep New ______ lead in check",
+      "answer": "Zealands",
+      "options": [
+        "Way",
+        "Asia",
+        "GOOGL",
+        "Zealands"
       ]
     }
   ]
