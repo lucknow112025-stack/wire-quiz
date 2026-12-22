@@ -1,153 +1,153 @@
 {
-  "generatedAt": "2026-12-22T15:37:41.393Z",
+  "generatedAt": "2026-12-22T21:01:27.653Z",
   "source": "Google News (India edition)",
   "headlineCount": 38,
   "headlines": [
+    "Grieving families clash with police over mine recovery efforts",
     "DTC bus accident: Rekha Gupta announces 10-point safety plan; proposes speed governors, driver checks",
-    "Will return to Bangladesh any day from December 25 to 27: Sheikh Hasina",
-    "India's economy ahead, we just kept watching: Pakistan PM's rare praise for Delhi",
-    "Chinakuri mine blast: Former Navy divers join rescue operation on 10th day; 20 still feared trapped",
-    "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda",
-    "‘World knows Pakistan’s track record’: India's blunt message to Pakistan over Reko Diq blast claims",
-    "'His tears would not stop': PM Modi recalls UP CM Yogi Adityanath’s emotional speech in Parliament",
-    "Air India Employee Kills Wife With Hammer In Delhi, Then Dials Police",
-    "Meta faces fresh scrutiny over Instagram, Facebook post takedowns; MeitY summons officials | India News",
-    "Vande Bharat sleeper trains get a fresh look as Indo-Russian joint venture Kinet shares final production",
-    "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
-    "LPG tanker with 5 Indians onboard hit by projectile in Hormuz",
-    "Who is Catherine Pollard, the new interim Secretary General of UN",
-    "US military holds drills near Guantanamo Bay in Cuba as tension rises",
+    "The year India struck big bargains: What its biggest trade breakthroughs bring to the table",
+    "Sheikh Hasina plans return to Bangladesh, around 100 Awami League leaders book flights for Dhaka between Dec 25-27",
+    "Yusuf Pathan files defamation case before Delhi High Court against TMC MP Mahua Moitra",
+    "CM Kamal Yojana: How to check online if ₹10,000 credited to your account? Step by step guide as PM Modi transfers money",
+    "SP-Congress seat-sharing talks: Priyanka Gandhi submits list of 90 seats",
+    "Mohammed Shami may join Rashtriya Lok Dal: Why Amroha is central to his likely political debut",
+    "Parliament Winter Session highlights: Lok Sabha passes the Appropriation Bill before it adjourns for the day",
+    "Azim Premji gets Indira Gandhi Prize for Peace 2026",
+    "Maradona doctors, caregivers get 3-10 year prison sentences",
+    "Zelenskyy shares video of '100% effective' FP-7 missile strike on Russian target; why it's important",
+    "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
+    "Several tankers hit off Iraq and UAE in latest Gulf escalation",
+    "US House passes chip bill 331-0: What Trump's China crackdown means for India",
+    "SEBI seeks clarity from mutual funds on executives’ Sagar Defence investments, says chair Tuhin Kanta...",
+    "SEBI board decides to scrap additional disclosure framework for FPIs; all you need to know",
     "Stock Market Today, Dec 22: Sensex falls 446 points, Nifty closes below 25,500; broader market weakens",
-    "SEBI board clears proposal to scrap additional disclosure norms for foreign portfolio investors",
-    "Sagar Defence Engineering IPO: 5 Things to Know Before Investing",
-    "Indian Banks Face Worst Cash Crunch Since 2010 on Tax Drain",
-    "Google may soon let you easily connect your earphones with in-flight entertainment systems",
-    "Samsung Unveils New Soundbar Lineup Ahead of CES 2027, Led by Flagship HW-Q1000J",
-    "Violet Phone announced for $99 with open-source VioletOS, no Android or Linux",
-    "Astartes II: Into the space hulk",
-    "‘Avengers: Doomsday’ Closes in on All-Time Monday Box Office Record",
-    "'King' box office advance booking: Shah Rukh Khan's film gets first-ever 5:30 AM show at Gaiety Galaxy; d",
-    "Sanam Saeed criticises 'Dhurandhar', supports Indian content ban in Pakistan after that: 'Don't believe i"
+    "Ikea’s new Matter adapter makes your under-cabinet lighting smarter.",
+    "Apple Releases Emergency iPhone Security Update After Zero-Day Exploited In Attacks",
+    "Apple iPhone 20 leaks and rumours: What we know so far about specs, design, price and launch timeline",
+    "Major Xbox outage resolved after gamers were unable to log in and play games",
+    "‘Avengers: Doomsday’ Earns $1 Billion in Six Days, Tying ‘Spider-Man: Brand New Day’ as Second-Fastest Movie to Hit the Milestone",
+    "SCOOP: Shah Rukh Khans King set to dominate Avengers: DoomsDay in showcasing battle in India; targets 15,000 plus shows",
+    "Naseeruddin Shah says he would have rejected Dhurandhar: ‘I’d kick the guy out of my house’"
   ],
   "quiz": [
     {
-      "blanked": "Meta faces fresh scrutiny over ______ Facebook post takedowns; MeitY summons officials | India News",
-      "answer": "Instagram",
+      "blanked": "Apple ______ Emergency iPhone Security Update After Zero-Day Exploited In Attacks",
+      "answer": "Releases",
       "options": [
-        "Instagram",
-        "Lifts",
-        "Solar",
-        "2061"
+        "Releases",
+        "Amroha",
+        "Hasina",
+        "Women"
       ]
     },
     {
-      "blanked": "Iran blames US for Iraq strike that killed three ______ and an Iraqi",
-      "answer": "Iranians",
+      "blanked": "‘Avengers: Doomsday’ Earns $1 Billion in Six Days, Tying ‘Spider-Man: Brand New Day’ as Second-Fastest ______ to Hit the Milestone",
+      "answer": "Movie",
       "options": [
-        "Hammer",
+        "Movie",
         "Iranians",
-        "Hormuz",
-        "Crunch"
+        "Tuhin",
+        "Xbox"
       ]
     },
     {
-      "blanked": "Air India ______ Kills Wife With Hammer In Delhi, Then Dials Police",
-      "answer": "Employee",
+      "blanked": "SCOOP: Shah Rukh Khans King set to dominate Avengers: ______ in showcasing battle in India; targets 15,000 plus shows",
+      "answer": "DoomsDay",
       "options": [
-        "Employee",
-        "Soundbar",
-        "Iraq",
+        "DoomsDay",
+        "Pathan",
+        "Cricket",
+        "ODI"
+      ]
+    },
+    {
+      "blanked": "Dune Part Three box office collection day 4: Timothée Chalamet and ______ film shows 62% dip on first Monday, crosses ₹26 crore | Hollywood",
+      "answer": "Zendaya",
+      "options": [
+        "Life",
+        "Mahua",
+        "446",
+        "Zendaya"
+      ]
+    },
+    {
+      "blanked": "SEBI seeks clarity from mutual funds on executives’ Sagar Defence investments, says chair ______ Kanta...",
+      "answer": "Tuhin",
+      "options": [
+        "South",
+        "Tuhin",
+        "TMC",
         "Market"
       ]
     },
     {
-      "blanked": "Live Cricket Score, ______ Latest News, Stats & Videos",
-      "answer": "Schedule",
-      "options": [
-        "India",
-        "Since",
-        "Dec",
-        "Schedule"
-      ]
-    },
-    {
-      "blanked": "Nasa launches telescope from Antarctica to study planets outside ______ System",
-      "answer": "Solar",
-      "options": [
-        "Second",
-        "Zealand",
-        "Solar",
-        "Hasina"
-      ]
-    },
-    {
-      "blanked": "New Zealand Claim Second Spot in World ______ Championship Standings After Adelaide Win",
-      "answer": "Test",
-      "options": [
-        "Antarctica",
-        "Android",
-        "Test",
-        "Prescription"
-      ]
-    },
-    {
-      "blanked": "Samsung Unveils New Soundbar Lineup Ahead of CES ______ Led by Flagship HW-Q1000J",
-      "answer": "2027",
-      "options": [
-        "Dhurandhar",
-        "Adityanaths",
-        "2027",
-        "Wife"
-      ]
-    },
-    {
-      "blanked": "Injury-hit ______ include Murphy for MCG Test; Cummins 'should be good to go'",
-      "answer": "Australia",
+      "blanked": "SP-Congress seat-sharing talks: ______ Gandhi submits list of 90 seats",
+      "answer": "Priyanka",
       "options": [
         "Hasina",
-        "Dragon",
-        "Australia",
-        "Employee"
+        "Sensex",
+        "Priyanka",
+        "Chalamet"
       ]
     },
     {
-      "blanked": "‘World knows ______ track record’: India's blunt message to Pakistan over Reko Diq blast claims",
-      "answer": "Pakistans",
+      "blanked": "3rd ODI (D/N), India Women tour of South Africa at Bloemfontein, Dec 22 ______",
+      "answer": "2026",
       "options": [
-        "Led",
-        "Former",
-        "Pakistans",
-        "Instagram"
+        "Cricket",
+        "100",
+        "Lok",
+        "2026"
       ]
     },
     {
-      "blanked": "Violet Phone announced for $99 with open-source ______ no Android or Linux",
-      "answer": "VioletOS",
+      "blanked": "Azim Premji gets ______ Gandhi Prize for Peace 2026",
+      "answer": "Indira",
       "options": [
-        "VioletOS",
-        "Dials",
-        "Defence",
-        "Schedule"
+        "Dhurandhar",
+        "Indira",
+        "Stars",
+        "Update"
       ]
     },
     {
-      "blanked": "'King' box office advance booking: Shah Rukh Khan's film gets first-ever ______ AM show at Gaiety Galaxy; d",
-      "answer": "530",
+      "blanked": "Zelenskyy shares video of ______ effective' FP-7 missile strike on Russian target; why it's important",
+      "answer": "100%",
       "options": [
-        "530",
-        "Shah",
-        "Championship",
-        "Crew"
+        "Part",
+        "House",
+        "100%",
+        "Chalamet"
       ]
     },
     {
-      "blanked": "OrigAMI-1: Amivantamab in ______ Wild-Type Metastatic Colorectal Cancer",
-      "answer": "RASBRAF",
+      "blanked": "Rare supermoon set to brighten the skies just in time for Christmas ______",
+      "answer": "Eve",
       "options": [
-        "RASBRAF",
-        "Activity",
-        "Secretary",
-        "Monday"
+        "Eve",
+        "Peace",
+        "Lok",
+        "Amroha"
+      ]
+    },
+    {
+      "blanked": "The year India struck big bargains: ______ its biggest trade breakthroughs bring to the table",
+      "answer": "What",
+      "options": [
+        "What",
+        "Update",
+        "Iranians",
+        "AI-driven"
+      ]
+    },
+    {
+      "blanked": "DTC bus accident: ______ Gupta announces 10-point safety plan; proposes speed governors, driver checks",
+      "answer": "Rekha",
+      "options": [
+        "Bloemfontein",
+        "Kamal",
+        "Rekha",
+        "Artemis"
       ]
     }
   ]
