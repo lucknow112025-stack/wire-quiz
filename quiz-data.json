@@ -1,153 +1,153 @@
 {
-  "generatedAt": "2026-12-23T07:32:36.525Z",
+  "generatedAt": "2026-12-23T15:11:43.847Z",
   "source": "Google News (India edition)",
   "headlineCount": 38,
   "headlines": [
     "India-Bangladesh tensions simmer as Hasina signals bid to return",
-    "'Flight operations for all airlines hit': Air India, IndiGo issue advisory amid dense fog in Delhi",
-    "Bid to defame ‘demolished’: Congress shares 1982 The Hindu news report on Sonia Gandhi’s name deletion from voter roll",
-    "Trump backs Israel against Hamas, expects Israeli pullback from Syria",
-    "India’s coal mine disaster: Families clash with government over delays",
-    "CM Kamal Yojana: How to check online if ₹10,000 credited to your account? Step by step guide as PM Modi transfers money",
-    "9 workers die of suffocation after generator fumes fill house in Odisha; CM announces ₹4 lakh aid for kin | India News",
-    "Caste, Jobs Focus, Priyanka Gandhi In Lead: Inside Congress' UP Masterplan",
-    "Priyanka Gandhi, Akhilesh Yadav join seat-sharing meeting; SP chief says 'everything is closed in the file'",
-    "Former MEA spokesperson, India’s envoy to UN in Geneva Arindam Bagchi named next High Commissioner to Sri Lanka",
-    "Pakistani airstrike in Afghanistan kills 12, Taliban government says",
-    "Who is Catherine Pollard, the new interim Secretary General of UN",
-    "Hiring one H-1B worker could cost US firms Rs 50 lakh: What it means for Indians",
-    "US tightens green card rules, could trigger 10-year ban for immigrants",
-    "Stock Market Today, Dec 22: Sensex falls 446 points, Nifty closes below 25,500; broader market weakens",
-    "Stocks stumble as sweeping US chip curbs revive AI doubts",
-    "Anthropic’s safety controls insufficient to stop rogue AI, researchers say",
-    "Rupee logs worst drop in nearly three weeks troubled by outflows, dollar",
+    "Mohammad Shami, star cricketer, set to join politics",
+    "Rahul Gandhi stopped from visiting Chinakuri mine site, meets family members of victims",
+    "Udhayanidhi Stalin expresses regret over double-entendre remark against CM Vijay, MLA Tharahai Cuthbert",
+    "'Utterly asinine evil': Zelenskyy slams Russia over massive attack ahead of Christmas ceasefire",
+    "Flooded tunnels prolong agony for families after deadly India mine blast",
+    "'Flight operations for all airlines hit': Airlines issue advisory amid dense fog in Delhi",
+    "DTC initiates termination of Sangam Vihar accident driver, initial probe finds brakes working, speed at 39.7 kmph",
+    "Bhagwant Mann's Aide Rajbir Ghuman, Facing Central Agency Probe, Gets AAP Ticket For Punjab Polls",
+    "After 16 yrs, CBI brings back fugitive from Philippines in Rs 239-crore NAFED scam",
+    "Key takeaways from Donald Trump-Gadi Eisenkot meeting",
+    "Zelenskyy announces upcoming call with Trump and is hopeful regarding ceasefire",
+    "US military holds drills near Guantanamo Bay in Cuba as tension rises",
+    "Several tankers hit off Iraq and UAE in latest Gulf escalation",
+    "Indian shares inch higher as oil retreat spurs reversal of intraday losses",
+    "'Never take that loyalty for granted': Tata chief Chandrasekaran spells out five priorities for...",
+    "Gold And Silver Rate Live Updates On December 23: MCX Gold Price Rises, Silver Flat; Check City-wise 18K, 24K, 22K Gold Prices Today",
+    "ACC approves Tarun Chhabra's appointment as BSNL CMD",
+    "With Services Growth Slowing, Apple Is Capping Free Siri AI Usage to Push iCloud+ Upgrades. Will It Pay Off?",
+    "Spotify’s upcoming Actions feature could automatically keep your playlists fresh with custom rules",
     "Apple Releases Emergency iPhone Security Update After Zero-Day Exploited In Attacks",
-    "Apple iPhone 20 leaks and rumours: What we know so far about specs, design, price and launch timeline",
-    "Norton Manx R First Edition Is the Lighter and More British Version of the Newest Superbike Around",
-    "OPPO Reno17 Series News and Updates",
-    "Clint Eastwood, iconic Western actor and Oscar-winning director, dies at 96",
-    "Film bodies condemn Naseeruddin Shah's remarks against Aditya Dhar, demand \"public apology\"",
-    "The Best And Worst Hindi Films of 2026"
+    "Here's what the Redmi Note 18 devices will allegedly be called outside of China - GSMArena.com news",
+    "Clint Eastwood Death News Updates: Chiranjeevi, Hrithik Roshan, Kangana Ranaut And Others Pay Tribute",
+    "Film bodies seek Naseeruddin Shah’s apology over Dhurandhar remarks; Rakesh Bedi questions him",
+    "Chinmayi Sripaada weighs in on Anil Kapoor backlash, says he would have no issues speaking in English if it were a roundtable with foreign actors | Bollywood"
   ],
   "quiz": [
     {
-      "blanked": "Hiring one H-1B worker could cost US firms Rs 50 lakh: ______ it means for Indians",
+      "blanked": "VVS Laxman had a say in Shreyas ______ getting back ODI captaincy: Report",
+      "answer": "Iyer",
+      "options": [
+        "Tied",
+        "Iyer",
+        "Pay",
+        "Doctors"
+      ]
+    },
+    {
+      "blanked": "Gold And Silver Rate ______ Updates On December 23: MCX Gold Price Rises, Silver Flat; Check City-wise 18K, 24K, 22K Gold Prices Today",
+      "answer": "Live",
+      "options": [
+        "Facing",
+        "Live",
+        "Played",
+        "Many"
+      ]
+    },
+    {
+      "blanked": "Bhagwant Mann's Aide Rajbir Ghuman, Facing Central ______ Probe, Gets AAP Ticket For Punjab Polls",
+      "answer": "Agency",
+      "options": [
+        "Agency",
+        "Drugs",
+        "English",
+        "Shock"
+      ]
+    },
+    {
+      "blanked": "After 16 yrs, ______ brings back fugitive from Philippines in Rs 239-crore NAFED scam",
+      "answer": "CBI",
+      "options": [
+        "Shock",
+        "Gold",
+        "News",
+        "CBI"
+      ]
+    },
+    {
+      "blanked": "US military holds drills near ______ Bay in Cuba as tension rises",
+      "answer": "Guantanamo",
+      "options": [
+        "Hrithik",
+        "Guantanamo",
+        "Bay",
+        "Free"
+      ]
+    },
+    {
+      "blanked": "With Services Growth Slowing, Apple Is Capping Free Siri AI Usage to ______ iCloud+ Upgrades. Will It Pay Off?",
+      "answer": "Push",
+      "options": [
+        "Manns",
+        "Push",
+        "Chandrasekaran",
+        "Zero-Day"
+      ]
+    },
+    {
+      "blanked": "Different type of mpox on the rise in US, warns ______",
+      "answer": "CDC",
+      "options": [
+        "Bollywood",
+        "Others",
+        "Taking",
+        "CDC"
+      ]
+    },
+    {
+      "blanked": "ACC approves Tarun Chhabra's appointment as ______ CMD",
+      "answer": "BSNL",
+      "options": [
+        "BSNL",
+        "Underrated",
+        "English",
+        "Note"
+      ]
+    },
+    {
+      "blanked": "Marco Jansen After Shock IPL Retirement: 'Don't Want To Be Seen As Someone Who Just ______ Leagues'",
+      "answer": "Played",
+      "options": [
+        "Played",
+        "Gets",
+        "Eastwood",
+        "Chinakuri"
+      ]
+    },
+    {
+      "blanked": "Film bodies seek Naseeruddin Shah’s apology over Dhurandhar remarks; ______ Bedi questions him",
+      "answer": "Rakesh",
+      "options": [
+        "Report",
+        "Rakesh",
+        "What",
+        "Fiza"
+      ]
+    },
+    {
+      "blanked": "Spotify’s upcoming ______ feature could automatically keep your playlists fresh with custom rules",
+      "answer": "Actions",
+      "options": [
+        "Releases",
+        "Indian",
+        "Actions",
+        "Varma"
+      ]
+    },
+    {
+      "blanked": "China reports 3 MERS-CoV cases, including 1 death: ______ to know about the virus and how it spreads",
       "answer": "What",
       "options": [
-        "Tops",
-        "Geneva",
-        "Lanka",
-        "What"
-      ]
-    },
-    {
-      "blanked": "9 workers die of suffocation after generator fumes fill house in Odisha; CM announces ₹4 lakh aid for kin | India ______",
-      "answer": "News",
-      "options": [
-        "Updates",
-        "NASA",
-        "News",
-        "Priyanka"
-      ]
-    },
-    {
-      "blanked": "The Best And Worst ______ Films of 2026",
-      "answer": "Hindi",
-      "options": [
-        "Update",
-        "Box",
-        "Shahs",
-        "Hindi"
-      ]
-    },
-    {
-      "blanked": "CM Kamal ______ How to check online if ₹10,000 credited to your account? Step by step guide as PM Modi transfers money",
-      "answer": "Yojana",
-      "options": [
-        "Films",
-        "British",
-        "Yojana",
-        "Naseeruddin"
-      ]
-    },
-    {
-      "blanked": "Former MEA spokesperson, India’s envoy to UN in Geneva Arindam Bagchi named next High ______ to Sri Lanka",
-      "answer": "Commissioner",
-      "options": [
-        "Gandhi",
-        "Updates",
-        "Security",
-        "Commissioner"
-      ]
-    },
-    {
-      "blanked": "Pakistani airstrike in Afghanistan kills 12, ______ government says",
-      "answer": "Taliban",
-      "options": [
-        "Exploited",
-        "Taliban",
-        "Grandmaster",
-        "Image"
-      ]
-    },
-    {
-      "blanked": "Trump backs Israel against ______ expects Israeli pullback from Syria",
-      "answer": "Hamas",
-      "options": [
-        "Axar",
-        "Today",
-        "Hamas",
-        "Lighter"
-      ]
-    },
-    {
-      "blanked": "Goodbye, ______ NASA satellite takes its final look at Earth before powering off forever photo of the day for Dec. 22, 2026",
-      "answer": "Terra",
-      "options": [
-        "Abhishek",
-        "IndiGo",
-        "Tops",
-        "Terra"
-      ]
-    },
-    {
-      "blanked": "Who is Catherine ______ the new interim Secretary General of UN",
-      "answer": "Pollard",
-      "options": [
-        "Earth",
-        "Pollard",
-        "Focus",
-        "Arindam"
-      ]
-    },
-    {
-      "blanked": "Priyanka Gandhi, ______ Yadav join seat-sharing meeting; SP chief says 'everything is closed in the file'",
-      "answer": "Akhilesh",
-      "options": [
-        "Telescope",
-        "Akhilesh",
-        "Zero-Day",
-        "Catherine"
-      ]
-    },
-    {
-      "blanked": "Film bodies condemn Naseeruddin Shah's remarks against ______ Dhar, demand \"public apology\"",
-      "answer": "Aditya",
-      "options": [
-        "10000",
-        "Aditya",
-        "Update",
-        "Lighter"
-      ]
-    },
-    {
-      "blanked": "India-Bangladesh tensions simmer as ______ signals bid to return",
-      "answer": "Hasina",
-      "options": [
-        "Hasina",
-        "Grandmaster",
-        "Priyanka",
-        "Edition"
+        "What",
+        "Should",
+        "Gets",
+        "Bollywood"
       ]
     }
   ]
