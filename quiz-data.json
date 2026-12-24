@@ -1,153 +1,153 @@
 {
-  "generatedAt": "2026-12-24T14:39:58.857Z",
+  "generatedAt": "2026-12-24T20:15:09.744Z",
   "source": "Google News (India edition)",
   "headlineCount": 38,
   "headlines": [
-    "The Hindu's LIVE updates on Winter Session of Parliament on December 24, 2026.",
-    "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
     "Former Bangladesh PM Sheikh Hasina plans to end exile in India, return home on Dec. 26",
     "Not right to call allies ‘gaddars’, Akhilesh Yadav tells Priyanka Gandhi",
-    "Bengal mine blast: BJP workers sprinkle Ganga water on road after Rahul Gandhi’s visit to Asansol",
-    "Govt starts online safety consultations, flags threats from revenge porn, digital arrest | India News",
+    "US, China Agree To Extend Their Trade Truce For 6 Months",
+    "The Hindu's LIVE updates on Winter Session of Parliament on December 24, 2026.",
+    "BJP Workers Sprinkle Gangajal On Road After Rahul Gandhi's Visit To Bengal",
+    "SHANTI Act rules get ministerial nod, private sector entry into nuclear power programme set to get a push",
+    "Magnitude 4.8 quake jolts Himachal's Kangra, tremors felt in Chamba and Chandigarh",
     "Dense fog blankets Delhi as air quality remains 'very poor', 70 flights cancelled",
-    "New CCTV footage shows DTC bus ramming bikes, rickshaws, killing 8 in Delhi",
-    "Cabinet approves two Odisha railway projects worth Rs 11,220 crore: Ashwini Vaishnaw",
-    "'There Is Total Opacity & Arbitrariness In Collegium System' : Justice Girish Kathpalia Mounts Scathing...",
-    "Oil tanker hit by projectile off Oman coast; 2 Indian seafarers missing; MEA condemns attack",
-    "US-China trade truce gives stocks Christmas lift",
-    "Ukraine’s Zelenskyy calls for truce extension as Russia reports violations",
+    "Govt starts online safety consultations, flags threats from revenge porn, digital arrest | India News",
+    "Indian Railways' First PPP Hybrid Annuity Model Projects Get Cabinet Nod, To Add 163 Km Of Railway Lines In Odisha",
+    "2 Indian Sailors Missing After Projectile Strike On Tanker In Gulf of Oman",
     "Indian driver shot dead after 2-hour bus rampage in Singapore that injured 21",
-    "Sensex today | Stock Market Highlights: Sensex drops 786 points, Nifty sheds 246; broader market sees more losers than gainers",
-    "Air India to more than double Mumbai overseas flights to counter Pakistan airspace curbs",
-    "Smart glasses face growing global privacy pushback",
-    "Cyber Attacks Put PSU Banks' Security Under Scanner",
-    "Sony patent aims to give button presses an AI head start, VideoCardz reports",
+    "Hundreds of Palestinians gather in Bethlehem for Christmas Eve celebrations",
+    "Ukrainians doubtful of lasting ceasefire, but it provides a glimmer of hope",
+    "Stock Market Today Live, December 24: Sensex drops 786 points, Nifty sheds 246; broader market sees more losers than gainers",
+    "MeitY draft rejects blanket AI regulation, prioritises innovation with safeguards",
+    "RBI bars exclusivity in cross-border remittances, allows UPI, cards to be linked to FASTags",
+    "As reports of 40,000-plus Oracle layoffs go viral, here’s what co-CEO said on job cuts days ago: First qu",
+    "My top 5 phones of 2026 - Ivan - GSMArena.com news",
+    "Apple HomeView: More Than a Smart Display – Bringing Siri AI into the Heart of the Smart Home",
+    "To Understand A.I.’s Leap Forward in 2026, Watch It Play These Games",
     "Optimistic leak says iPhone 20 will be lighter and have better battery life",
-    "Nothing Phone (4c) to launch next week, design teased - GSMArena.com news",
-    "Apple warns iPhone users of security flaw exploited in ‘sophisticated attack’: What to know",
-    "Shah Rukh Khan mania hits India as ‘king of Bollywood’ returns to screens",
-    "Shah Rukh Khan's 'King' Sets Up Sequel, Aryan Khan's Cameo Revealed In Post-Credit Scene",
-    "Athimanoharam Box Office Day 1 Morning Occupancy: Off To A Fantastic Start, Surpassing Drishyam 3 & Thudarum!"
+    "‘King’ Review: Sizzling SRK Star Worship Lost in a Bloated Blockbuster Blur",
+    "‘Doomsday’ Tying With ‘Brand New Day’ As Fastest To Half Billion At Domestic Box Office",
+    "Mukesh Ambani, family attend Anil Kapoor's birthday bash; Aishwarya-Abhishek, Rekha, Bobby Deol steal the spotlight"
   ],
   "quiz": [
     {
-      "blanked": "US-China trade truce gives stocks ______ lift",
-      "answer": "Christmas",
+      "blanked": "As reports of 40,000-plus Oracle layoffs go viral, here’s what co-CEO said on job cuts days ago: ______ qu",
+      "answer": "First",
       "options": [
-        "LIVE",
-        "Top",
-        "Christmas",
-        "Trkiye"
+        "Half",
+        "Projectile",
+        "First",
+        "Extend"
       ]
     },
     {
-      "blanked": "The Hindu's LIVE updates on ______ Session of Parliament on December 24, 2026.",
-      "answer": "Winter",
+      "blanked": "SHANTI ______ rules get ministerial nod, private sector entry into nuclear power programme set to get a push",
+      "answer": "Act",
       "options": [
-        "Post-Credit",
-        "Collegium",
-        "Winter",
-        "Singapore"
-      ]
-    },
-    {
-      "blanked": "Athimanoharam Box Office ______ 1 Morning Occupancy: Off To A Fantastic Start, Surpassing Drishyam 3 & Thudarum!",
-      "answer": "Day",
-      "options": [
-        "Should",
-        "Day",
-        "Would",
-        "India"
-      ]
-    },
-    {
-      "blanked": "Russo brothers defend Robert Downey ______ Doctor Doom casting and Avengers: Doomsday's Iron Man twist afte",
-      "answer": "Jrs",
-      "options": [
-        "Not",
-        "Drishyam",
-        "Jrs",
-        "December"
-      ]
-    },
-    {
-      "blanked": "'There Is Total Opacity & Arbitrariness In Collegium System' : Justice Girish ______ Mounts Scathing...",
-      "answer": "Kathpalia",
-      "options": [
-        "Kathpalia",
-        "Avengers",
-        "What",
-        "Collegium"
-      ]
-    },
-    {
-      "blanked": "Not right to call allies ‘gaddars’, ______ Yadav tells Priyanka Gandhi",
-      "answer": "Akhilesh",
-      "options": [
-        "Ganga",
-        "Tree",
-        "Akhilesh",
-        "Ashwini"
-      ]
-    },
-    {
-      "blanked": "Bronchiectasis Frequent After CAR-T Therapy, Tied to Low ______",
-      "answer": "IgG",
-      "options": [
-        "Ronaldo",
-        "IgG",
-        "Drishyam",
-        "Akhilesh"
-      ]
-    },
-    {
-      "blanked": "Former Bangladesh PM ______ Hasina plans to end exile in India, return home on Dec. 26",
-      "answer": "Sheikh",
-      "options": [
-        "Sheikh",
-        "Hindus",
-        "News",
-        "Trkiye"
-      ]
-    },
-    {
-      "blanked": "Pay disparity between overseas and local players - ______ under scrutiny",
-      "answer": "PSL",
-      "options": [
-        "Ronaldo",
-        "Cluster",
+        "Act",
         "Box",
-        "PSL"
+        "Cricket",
+        "Menon"
       ]
     },
     {
-      "blanked": "Oil tanker hit by projectile off ______ coast; 2 Indian seafarers missing; MEA condemns attack",
-      "answer": "Oman",
+      "blanked": "China’s First MERS Cases Since 2015 Puzzle Scientists, But No ______ Bells Yet",
+      "answer": "Alarm",
       "options": [
+        "Alarm",
+        "Oracle",
+        "Act",
+        "Eve"
+      ]
+    },
+    {
+      "blanked": "Oldest shipwreck off ______ leads seven big scientific discoveries of 2026",
+      "answer": "Trkiye",
+      "options": [
+        "Bengal",
         "Oman",
-        "Banks",
-        "Vaibhav",
-        "How"
+        "Tying",
+        "Trkiye"
       ]
     },
     {
-      "blanked": "Cyber Attacks Put PSU ______ Security Under Scanner",
-      "answer": "Banks",
+      "blanked": "AI Model Improves Testicular Torsion ______ on Ultrasound",
+      "answer": "Diagnosis",
       "options": [
-        "Russia",
-        "Banks",
-        "Bollywood",
-        "What"
+        "Cricket",
+        "Diagnosis",
+        "Review",
+        "Yet"
       ]
     },
     {
-      "blanked": "Cristiano Ronaldo goal helps Al-Nassr beat ______ to win Saudi Super Cup",
-      "answer": "Al-Ahli",
+      "blanked": "'Rockstar' Qazi Touqeer breaks record with first Instagram Live after Bigg Boss finale on ______ Rafi's",
+      "answer": "Mohammad",
       "options": [
-        "Cup",
-        "Stock",
-        "Downey",
-        "Al-Ahli"
+        "Puzzle",
+        "246",
+        "Today",
+        "Mohammad"
+      ]
+    },
+    {
+      "blanked": "Magnitude ______ quake jolts Himachal's Kangra, tremors felt in Chamba and Chandigarh",
+      "answer": "4.8",
+      "options": [
+        "Parliament",
+        "Kapoors",
+        "Palestinians",
+        "4.8"
+      ]
+    },
+    {
+      "blanked": "BJP Workers Sprinkle Gangajal On Road After ______ Gandhi's Visit To Bengal",
+      "answer": "Rahul",
+      "options": [
+        "Jaiswal",
+        "Tying",
+        "Chandigarh",
+        "Rahul"
+      ]
+    },
+    {
+      "blanked": "Stock Market Today Live, December 24: ______ drops 786 points, Nifty sheds 246; broader market sees more losers than gainers",
+      "answer": "Sensex",
+      "options": [
+        "Kangra",
+        "Sensex",
+        "Rekha",
+        "Trkiye"
+      ]
+    },
+    {
+      "blanked": "Former Bangladesh PM Sheikh ______ plans to end exile in India, return home on Dec. 26",
+      "answer": "Hasina",
+      "options": [
+        "Deol",
+        "Sailors",
+        "Domestic",
+        "Hasina"
+      ]
+    },
+    {
+      "blanked": "Indian Railways' First PPP Hybrid ______ Model Projects Get Cabinet Nod, To Add 163 Km Of Railway Lines In Odisha",
+      "answer": "Annuity",
+      "options": [
+        "Bells",
+        "Live",
+        "Annuity",
+        "Sensex"
+      ]
+    },
+    {
+      "blanked": "‘King’ Review: Sizzling SRK Star Worship ______ in a Bloated Blockbuster Blur",
+      "answer": "Lost",
+      "options": [
+        "Blur",
+        "Star",
+        "Lost",
+        "163"
       ]
     }
   ]
