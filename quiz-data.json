@@ -1,153 +1,153 @@
 {
-  "generatedAt": "2026-12-25T14:17:45.794Z",
+  "generatedAt": "2026-12-25T19:59:06.479Z",
   "source": "Google News (India edition)",
   "headlineCount": 38,
   "headlines": [
-    "Rahul Gandhi repeats ‘traitor’ remark against opposition leaders who backed BJP",
-    "Former Bangladesh PM Sheikh Hasina plans to end exile in India, return home on Dec. 26",
-    "'Operation Sindoor still ongoing': Bilawal Bhutto warns Pakistan against divisions",
-    "PM Modi in 2026: Tested by GenZ, sealed by Delimitation",
-    "Indian-Origin Man Kills Wife, Sleeps Beside Her In Bed At US Home",
-    "17-year-old beaten, spine broken, shot dead in East Delhi on Christmas Eve",
-    "PM Modi Pays Tributes To Atal Bihari Vajpayee On His Birth Anniversary",
-    "Coimbatore murder: 60 police personnel deployed to trace suspect Sanjay",
-    "'By 2047 India should be reservation free,' says UP BJP leader Udaybhan Karwariya; Congress hits out",
-    "'Bid to eliminate Hindus': Bangladesh Human Rights Watch chief raises alarm over attacks on minorities",
-    "Pope Leo issues Christmas 'wake-up' call over AI and global wars",
-    "Japan boosts five-year spending on US troops to record $10.25bn",
-    "Indian national gets additional 54-month sentence for running fraud scheme from jail targeting elderly",
-    "Eisenkot briefs security cabinet on Trump talks, said to advance Iran strike plans",
-    "Trump orders review of offshoring of American jobs through GCCs",
-    "'Chairman Planning To Flee India': SpiceJet Employees Write To Centre",
+    "Sheikh Hasina to return to Bangladesh on December 28: Awami League",
+    "5 workers from Assam killed in explosion at illegal Meghalaya coal mine, several feared trapped",
+    "Coimbatore techie murder: Suspect nabbed in Goa",
+    "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
+    "It’s official, Bharat Forge-led consortium confirms it has won Rs 15k cr AMCA project, will form new comp",
+    "AFT denies bail to IAF Squadron Leader jailed for disobeying orders during Operation Sindoor",
+    "Punjab polls: Congress announces first list of 51 candidates, names Sukhpal Khaira, Anil Joshi",
+    "22-year-old injured as motorcycle-borne assailants open fire at BJP leader Rajesh Pradhan's office in Har",
+    "Metro Phase-2 will be on with or without Central funds: CM",
+    "Hotel staff’s ‘are you a sex worker’ question to Russian woman ends in court-ordered FIR",
+    "'Sickos': Trump's Christmas message targets crime in US cities, illegal immigrants",
+    "Finland Says Object Shot Down By Fighter Jets Was Russian Cruise Missile",
+    "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+    "Op Sindoor still underway: Bilawal Bhutto's warning deflates Pak's victory claim",
+    "SpiceJet Employees Write To Centre, Accuse Chairman Of Financial Irregularities",
     "Bank of India suspends internet banking, mobile transactions and QR payments amid cyberattack attempts",
-    "After Fractal Analytics, Singapore's Straive files for Rs 3,000 crore IPO in India",
-    "Apple’s apparently final iPhone 20 Pro display design leaks on Christmas",
+    "Govt weighs new law to regulate AI amid concerns over deepfakes, privacy",
+    "From Rs 100 Crore To Shutdown, How EV Cab Startup Shoffr Lost Its Way",
+    "Here are 7 things I do before I install any games on a new gaming laptop",
+    "Here's another look at the iPhone 20 Pro's quad-curved front glass - GSMArena.com news",
     "Do the Zeiss cameras make this one of the best Android phones for video?",
-    "Upcoming premium phones in January 2027: From Oppo Reno 17 to Xiaomi 18 Pro",
     "Physicists Create World's Smallest Christmas Tree Using Quantum Mechanics",
-    "King Box Office Collection Day 1: Shah Rukh Khan Makes History, Becomes The First Bollywood Star To Deliver Three 50 Crore Net Openers!",
+    "Shah Rukh Khan's King Day 2 Sees Strong Christmas Occupancy Surge Across Key Cities",
     "Naseeruddin Shah's two-finger salute to those seeking apology over Dhurandhar remarks",
-    "'Harry Potter' release time in India: Where to watch and full 8-episode schedule"
+    "‘Harry Potter’ Premiere Adds Flashback to Voldemort Killing Harry’s Parents, Ron and Hermione’s Home Lives and More New Scenes"
   ],
   "quiz": [
     {
-      "blanked": "Upcoming premium phones in ______ 2027: From Oppo Reno 17 to Xiaomi 18 Pro",
-      "answer": "January",
+      "blanked": "Hotel staff’s ‘are you a sex worker’ question to ______ woman ends in court-ordered FIR",
+      "answer": "Russian",
       "options": [
-        "Write",
-        "Chinese",
-        "January",
-        "Udaybhan"
-      ]
-    },
-    {
-      "blanked": "'Harry Potter' release time in India: ______ to watch and full 8-episode schedule",
-      "answer": "Where",
-      "options": [
-        "Flee",
-        "Where",
-        "Bilawal",
-        "Moon"
-      ]
-    },
-    {
-      "blanked": "The ______ Baby Rises: Why 2026 Was The Year Of Vaibhav Sooryavanshi",
-      "answer": "Boss",
-      "options": [
-        "Deep",
-        "Boss",
-        "Murphy",
-        "Rises"
-      ]
-    },
-    {
-      "blanked": "Can humans live on ______ 5 problems we still have to solve",
-      "answer": "Mars",
-      "options": [
-        "Pakistan",
-        "Mars",
-        "Australia",
-        "Using"
-      ]
-    },
-    {
-      "blanked": "FIDE World Rapid and Blitz ______ Championship: Arjun Erigaisi’s time has come; what about Nihal Sarin and",
-      "answer": "Chess",
-      "options": [
-        "Crore",
-        "BJP",
-        "Trump",
-        "Chess"
+        "Cluster",
+        "Russian",
+        "Test",
+        "Har"
       ]
     },
     {
       "blanked": "Do the ______ cameras make this one of the best Android phones for video?",
       "answer": "Zeiss",
       "options": [
-        "Murphy",
-        "Leo",
-        "Mechanics",
-        "Zeiss"
+        "Russian",
+        "Killing",
+        "Zeiss",
+        "Hun"
       ]
     },
     {
-      "blanked": "'Chairman Planning To Flee ______ SpiceJet Employees Write To Centre",
+      "blanked": "Supermoon lights up skies across ______",
+      "answer": "Asia",
+      "options": [
+        "Rapid",
+        "Pakistan",
+        "Captain",
+        "Asia"
+      ]
+    },
+    {
+      "blanked": "Op Sindoor still underway: Bilawal ______ warning deflates Pak's victory claim",
+      "answer": "Bhuttos",
+      "options": [
+        "Startup",
+        "Pros",
+        "How",
+        "Bhuttos"
+      ]
+    },
+    {
+      "blanked": "22-year-old injured as motorcycle-borne assailants open fire at BJP leader Rajesh ______ office in Har",
+      "answer": "Pradhans",
+      "options": [
+        "ODIs",
+        "Tree",
+        "Pradhans",
+        "Dhoni"
+      ]
+    },
+    {
+      "blanked": "NASA plans second spacewalk after Christmas ______ repairs fall short",
+      "answer": "Eve",
+      "options": [
+        "Shahs",
+        "Eve",
+        "Accuse",
+        "Parents"
+      ]
+    },
+    {
+      "blanked": "Finland Says Object Shot Down By Fighter Jets Was Russian ______ Missile",
+      "answer": "Cruise",
+      "options": [
+        "Ukraine",
+        "King",
+        "Cruise",
+        "Employees"
+      ]
+    },
+    {
+      "blanked": "‘Harry Potter’ Premiere Adds Flashback to Voldemort Killing Harry’s Parents, Ron and ______ Home Lives and More New Scenes",
+      "answer": "Hermiones",
+      "options": [
+        "Khans",
+        "Congress",
+        "Hermiones",
+        "Sindoor"
+      ]
+    },
+    {
+      "blanked": "It’s official, ______ Forge-led consortium confirms it has won Rs 15k cr AMCA project, will form new comp",
+      "answer": "Bharat",
+      "options": [
+        "Operation",
+        "Bharat",
+        "Pradhans",
+        "Dhurandhar"
+      ]
+    },
+    {
+      "blanked": "Coimbatore techie murder: Suspect nabbed in ______",
+      "answer": "Goa",
+      "options": [
+        "Goa",
+        "FIR",
+        "Cancer",
+        "Doomsday"
+      ]
+    },
+    {
+      "blanked": "Naseeruddin Shah's two-finger salute to those seeking apology over ______ remarks",
+      "answer": "Dhurandhar",
+      "options": [
+        "Arjun",
+        "ISS",
+        "Cities",
+        "Dhurandhar"
+      ]
+    },
+    {
+      "blanked": "After 30 wickets in three ODIs, ______ coach has a new demand from bowlers",
       "answer": "India",
       "options": [
-        "Centre",
-        "Hasina",
-        "India",
-        "Potter"
-      ]
-    },
-    {
-      "blanked": "'Bid to eliminate Hindus': ______ Human Rights Watch chief raises alarm over attacks on minorities",
-      "answer": "Bangladesh",
-      "options": [
-        "Dhurandhar",
-        "Bangladesh",
-        "Reviews",
-        "Deliver"
-      ]
-    },
-    {
-      "blanked": "17-year-old beaten, spine broken, shot dead in East ______ on Christmas Eve",
-      "answer": "Delhi",
-      "options": [
-        "Dhurandhar",
-        "Delhi",
-        "Analytics",
-        "Man"
-      ]
-    },
-    {
-      "blanked": "Apple’s apparently final iPhone 20 ______ display design leaks on Christmas",
-      "answer": "Pro",
-      "options": [
-        "Abbavaram",
-        "Home",
-        "Trump",
-        "Pro"
-      ]
-    },
-    {
-      "blanked": "Coimbatore murder: 60 police personnel deployed to trace suspect ______",
-      "answer": "Sanjay",
-      "options": [
-        "2026",
-        "Sanjay",
-        "Vaibhav",
-        "Bilawal"
-      ]
-    },
-    {
-      "blanked": "'Operation Sindoor still ongoing': Bilawal Bhutto warns ______ against divisions",
-      "answer": "Pakistan",
-      "options": [
-        "Abbavaram",
-        "Chinese",
-        "Pakistan",
-        "Moon"
+        "Shahs",
+        "Winner",
+        "December",
+        "India"
       ]
     }
   ]
