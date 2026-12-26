@@ -1,153 +1,153 @@
 {
-  "generatedAt": "2026-12-26T16:45:53.178Z",
+  "generatedAt": "2026-12-26T20:36:49.365Z",
   "source": "Google News (India edition)",
   "headlineCount": 38,
   "headlines": [
-    "Thousands protest in Bangladesh as ousted PM Hasina plans Monday return",
-    "Jammu and Kashmir: Seven killed in avalanche, boulder strike incidents; flight operations suspended at Srinagar airport",
-    "Meghalaya mine blast: How many more before government wakes up, asks Rahul Gandhi",
-    "BJP-SAD win Chandigarh ahead of Punjab polls, AAP faces a rout",
+    "Ousted PM Sheikh Hasina vows to return to Bangladesh amid deadly protests",
+    "Eight killed in avalanches, rockfall in Kashmir, Ladakh",
+    "American couple groomed and recorded explicit videos of children, Jaipur police say",
     "Cops search Coimbatore lake for techie’s severed head as boyfriend held in Goa. TVK govt faces heat",
-    "Bullet train operations, linen theft penalty: Railways to change 37-year-old law",
-    "All flights suspended at Srinagar airport for 2nd consecutive day amid snowfall",
-    "‘Kumbh girl’ Monalisa’s husband Farman arrested by MP police in Keralam",
-    "U.S. national arrested in visa case escapes T.N. police custody, nabbed in Cuddalore district",
-    "US Couple In Jaipur Ran Child Porn Racket, Lured Victims With Money, Chocolates",
-    "US warship spotted off Cuba’s northern coast as Trump weighs military action against island",
-    "Maldives govt backtracks on Christmas ban after massive outrage, says resort festivities to go on",
-    "Chad says 56 soldiers killed in Boko Haram attack",
-    "Russian missile attack kills one in Ukraine after Christmas truce ends",
-    "SpiceJet's Rs 5,500 Crore Revival Plan Amid Financial Allegations",
-    "Skyroot Aerospace to invest ₹400 crore in 295-acre rocket manufacturing campus in Andhra Pradesh",
+    "US Slams Maldives Over Christmas Ban, Warns American Tourists",
+    "At least eight killed in illegal rat-hole mine blast in Meghalaya, several feared trapped; SDRF deployed",
+    "Sukhpal Khaira, Rana Gurjeet, Vijay Inder Singla On Congress' First List Of 51 Candidates For Punjab Polls",
+    "Cyberattack keeps Rajasthan govt websites down for third day, 30 lakh farmers affected",
+    "7 students returning from tea outing in Fortuner crash into divider, 3 women among 4 killed in Bhopal",
+    "CM Omar Abdullah urges people to avoid unnecessary travel amid heavy snowfall, rain in J&K",
+    "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+    "Iraq puts security forces on highest alert nationwide after Kataib Hezbollah threats",
+    "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
+    "20 women killed in Nigeria stampede, day after 19 die in Christmas food rush",
     "Infosys, TCS new H-1B approvals jump in FY26, but registrations plunge over 90%",
     "Beyond Hormuz: Energy beneath our seas and above our fields",
-    "OpenAI GPT-6.3 Astra’s latest trick is playing a vinyl record just by scanning a video of the grooves as the LP spins",
-    "Here's another look at the iPhone 20 Pro's quad-curved front glass",
-    "Is Windows 11 better than ever for PC gamers after 2026's improvements? Let us know how you're feeling as we head into 2027.",
+    "BSE Revises Price Bands For 38 Stocks From Monday; Shalimar Paints, SJ Corporation On The List",
+    "Gold Rate Today December 26: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Other Cities",
+    "Developer plays a vinyl record with an iPhone camera and GPT-6.3 Astra",
+    "Here's another look at the iPhone 20 Pro's quad-curved front glass - GSMArena.com news",
     "Xiaomi's Pro Phone Returns To India After 4 Years; Here's Everything Launching In January 2027",
-    "Shah Rukh Khan’s ‘King’ to Lose Sequence Following Legal Notice, Runtime Also Reduced as Indian Politician Attacks Film",
-    "J.K. Rowling Reveals Her Thoughts on New ‘Harry Potter’ TV Adaptation, Praises Dominic McLaughlin & Paapa Essiedu",
-    "King Day 2 Box Office: Shah Rukh Khan's action thriller collects Rs 44 crore on Christmas Day, nears Rs 100 crore mark"
+    "A Christmas card hacked an iPhone 18 Pro over AirDrop, and Apple's iOS 27.3.1 fix does not stop every att",
+    "Shah Rukh Khan Speaks Out as ‘King’ Loses Sequence Amid Protests, Legal Notices and Indian Politicians’ Attacks",
+    "King Box Office Day 3 Occupancy Report: Shah Rukh Khan Starrer Is Heading For A Very Good Saturday!",
+    "Christmas Box Office: ‘Avengers: Doomsday’ Remains No. 1 as ‘Jumanji 3’ Powers to $25.8 Million Opening Day"
   ],
   "quiz": [
     {
-      "blanked": "NASA Astronaut Shares Mesmerising Video Of Green Aurora Lights Dancing ______ Earth This Christmas",
-      "answer": "Above",
+      "blanked": "Iraq puts security forces on highest alert nationwide after ______ Hezbollah threats",
+      "answer": "Kataib",
       "options": [
-        "Above",
-        "Cuddalore",
-        "Everything",
-        "Cysts"
+        "Jumanji",
+        "India",
+        "Varma",
+        "Kataib"
       ]
     },
     {
-      "blanked": "10 scientific breakthroughs that defined ______",
-      "answer": "2026",
-      "options": [
-        "Pro",
-        "Hormuz",
-        "2026",
-        "Trump"
-      ]
-    },
-    {
-      "blanked": "King ______ 2 Box Office: Shah Rukh Khan's action thriller collects Rs 44 crore on Christmas Day, nears Rs 100 crore mark",
-      "answer": "Day",
-      "options": [
-        "BMI",
-        "Day",
-        "Keralam",
-        "Let"
-      ]
-    },
-    {
-      "blanked": "Trigger finger: ______ this painful condition is more common among women in their 40s and 50s",
-      "answer": "Why",
-      "options": [
-        "Why",
-        "Risk",
-        "Launching",
-        "Keralam"
-      ]
-    },
-    {
-      "blanked": "Walking After Dinner Enhances Digestive Health and Regulates Blood ______ Levels",
-      "answer": "Sugar",
-      "options": [
-        "Porn",
-        "Sugar",
-        "Apollo",
-        "Dominic"
-      ]
-    },
-    {
-      "blanked": "OpenAI GPT-6.3 ______ latest trick is playing a vinyl record just by scanning a video of the grooves as the LP spins",
-      "answer": "Astras",
-      "options": [
-        "Video",
-        "Levels",
-        "Notice",
-        "Astras"
-      ]
-    },
-    {
-      "blanked": "Biliary and ______ Microbiota Linked in Choledochal Cysts",
-      "answer": "Gut",
-      "options": [
-        "Gut",
-        "Years",
-        "English",
-        "Genelia"
-      ]
-    },
-    {
-      "blanked": "All flights suspended at ______ airport for 2nd consecutive day amid snowfall",
-      "answer": "Srinagar",
-      "options": [
-        "Microbiota",
-        "Stats",
-        "Srinagar",
-        "Cuddalore"
-      ]
-    },
-    {
-      "blanked": "‘Looking forward to playing good cricket’: Sri ______ coach admits India dominance, seeks batting consiste",
-      "answer": "Lanka",
-      "options": [
-        "Lights",
-        "Lanka",
-        "2027.",
-        "Anthropic"
-      ]
-    },
-    {
-      "blanked": "Russian missile attack kills one in Ukraine after ______ truce ends",
-      "answer": "Christmas",
+      "blanked": "‘Recovering well’: Tilak ______ gives Ishan Kishan fitness update; says winning games matters more than st",
+      "answer": "Varma",
       "options": [
         "Heres",
-        "Christmas",
-        "Notice",
-        "Anthropic"
+        "Varma",
+        "December",
+        "Launching"
       ]
     },
     {
-      "blanked": "Skyroot Aerospace to invest ______ crore in 295-acre rocket manufacturing campus in Andhra Pradesh",
-      "answer": "400",
+      "blanked": "20 women killed in Nigeria stampede, day after 19 die in ______ food rush",
+      "answer": "Christmas",
       "options": [
-        "90%",
+        "2027",
+        "Paints",
+        "Cities",
+        "Christmas"
+      ]
+    },
+    {
+      "blanked": "At least eight killed in illegal rat-hole mine blast in ______ several feared trapped; SDRF deployed",
+      "answer": "Meghalaya",
+      "options": [
+        "Aurora",
+        "Zelenskyy",
+        "Meghalaya",
+        "27.3.1"
+      ]
+    },
+    {
+      "blanked": "Don't miss the moon, Jupiter and ______ complete a stunning celestial lineup tonight",
+      "answer": "Mars",
+      "options": [
+        "Mars",
+        "Chandigarh",
+        "Protests",
+        "American"
+      ]
+    },
+    {
+      "blanked": "Xiaomi's Pro Phone Returns To India After 4 Years; Here's Everything Launching In ______ 2027",
+      "answer": "January",
+      "options": [
+        "Price",
+        "2026",
+        "January",
+        "ASHARQ"
+      ]
+    },
+    {
+      "blanked": "Beyond ______ Energy beneath our seas and above our fields",
+      "answer": "Hormuz",
+      "options": [
+        "Cooling",
+        "Hormuz",
+        "Avengers",
+        "Risk"
+      ]
+    },
+    {
+      "blanked": "China MERS virus close to ______ camel strain but infection source still unclear",
+      "answer": "Kazakh",
+      "options": [
         "TCS",
-        "400",
-        "Rowling"
+        "Kazakh",
+        "Astronaut",
+        "Mesmerising"
       ]
     },
     {
-      "blanked": "Live Cricket Score, ______ Latest News, Stats & Videos",
-      "answer": "Schedule",
+      "blanked": "1st T20I (N), India Women tour of ______ Africa at Benoni, Dec 26 2026",
+      "answer": "South",
       "options": [
-        "Day",
-        "India",
-        "Ishan",
-        "Schedule"
+        "Today",
+        "Kishan",
+        "Above",
+        "South"
+      ]
+    },
+    {
+      "blanked": "Infosys, TCS new H-1B approvals jump in FY26, but registrations plunge over ______",
+      "answer": "90%",
+      "options": [
+        "Lights",
+        "90%",
+        "Cancer",
+        "Protests"
+      ]
+    },
+    {
+      "blanked": "Cyberattack keeps ______ govt websites down for third day, 30 lakh farmers affected",
+      "answer": "Rajasthan",
+      "options": [
+        "Bands",
+        "Singla",
+        "Rajasthan",
+        "Jaipur"
+      ]
+    },
+    {
+      "blanked": "CM Omar ______ urges people to avoid unnecessary travel amid heavy snowfall, rain in J&K",
+      "answer": "Abdullah",
+      "options": [
+        "First",
+        "Tourists",
+        "AL-AWSAT",
+        "Abdullah"
       ]
     }
   ]
