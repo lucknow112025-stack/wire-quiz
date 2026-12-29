@@ -1,153 +1,153 @@
 {
-  "generatedAt": "2026-12-29T10:52:34.641Z",
+  "generatedAt": "2026-12-29T18:27:51.079Z",
   "source": "Google News (India edition)",
   "headlineCount": 38,
   "headlines": [
-    "Bangladesh slams Sheikh Hasina’s attempt to return, renews extradition demand",
-    "What does the US stand to gain from attacking Cuba?",
-    "Tamil Nadu govt. declares entire State drought-affected",
-    "Truck driver encounter killing: Calcutta High Court stays single-judge order; will examine plea for fresh post mortem",
+    "What did Sheikh Hasina achieve by a failed attempt to return to Bangladesh?",
+    "U.S. attack on Cuba LIVE updates: Kremlin says Trump did not inform Putin of plans to attack Cuba",
+    "‘Protect your own dignity’: Shami hits back at Azam Khan after remark on divorce",
+    "\"We'll Pay Anything, Just Clear The Road\": Hungry Tourists Stranded In Kashmir Snow For 4 Days",
+    "'What is it that Modi fears?' Khera questions govt's reluctance to condemn US over Cuba attack",
     "After ‘gaddar’ row, Samajwadi Party sets a UP alliance condition for Congress",
-    "Massive Snowfall Leaves Sonamarg Cut Off, 157 Tourists Safely Evacuated",
-    "Indian sailor dead after drone attack targets vessel carrying 17 crew near UAE",
-    "Winter Session of Parliament Day 6 LIVE updates: Calling tribals Dimagi Naxal is an insult, says Kharge",
-    "Rahul Gandhi insulted tribals by calling them ‘vanvasi’, says Minister Jual Oram",
-    "Seven killed as ethnic violence flares in India’s Manipur",
-    "Thousands flee Sudan border fighting as Ethiopia tensions rise",
-    "One dead in California gurdwara shooting; police say altercation hours before attack",
-    "Bangladesh eyes Turkish attack helicopters as Air Force prepares to sign defence deal",
-    "Bangladeshi man charged with anal rape arrested by ICE in New York. He surprises officers saying he works",
-    "Sensex rises 400 pts from day’s low, Nifty reclaims 25,400: Positive global cues among key factors...",
-    "Tata Trusts asked to resolve rift by January 15 'or face legal action’ | Business News",
-    "After Axis Bank, Bandhan Bank Reports Cyberattack. Services Hit? Key Details",
-    "SBI digital services restored after overnight outage; shares slip over 1%",
-    "iPhone 20 Pro Bigger Battery, Launch Expected September 2027",
-    "Nothing Phone (4c) brings back the 3.5mm jack and microSD, debuts Nothing OS 4.1c",
-    "Samsung One UI 9.5: photo history and AI verification",
+    "Video: Truck Driver Pulled Out Alive 4 Days After Avalanche In J&K's Minamar",
+    "4 Soldiers Killed As Avalanche Hits Army Post In J&K's Kupwara",
+    "Winter Session of Parliament Day 6 LIVE updates: National Anti-Doping (Amendment) Bill passed in LS to criminalise supply and trafficking of banned Performance-enhancing drugs",
+    "Plea In Supreme Court Seeks Probe Into West Bengal Encounter Killings",
+    "A road crash in northern Nigeria leaves at least 41 people dead and 71 injured",
+    "Trump on chip-export controls; PCE data ahead - what’s moving markets",
+    "Netanyahu refuses to vacate state residence, leaving Israeli PM Eisenkot in hotel",
+    "Finland buys $85 million anti-drone radar system after airspace incursions",
+    "Nine banks hit by cyber attacks in December, digital services and customer data at risk",
+    "End power struggle by January 15 or face action: Ultimatum to Tata Trusts",
+    "Oil Prices Rise as Fresh Tanker Attacks Rock the Strait of Hormuz",
+    "Dutch fund to lead US class action against HDFC Bank over MSRDC payments",
+    "Memory Costs Climb to One-Third of AI Data Center Spend as High DRAM Prices Push NAND Alternatives",
+    "iPhone 20 will be brighter and more colorful thanks to Samsung",
     "Galaxy S27 Ultra's 3x zoom photos tipped to be worse than its predecessor's - GSMArena.com news",
-    "Row over King scene showing burqa-clad woman planting bomb, complaint against SRK",
-    "Ahaan Panday's cousin Ronit Kanuga passes away; Aryan Khan and Bobby Deol attend last rites in Mumbai",
-    "South Movie Releases This Week: Mysaa, Mayan: Chapter 1"
+    "Samsung's Tips app shows off One UI 9.5's text copying and one-tap framing tools before they work",
+    "King Worldwide Box Office Day 5: Becomes Bollywood’s 6th Highest-Grossing Film Of 2026!",
+    "‘King’ trailer removed from Shah Rukh Khan’s social media and Red Chillies’ YouTube",
+    "Kusha Kapila, Swati Sachdeva Trolled After Viral Video Shows Them 'Mocking' Men Serving Water"
   ],
   "quiz": [
     {
-      "blanked": "Tata Trusts asked to resolve rift by January 15 'or face legal action’ | ______ News",
-      "answer": "Business",
+      "blanked": "Mizoram book documents 28 years of ______ response",
+      "answer": "HIVAIDS",
       "options": [
-        "Business",
-        "Positive",
-        "Gods",
-        "Battery"
+        "HIVAIDS",
+        "Office",
+        "Probe",
+        "Film"
       ]
     },
     {
-      "blanked": "Samsung ______ UI 9.5: photo history and AI verification",
-      "answer": "One",
+      "blanked": "Smriti ______ and Shafali Verma gain in end-of-year ICC rankings update",
+      "answer": "Mandhana",
       "options": [
-        "One",
-        "Black",
-        "2026",
-        "Sheikh"
+        "Mandhana",
+        "Samsung",
+        "Station",
+        "HDFC"
       ]
     },
     {
-      "blanked": "Infectious disease expert Ishwar ______ urges India to stay alert about Covid variant",
-      "answer": "Gilada",
+      "blanked": "Astronauts conduct third spacewalk to fix International ______ Station pump",
+      "answer": "Space",
       "options": [
-        "Helps",
-        "9.5",
-        "Gilada",
-        "Chapter"
+        "Holes",
+        "ICC",
+        "Space",
+        "Station"
       ]
     },
     {
-      "blanked": "Mizoram minister calls for coordinated efforts by govt, churches to combat ______",
-      "answer": "HIV",
+      "blanked": "'What is it that Modi fears?' ______ questions govt's reluctance to condemn US over Cuba attack",
+      "answer": "Khera",
       "options": [
-        "Gautam",
-        "Gambhirs",
-        "HIV",
-        "Session"
+        "Anti-Doping",
+        "Vaanam",
+        "Khera",
+        "Shah"
       ]
     },
     {
-      "blanked": "Galaxy S27 ______ 3x zoom photos tipped to be worse than its predecessor's - GSMArena.com news",
-      "answer": "Ultras",
+      "blanked": "Nine banks hit by cyber attacks in ______ digital services and customer data at risk",
+      "answer": "December",
       "options": [
-        "Gautam",
-        "2027",
-        "Leaves",
-        "Ultras"
+        "Anything",
+        "December",
+        "Pulled",
+        "Cuba"
       ]
     },
     {
-      "blanked": "Truck driver encounter killing: ______ High Court stays single-judge order; will examine plea for fresh post mortem",
-      "answer": "Calcutta",
+      "blanked": "iPhone 20 will be brighter and more colorful thanks to ______",
+      "answer": "Samsung",
       "options": [
-        "Could",
-        "Calcutta",
-        "Manage",
-        "Tells"
+        "HDFC",
+        "Kupwara",
+        "Samsung",
+        "First"
       ]
     },
     {
-      "blanked": "Live Cricket ______ Schedule, Latest News, Stats & Videos",
-      "answer": "Score",
+      "blanked": "Winter Session of Parliament Day 6 ______ updates: National Anti-Doping (Amendment) Bill passed in LS to criminalise supply and trafficking of banned Performance-enhancing drugs",
+      "answer": "LIVE",
       "options": [
-        "HIV",
-        "Through",
-        "Score",
-        "Earning"
+        "Highest-Grossing",
+        "Alternatives",
+        "LIVE",
+        "Putin"
       ]
     },
     {
-      "blanked": "'Bethlehem ______ Unit,' 'Mandaadi,' to 'DC': Five South cinema's biggest box office surprises of 2026",
-      "answer": "Kudumba",
+      "blanked": "\"We'll Pay Anything, Just Clear The Road\": ______ Tourists Stranded In Kashmir Snow For 4 Days",
+      "answer": "Hungry",
+      "options": [
+        "Infections",
+        "Highest-Grossing",
+        "Hungry",
+        "Putin"
+      ]
+    },
+    {
+      "blanked": "4 Soldiers Killed As Avalanche Hits Army Post In ______ Kupwara",
+      "answer": "JKs",
       "options": [
         "Early",
-        "Kudumba",
-        "Mandaadi",
-        "Pro"
+        "Center",
+        "DRAM",
+        "JKs"
       ]
     },
     {
-      "blanked": "Winter Session of Parliament Day 6 LIVE updates: Calling tribals Dimagi ______ is an insult, says Kharge",
-      "answer": "Naxal",
+      "blanked": "Plea In Supreme Court Seeks Probe Into West Bengal Encounter ______",
+      "answer": "Killings",
       "options": [
-        "Naxal",
-        "South",
-        "Kharge",
-        "Party"
+        "Device",
+        "YouTube",
+        "Killings",
+        "Pay"
       ]
     },
     {
-      "blanked": "Indian sailor dead after drone attack targets vessel carrying 17 crew near ______",
-      "answer": "UAE",
+      "blanked": "Samsung's ______ app shows off One UI 9.5's text copying and one-tap framing tools before they work",
+      "answer": "Tips",
       "options": [
-        "Hypertension",
-        "India",
-        "Turkish",
-        "UAE"
+        "Tips",
+        "Modi",
+        "Climb",
+        "December"
       ]
     },
     {
-      "blanked": "Ahaan Panday's cousin Ronit ______ passes away; Aryan Khan and Bobby Deol attend last rites in Mumbai",
-      "answer": "Kanuga",
+      "blanked": "Quadrantid meteor shower ______ how to see the peak display",
+      "answer": "2027",
       "options": [
-        "Kharge",
-        "Kanuga",
-        "Movie",
-        "September"
-      ]
-    },
-    {
-      "blanked": "South Movie ______ This Week: Mysaa, Mayan: Chapter 1",
-      "answer": "Releases",
-      "options": [
-        "Releases",
-        "Cant",
-        "International",
-        "Naxal"
+        "Office",
+        "Strategies",
+        "2027",
+        "PCE"
       ]
     }
   ]
