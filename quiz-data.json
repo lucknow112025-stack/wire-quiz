@@ -1,153 +1,153 @@
 {
-  "generatedAt": "2026-12-29T23:52:14.353Z",
+  "generatedAt": "2026-12-30T04:34:14.147Z",
   "source": "Google News (India edition)",
   "headlineCount": 38,
   "headlines": [
-    "What did Sheikh Hasina achieve by a failed attempt to return to Bangladesh?",
-    "U.S. attack on Cuba LIVE updates: Top U.S., Cuban diplomats spar over airstrikes at emergency UN Security Council meeting",
+    "China condemns US strike on Cuba but hails steady ties with Washington",
+    "Israeli intel behind US strikes on Cuba? Iran drone claims put Mar-a-Lago on radar",
+    "Bangladesh ‘summons’ Indian High Commissioner over Hasina’s failed homecoming bid, MEA pushes back",
     "\"We'll Pay Anything, Just Clear The Road\": Hungry Tourists Stranded In Kashmir Snow For 4 Days",
-    "Oil prices dip despite Gulf tanker attacks",
-    "Lok Sabha Speaker Birla rejects Rahul Gandhi’s allegations of mic shutdown, curbs on speaking rights",
-    "From airlifting stranded civilians to dropping supplies: IAF bolsters rescue efforts as avalanches cut off parts of Kashmir, Ladakh | India News",
+    "Watch: Moment when US struck Cuba; Havana gym CCTV captures explosions hitting shipyard",
+    "‘Protect your own dignity’: Shami hits back at Azam Khan after remark on divorce",
+    "Maldives President Muizzu’s aide denied entry into India; MEA says ‘looking into it’",
     "Winter Session of Parliament Day 6 updates: Railway (Amendment) Bill passed in Parliament",
     "Packing a punch: DRDO’s long-range Pinaka hits target at 120km range at Chandipur test range",
-    "Cold Wave Alert: Delhi May Shiver At 5 Degrees Today, Rain Likely On Weekend",
     "Plea In Supreme Court Seeks Probe Into West Bengal Encounter Killings",
-    "Trump Still Weighing Combat Ops In Iran In Next Few Weeks: Axios",
-    "Trump on chip-export controls; PCE data ahead - what’s moving markets",
-    "'We're not fighting': Trump claims US has 'total control' over Hormuz, war in 'final period'",
-    "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-    "Tata Trusts to meet on January 4; Charity Commissioner’s ultimatum likely to dominate discussions",
-    "Google Says Gemini AI Models' Code Stolen. Hacker Used Employee Credential",
-    "Parliamentary panel seeks review of 30% crypto tax, 1% TDS; says India not ready for comprehensive regulation",
-    "UAE-India flights: IndiGo shifts Fujairah, Ras Al Khaimah services to Mumbai's new airport",
-    "iPhone 20 Could Get a More Vivid Display as Apple Approves Samsung's Next-Gen M17 OLED Materials",
-    "One UI 9.5 to get Suggest framing and Multi-select for text in photos - GSMArena.com news",
-    "Galaxy S27 Ultra may not have a 3x camera, and a new leak says 3x shots are a hot mess",
-    "Tech, Media & Telecom Roundup: Market Talk",
+    "Iran Guards Stranded In Thailand As US Blocks Flights, Trump Aide Shares Video",
+    "'Will not be lectured': US defends Cuba strike at UN meet, warns of 'Houthis of Caribbean'",
+    "Two F-16 jets collide on tarmac at US airport, go up in flames. Pilots escape harm",
+    "Trump on Cuba: US patience with Cuban 'dictatorship' is not unlimited",
+    "GIFT Nifty gains today, signals mildly positive start for Sensex, Nifty; crude oil eases, Asian markets...",
+    "Not crypto-regulation ready, safeguards vital: Parliamentary panel",
+    "SpaceX Wants To Build A Satellite Network Around the Moon",
+    "Tata Trusts gets a window to break governance deadlock as Charity Commissioner eases restrictions",
+    "'Please look forward to it': TCL display engineers say the company is finally planning to launch OLED TVs — but it may not be soon",
+    "iPhone 20 Pro and 20 Pro Max Leak - Andro-News",
+    "Samsung Galaxy S27 Ultra trade records point to Sony for its 5x zoom camera - GSMArena.com news",
+    "New video preview shows how One UI 9.5's text extraction upgrades work",
+    "Avengers: Doomsday Box Office Collection Day 14",
     "King Worldwide Box Office Day 5: Becomes Bollywood’s 6th Highest-Grossing Film Of 2026!",
-    "After Durga Puja Sequence, Row Over 'Burqa-Clad Woman Triggering Blast' Scene In Shah Rukh Khan's 'King'",
-    "'Harry Potter' TV series brings record audience to HBO"
+    "'Irandu Vaanam' OTT release: Vishnu Vishal and Mamitha Baiju's film gets massive digital deal"
   ],
   "quiz": [
     {
-      "blanked": "One UI 9.5 to get ______ framing and Multi-select for text in photos - GSMArena.com news",
-      "answer": "Suggest",
+      "blanked": "'Irandu Vaanam' OTT release: Vishnu Vishal and ______ Baiju's film gets massive digital deal",
+      "answer": "Mamitha",
       "options": [
-        "Ladakh",
-        "9.5",
-        "Rahul",
-        "Suggest"
+        "Hungry",
+        "Research",
+        "Khan",
+        "Mamitha"
       ]
     },
     {
-      "blanked": "Galaxy S27 ______ may not have a 3x camera, and a new leak says 3x shots are a hot mess",
-      "answer": "Ultra",
+      "blanked": "Obesity Linked to Increased Risk for Stomach ______",
+      "answer": "Cancer",
       "options": [
-        "India",
-        "Book",
-        "Still",
-        "Ultra"
+        "Facilitate",
+        "Cancer",
+        "Becomes",
+        "Clear"
       ]
     },
     {
-      "blanked": "Tata Trusts to meet on ______ 4; Charity Commissioner’s ultimatum likely to dominate discussions",
-      "answer": "January",
+      "blanked": "iPhone 20 Pro and 20 Pro Max ______ - Andro-News",
+      "answer": "Leak",
       "options": [
-        "January",
-        "Durga",
-        "Hacker",
-        "Vivid"
+        "2026",
+        "Leak",
+        "Vishnu",
+        "Satellite"
       ]
     },
     {
-      "blanked": "Packing a punch: DRDO’s long-range ______ hits target at 120km range at Chandipur test range",
-      "answer": "Pinaka",
+      "blanked": "Trump on ______ US patience with Cuban 'dictatorship' is not unlimited",
+      "answer": "Cuba",
       "options": [
-        "Pinaka",
-        "Score",
-        "Credential",
-        "Life"
+        "Supreme",
+        "Anything",
+        "Flights",
+        "Cuba"
       ]
     },
     {
-      "blanked": "What did ______ Hasina achieve by a failed attempt to return to Bangladesh?",
-      "answer": "Sheikh",
+      "blanked": "Winter Session of Parliament Day 6 updates: ______ (Amendment) Bill passed in Parliament",
+      "answer": "Railway",
       "options": [
-        "Sheikh",
-        "Commissioners",
-        "Ops",
-        "Office"
+        "FIDE",
+        "Iran",
+        "Early",
+        "Railway"
       ]
     },
     {
-      "blanked": "UAE-India flights: IndiGo shifts Fujairah, ______ Al Khaimah services to Mumbai's new airport",
-      "answer": "Ras",
+      "blanked": "World ______ Championship: Pragg beats Carlsen, Erigaisi stays in hunt as Niemann leads",
+      "answer": "Blitz",
       "options": [
-        "Talk",
-        "West",
-        "Ras",
-        "Movie"
+        "Blitz",
+        "Life",
+        "Vishnu",
+        "Kapoors"
       ]
     },
     {
-      "blanked": "Trump Still Weighing Combat Ops In Iran In Next Few Weeks: ______",
-      "answer": "Axios",
+      "blanked": "Watch: Moment when US struck Cuba; ______ gym CCTV captures explosions hitting shipyard",
+      "answer": "Havana",
       "options": [
-        "Vivid",
-        "Search",
-        "Snow",
-        "Axios"
+        "Havana",
+        "Build",
+        "Highest-Grossing",
+        "Videos"
       ]
     },
     {
-      "blanked": "Lok Sabha Speaker Birla rejects Rahul ______ allegations of mic shutdown, curbs on speaking rights",
-      "answer": "Gandhis",
+      "blanked": "President, Vice President and PM congratulate Pranav V on winning FIDE ______ Rapid Championship 2026",
+      "answer": "World",
       "options": [
-        "Gandhis",
-        "Become",
-        "May",
-        "Delhi"
+        "TVs",
+        "World",
+        "Tourists",
+        "Neanderthal"
       ]
     },
     {
-      "blanked": "U.S. attack on Cuba LIVE updates: Top U.S., ______ diplomats spar over airstrikes at emergency UN Security Council meeting",
-      "answer": "Cuban",
+      "blanked": "New video preview shows how ______ UI 9.5's text extraction upgrades work",
+      "answer": "One",
       "options": [
-        "News",
-        "Cuban",
-        "30%",
-        "Pinaka"
+        "One",
+        "Pranav",
+        "Life",
+        "Pay"
       ]
     },
     {
-      "blanked": "'We're not fighting': Trump claims US has 'total control' over ______ war in 'final period'",
-      "answer": "Hormuz",
+      "blanked": "Avengers: Doomsday Box Office ______ Day 14",
+      "answer": "Collection",
       "options": [
-        "Snow",
-        "ISS",
-        "Bangladesh",
-        "Hormuz"
+        "Cricket",
+        "Leak",
+        "Collection",
+        "Sony"
       ]
     },
     {
-      "blanked": "Winter Session of Parliament Day 6 updates: Railway (Amendment) Bill passed in ______",
-      "answer": "Parliament",
+      "blanked": "Not crypto-regulation ready, safeguards vital: ______ panel",
+      "answer": "Parliamentary",
       "options": [
-        "News",
-        "Avengers",
-        "Parliament",
-        "Session"
+        "Niece",
+        "Parliamentary",
+        "Gives",
+        "Indian"
       ]
     },
     {
-      "blanked": "'Harry Potter' TV series brings record audience to ______",
-      "answer": "HBO",
+      "blanked": "Israeli intel behind US strikes on Cuba? ______ drone claims put Mar-a-Lago on radar",
+      "answer": "Iran",
       "options": [
-        "HBO",
-        "Weekend",
-        "Gandhis",
-        "Today"
+        "Iran",
+        "Gives",
+        "Wants",
+        "News"
       ]
     }
   ]
