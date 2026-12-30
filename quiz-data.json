@@ -1,153 +1,153 @@
 {
-  "generatedAt": "2026-12-30T12:16:56.416Z",
+  "generatedAt": "2026-12-30T19:48:00.416Z",
   "source": "Google News (India edition)",
   "headlineCount": 38,
   "headlines": [
-    "Uttar Pradesh Assembly polls 2027: SP chief meets Congress leadership",
-    "Third-year BTech student from Andhra found dead inside JNU's Barak Hostel",
-    "China sought to mend India ties, but post-Pahalgam Pakistan backing hurt efforts: Pentagon report | India News",
-    "Parliament Winter Session Day 7 updates: Parliament adjourned sine die, ending the shortest Winter Session",
-    "flydubai Co-Pilot To Face Trial In UAE For Attempted Murder, Hijacking",
-    "India says Bangladesh’s ousted PM Hasina wants to return voluntarily",
-    "Students of Chutia community barge into Assam Congress Headquarters, vandalise chairs over 'derogatory' remarks",
-    "Tamil Nadu moves Supreme Court against Madras High Court order scrapping BC quota for Christian communities, converts",
-    "Bills introduced in parliament for protection of app icons, graphical user interface, GI",
-    "Mallikarjun Kharge's 'Hinduism Doesn't Respect Women' Remark Triggers Row, BJP Slams",
+    "Parliament adjourns after one of its shortest winter sessions",
+    "China said it wanted improved India ties, then backed Pak in Op Sindoor: US",
+    "8th Pay Commission: Why Budget 2027 May Bring No Salary Hike News",
+    "Army, Air Force intensify rescue operations in avalanche-hit Ladakh's Minamarg",
+    "Andhra student found murdered in JNU hostel room; no weapon recovered, police probe circumstances",
+    "From US, UK to new horizons: How 2026 reshaped the Indian dream of going abroad",
+    "Centre constitutes delimitation commission; CEC Gyanesh Kumar to serve as ex officio member",
+    "No More Toll Plaza Stops? Nitin Gadkari Announces Big Highway Plan",
+    "Heavy snow, avalanches hit Himachal, Uttarakhand; 326 roads shut, tourists stranded",
+    "Two Killed as CNG Cylinder Explodes While Filling Gas at Pump in Gujarat’s Chhotaudepur",
     "U.S. President Donald Trump says Rubio having ‘extremely good talks’ with Cuba",
-    "‘US will never seek permission to defend itself, never apologise for using force’: Trump on Cuba strikes",
-    "Russian attacks on Ukraine kill at least one, trap miners underground",
-    "U.S. eases some restrictions on flights over Cuba but flight disruptions persist",
-    "Smarter than humans, 100,000 robots, job automation: Microsoft executive's 15 AI predictions for 2027",
-    "Yes Bank board approves ₹53,180 crore SMBC capital infusion; Open offer price at ₹22.1 apiece",
-    "Nifty eyes 30,000; Sensex may cross 1,00,000 milestone in 2027: Analysts",
-    "Hackers steal Rs 3.63 crore from Jio Payments Bank: What happened and is your money safe?",
-    "The iPhone 18, 18e and Air 2 are rumored to launch in early March - GSMArena.com news",
-    "'Momentum's a funny thing': Nortje finds rhythm as South Africa find their edge",
-    "iPhone 20 Pro and 20 Pro Max Leak - Andro-News",
-    "Realme 17 Ultra tipped to go on sale January 26; Realme 17 and C200x 5G reportedly launching soon",
-    "'Done And Dusted': Dhanush's Brother Selvaraghavan Announces Divorce From 2nd Wife Gitanjali Raman After 15 Years",
-    "Suchitra Krishnamoorthi-Shekhar Kapur's Daughter Calls Them A 'Terrible Match' After Divorce, Reveals She Put Mother On Bumble",
-    "Arijit Singh gets stuck in traffic; rides scooty to Goa concert: ‘It's your love that made it possible’ –"
+    "Russia and Ukraine begin prisoner swap, escalate attacks before ceasefire",
+    "\"Muslim In US, Not In Pak\": Ahmadi Man To Trump About Religious Persecution",
+    "Ex Israel PM Netanyahu delays exit from official residence, Eisenkot stays in hotel",
+    "Sumitomo Mitsui to Take Control of India’s Yes Bank",
+    "Tata Trusts row: Charity commissioner seeks full records of Neville Tata's appointment as trustee",
+    "Gold loan stress shifts to bigger-ticket borrowers; share of loans above Rs 5 lakh more than doubles: RBI",
+    "Deadline to disclose foreign assets extended to January 31. What you should know",
+    "Transcript: What next for tech in 2027?",
+    "What a Year Writing About AI Taught Becca Caddy About Being Human",
+    "Report: Samsung will unveil the Galaxy S27 series on February 17 - GSMArena.com news",
+    "Apple iPhone 18e May Boast Key Camera Upgrade, Closing Gap With iPhone 18",
+    "King Crosses 400 Crore Worldwide, Extends Shah Rukh Khan's Dream Run as It Heads Towards 500 Crore Mark",
+    "Irandu Vaanam vs Premalu - Two Remarkable Box Office Journeys for Mamitha Baiju",
+    "Dune to show in China after premiere cancelled over Dalai Lama row"
   ],
   "quiz": [
     {
-      "blanked": "The iPhone 18, 18e and ______ 2 are rumored to launch in early March - GSMArena.com news",
-      "answer": "Air",
+      "blanked": "King Crosses 400 Crore Worldwide, Extends Shah Rukh ______ Dream Run as It Heads Towards 500 Crore Mark",
+      "answer": "Khans",
       "options": [
-        "Nadu",
-        "Air",
-        "Black",
-        "News"
+        "Across",
+        "Mark",
+        "Khans",
+        "Commission"
       ]
     },
     {
-      "blanked": "Hackers steal Rs 3.63 crore from Jio ______ Bank: What happened and is your money safe?",
-      "answer": "Payments",
+      "blanked": "Army, Air Force intensify rescue operations in avalanche-hit ______ Minamarg",
+      "answer": "Ladakhs",
       "options": [
-        "Kapurs",
-        "Payments",
-        "Selvaraghavan",
-        "Hole"
+        "RBI",
+        "31.",
+        "Linked",
+        "Ladakhs"
       ]
     },
     {
-      "blanked": "Realme 17 Ultra tipped to go on sale January 26; ______ 17 and C200x 5G reportedly launching soon",
-      "answer": "Realme",
+      "blanked": "No More Toll ______ Stops? Nitin Gadkari Announces Big Highway Plan",
+      "answer": "Plaza",
       "options": [
-        "Put",
-        "Congress",
-        "Realme",
-        "Cuba"
+        "Gap",
+        "Plaza",
+        "Across",
+        "Milder"
       ]
     },
     {
-      "blanked": "'News to me' - Smith quashes retirement rumours but unsure about ______ return",
-      "answer": "MCG",
+      "blanked": "Live Cricket Score, Schedule, Latest News, ______ & Videos",
+      "answer": "Stats",
       "options": [
-        "Bank",
-        "Dusted",
-        "MCG",
-        "BTech"
+        "Baiju",
+        "Stats",
+        "31.",
+        "Hai"
       ]
     },
     {
-      "blanked": "Vaibhav Sooryavanshi storms into T20I top 15 with 27-place leap as ______ Sharma, Shubman Gill retain N",
-      "answer": "Abhishek",
+      "blanked": "\"Muslim In US, Not In Pak\": Ahmadi ______ To Trump About Religious Persecution",
+      "answer": "Man",
       "options": [
-        "Abhishek",
-        "Gill",
-        "India",
-        "Calls"
+        "Indias",
+        "Stats",
+        "Man",
+        "Ukraine"
       ]
     },
     {
-      "blanked": "Yes Bank board approves ₹53,180 crore SMBC capital infusion; ______ offer price at ₹22.1 apiece",
-      "answer": "Open",
+      "blanked": "From US, UK to new horizons: ______ 2026 reshaped the Indian dream of going abroad",
+      "answer": "How",
       "options": [
-        "Open",
-        "Oncology",
-        "Announces",
-        "Giant"
+        "Taught",
+        "Nitin",
+        "How",
+        "Crore"
       ]
     },
     {
-      "blanked": "Tamil ______ moves Supreme Court against Madras High Court order scrapping BC quota for Christian communities, converts",
-      "answer": "Nadu",
+      "blanked": "Apple iPhone 18e May Boast Key Camera Upgrade, ______ Gap With iPhone 18",
+      "answer": "Closing",
       "options": [
-        "Stay",
-        "Donald",
-        "Payments",
-        "Nadu"
-      ]
-    },
-    {
-      "blanked": "'Momentum's a funny thing': Nortje finds rhythm as ______ Africa find their edge",
-      "answer": "South",
-      "options": [
-        "January",
-        "JNUs",
-        "Irandu",
-        "South"
-      ]
-    },
-    {
-      "blanked": "Third-year BTech student from Andhra found dead inside JNU's ______ Hostel",
-      "answer": "Barak",
-      "options": [
-        "Max",
-        "Barak",
-        "Pakistan",
-        "Pro"
-      ]
-    },
-    {
-      "blanked": "Uttar ______ Assembly polls 2027: SP chief meets Congress leadership",
-      "answer": "Pradesh",
-      "options": [
-        "Pradesh",
-        "30000",
-        "Burrow",
-        "Divorce"
-      ]
-    },
-    {
-      "blanked": "Top 10 Tamil films of 2026: ‘Dorothy,’ ‘Baththa,’ ‘Irandu ______ and more",
-      "answer": "Vaanam",
-      "options": [
+        "Closing",
+        "Videos",
         "Vaanam",
-        "Hinduism",
-        "Pro",
-        "Hijacking"
+        "Score"
       ]
     },
     {
-      "blanked": "Students of Chutia community barge into Assam Congress ______ vandalise chairs over 'derogatory' remarks",
-      "answer": "Headquarters",
+      "blanked": "Black Holes Could Burrow ______ The Bellies of Giant Stars And Form 'Black Hole Stars'",
+      "answer": "Into",
       "options": [
-        "Fibrillation",
-        "Shubman",
-        "Kuwait",
-        "Headquarters"
+        "Into",
+        "Expand",
+        "Year",
+        "Being"
+      ]
+    },
+    {
+      "blanked": "Antiviral Response Linked to Milder Asthma ______ in Children",
+      "answer": "Attacks",
+      "options": [
+        "Charity",
+        "Cuba",
+        "Milder",
+        "Attacks"
+      ]
+    },
+    {
+      "blanked": "Dune to show in ______ after premiere cancelled over Dalai Lama row",
+      "answer": "China",
+      "options": [
+        "Indian",
+        "Children",
+        "China",
+        "Key"
+      ]
+    },
+    {
+      "blanked": "Report: ______ will unveil the Galaxy S27 series on February 17 - GSMArena.com news",
+      "answer": "Samsung",
+      "options": [
+        "Samsung",
+        "Neville",
+        "Big",
+        "Precision"
+      ]
+    },
+    {
+      "blanked": "Life on ______ could be hiding just millimeters beneath the surface",
+      "answer": "Mars",
+      "options": [
+        "Mars",
+        "Being",
+        "Worldwide",
+        "Lama"
       ]
     }
   ]
