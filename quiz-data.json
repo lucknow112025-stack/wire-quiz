@@ -1,153 +1,153 @@
 {
-  "generatedAt": "2026-12-31T00:48:36.087Z",
+  "generatedAt": "2026-12-31T07:37:02.630Z",
   "source": "Google News (India edition)",
   "headlineCount": 38,
   "headlines": [
-    "Delimitation Commission Formed: Led By Ex-Top Court Judge SC Sharma, Poll Body Chief Gyanesh Kumar A Member",
-    "China’s support to Pakistan, Yarlung Tsangpo dam undercut efforts to improve ties with India: U.S. report",
-    "Madurai Central Prison riot: Prisoners leave three jail staff injured",
-    "Army, Air Force intensify rescue operations in avalanche-hit Ladakh's Minamarg",
-    "Trump's Phuket trap: How Iran army personnel were left 'stranded' at airport",
+    "JNU hostel murder: Roommate arrested; confesses to killing Andhra student with dumbbells after month of fights",
+    "Centre Appoints Ex-SC Judge Satish Chandra Sharma As Chairperson Of Delimitation Commission",
+    "'Patience is not unlimited': Trump claims US holding 'extremely good' talks with Cuba after Havana strike",
+    "‘A joke’: Congress leaders dismiss Samajwadi Party’s offer of 44 seats for UP polls",
+    "Maldives President Cries 'Foreign Meddling' After Row Over Aide's Entry In India",
+    "Tamil Nadu declares 30 districts severely drought-hit; eight moderately affected",
+    "\"Was After Duty Hours\": Mysuru Cop Suspended For Singing Hanuman Song In Uniform",
+    "Mohammed Shami's estranged wife seeks to contest election against him in UP: ‘Wherever you go, my shadow will follow’ | India News",
+    "Declare Indian High Commissioner Trivedi persona non grata: Nahid Islam to govt",
     "Icy New Year Ahead: Cold Wave Conditions To Persist Across North India, Fog Alert Issued",
-    "JNU BTech student from Andhra found dead in hostel room, police probe murder",
-    "Rythu Bharosa Funds For 71 Lakh Farmers On Feb 8: CM Revanth",
-    "What did Sheikh Hasina achieve by a failed attempt to return to Bangladesh?",
-    "‘Parliament discussion exposed lies’: PM Modi slams Opposition over ‘tribal’ debate",
-    "Anthropic finds out SpaceX was using Claude to train Grok: A complaint to SpaceX leaders, access cut at T",
-    "U.S. President Donald Trump says Rubio having ‘extremely good talks’ with Cuba",
-    "What Comes Next for Cuba After the U.S. Strikes on Havana",
-    "Russia and Ukraine begin prisoner swap, escalate attacks before ceasefire",
-    "Sumitomo Mitsui to Take Control of India’s Yes Bank",
-    "Tata Trusts row: Charity commissioner seeks full records of Neville Tata's appointment as trustee",
-    "Stock Market Highlights, Dec 30: Sensex ends 635 pts down at 81,546, Nifty closes at 25,078; BSE, Shriram Finance lose most",
-    "The worst hacks, breaches, and cyberattacks of 2026",
-    "Transcript: What next for tech in 2027?",
-    "Report: Samsung will unveil the Galaxy S27 series on February 17 - GSMArena.com news",
-    "iPhone 18e may be the first Apple's 'e' lineup model to get Camera Control button",
+    "Pak Prez opposes Munir's plan to split Sindh, says cut my hand but won't sign",
+    "UAE orders trial of flydubai co-pilot for attempted murder and hijacking",
+    "Key points from North Korean leader Kim Jong Un's year-end policy speech",
+    "World in 2026: A year of fire, fury, fall and freeze",
+    "Stock market outlook today, Dec 31: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Taiwan cues",
+    "Japan's SMBC set to invest up to $5.7 billion in India's Yes Bank in record cross-border deal",
+    "US to Impose 15% Tariff on Refined Copper Imports Jan. 1",
+    "Trump signs law to keep Chinese cars off US roads for at least 15 years",
+    "AI New Year's Resolutions For 2027: ChatGPT, Claude And Gemini",
+    "The iPhone 18, 18e and Air 2 are rumored to launch in early March - GSMArena.com news",
+    "Samsung reportedly sets February 17 for Galaxy S27 Unpacked, with four phones expected",
     "Apple's titanium iPhone 20 Pro special edition could shrink a bit - GSMArena.com news",
-    "Tamil sleeper hit Irandu Vaanam outearns Bollywood star vehicle King at the box office despite having fewer shows | Hindustan Times",
-    "King Crosses 400 Crore Worldwide, Extends Shah Rukh Khan's Dream Run as It Heads Towards 500 Crore Mark",
-    "Dune to show in China after premiere cancelled over Dalai Lama row"
+    "Neetu Kapoor, Humayun Saeed enjoy Rahat Fateh Ali Khan performance in Dubai: ‘Sublime’",
+    "Kusha Kapila seeks time to apologise over 'paani pairon pe' joke at panel",
+    "'I'm proud of my decision': Karan Johar reveals why he refused to cut Kangana Ranaut's nepotism remark fr"
   ],
   "quiz": [
     {
-      "blanked": "Report: ______ will unveil the Galaxy S27 series on February 17 - GSMArena.com news",
-      "answer": "Samsung",
+      "blanked": "Centre Appoints Ex-SC Judge Satish ______ Sharma As Chairperson Of Delimitation Commission",
+      "answer": "Chandra",
       "options": [
-        "Samsung",
-        "Yarlung",
-        "Precision",
-        "Score"
+        "Chandra",
+        "Arsenal",
+        "Air",
+        "Trivedi"
       ]
     },
     {
-      "blanked": "Tamil sleeper hit Irandu ______ outearns Bollywood star vehicle King at the box office despite having fewer shows | Hindustan Times",
-      "answer": "Vaanam",
+      "blanked": "'I'm proud of my decision': Karan Johar reveals why he refused to cut Kangana ______ nepotism remark fr",
+      "answer": "Ranauts",
       "options": [
-        "Judge",
+        "Ranauts",
+        "Havana",
+        "Munirs",
+        "Pro"
+      ]
+    },
+    {
+      "blanked": "Life on ______ could be hiding just millimeters beneath the surface",
+      "answer": "Mars",
+      "options": [
+        "Every",
         "Vaanam",
-        "Galaxy",
-        "Paris"
-      ]
-    },
-    {
-      "blanked": "Army, Air Force intensify rescue operations in avalanche-hit Ladakh's ______",
-      "answer": "Minamarg",
-      "options": [
-        "Strikes",
-        "Donald",
-        "Minamarg",
-        "Conditions"
-      ]
-    },
-    {
-      "blanked": "King Crosses 400 ______ Worldwide, Extends Shah Rukh Khan's Dream Run as It Heads Towards 500 Crore Mark",
-      "answer": "Crore",
-      "options": [
-        "Market",
-        "Crore",
-        "Developments",
-        "Body"
-      ]
-    },
-    {
-      "blanked": "iPhone 18e may be the first Apple's 'e' lineup model to get Camera ______ button",
-      "answer": "Control",
-      "options": [
-        "Control",
-        "Oncology",
         "Mars",
-        "Sensex"
+        "President"
       ]
     },
     {
-      "blanked": "U.S. President Donald Trump says Rubio having ‘extremely good talks’ with ______",
-      "answer": "Cuba",
+      "blanked": "Neetu Kapoor, Humayun Saeed enjoy Rahat Fateh Ali Khan performance in Dubai: ______",
+      "answer": "Sublime",
       "options": [
-        "Ladakhs",
-        "Cuba",
-        "Gyanesh",
-        "Strategies"
+        "Uniform",
+        "Sublime",
+        "Device",
+        "Congress"
       ]
     },
     {
-      "blanked": "Svetlana Nikic: 10 ______ Oncology Developments That Defined 2026",
-      "answer": "Precision",
-      "options": [
-        "Precision",
-        "Minamarg",
-        "Videos",
-        "Strategies"
-      ]
-    },
-    {
-      "blanked": "The worst hacks, breaches, and cyberattacks of ______",
-      "answer": "2026",
-      "options": [
-        "Poll",
-        "2026",
-        "Prisoners",
-        "Precision"
-      ]
-    },
-    {
-      "blanked": "Icy New Year Ahead: Cold Wave Conditions To ______ Across North India, Fog Alert Issued",
-      "answer": "Persist",
-      "options": [
-        "Persist",
-        "Next",
-        "Paris",
-        "Health"
-      ]
-    },
-    {
-      "blanked": "Trump's Phuket trap: ______ Iran army personnel were left 'stranded' at airport",
-      "answer": "How",
-      "options": [
-        "Sheikh",
-        "How",
-        "Tatas",
-        "Score"
-      ]
-    },
-    {
-      "blanked": "Dune to show in ______ after premiere cancelled over Dalai Lama row",
-      "answer": "China",
-      "options": [
-        "Heads",
-        "China",
-        "King",
-        "Times"
-      ]
-    },
-    {
-      "blanked": "World Blitz Chess Championship: No medal for ______ as Magnus Carlsen extends his own record with 10th title",
+      "blanked": "Mohammed Shami's estranged wife seeks to contest election against him in UP: ‘Wherever you go, my shadow will follow’ | ______ News",
       "answer": "India",
       "options": [
-        "Should",
-        "Cosmic",
+        "Ranauts",
+        "High",
         "India",
-        "Extends"
+        "Men"
+      ]
+    },
+    {
+      "blanked": "Every Eclipse In ______ — Including The ‘Eclipse Of The Century’",
+      "answer": "2027",
+      "options": [
+        "March",
+        "King",
+        "2027",
+        "Championships"
+      ]
+    },
+    {
+      "blanked": "Kusha ______ seeks time to apologise over 'paani pairon pe' joke at panel",
+      "answer": "Kapila",
+      "options": [
+        "2026",
+        "Kapila",
+        "Hanuman",
+        "Judge"
+      ]
+    },
+    {
+      "blanked": "Samsung reportedly sets February 17 for ______ S27 Unpacked, with four phones expected",
+      "answer": "Galaxy",
+      "options": [
+        "Galaxy",
+        "Delimitation",
+        "Response",
+        "Nahid"
+      ]
+    },
+    {
+      "blanked": "Icy New Year Ahead: Cold Wave Conditions To Persist Across ______ India, Fog Alert Issued",
+      "answer": "North",
+      "options": [
+        "Bollywood",
+        "Refined",
+        "Essential",
+        "North"
+      ]
+    },
+    {
+      "blanked": "Tamil ______ declares 30 districts severely drought-hit; eight moderately affected",
+      "answer": "Nadu",
+      "options": [
+        "Nadu",
+        "Singing",
+        "Claude",
+        "Hindustan"
+      ]
+    },
+    {
+      "blanked": "Japan's ______ set to invest up to $5.7 billion in India's Yes Bank in record cross-border deal",
+      "answer": "SMBC",
+      "options": [
+        "Health",
+        "SMBC",
+        "Chess",
+        "Kapila"
+      ]
+    },
+    {
+      "blanked": "Tamil sleeper hit Irandu Vaanam outearns Bollywood star vehicle King at box office despite fewer shows | Hindustan ______",
+      "answer": "Times",
+      "options": [
+        "Demand",
+        "Times",
+        "Years",
+        "Tariff"
       ]
     }
   ]
