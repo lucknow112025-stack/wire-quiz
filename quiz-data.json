@@ -1,153 +1,153 @@
 {
-  "generatedAt": "2026-12-30T19:48:00.416Z",
+  "generatedAt": "2026-12-31T00:48:36.087Z",
   "source": "Google News (India edition)",
   "headlineCount": 38,
   "headlines": [
-    "Parliament adjourns after one of its shortest winter sessions",
-    "China said it wanted improved India ties, then backed Pak in Op Sindoor: US",
-    "8th Pay Commission: Why Budget 2027 May Bring No Salary Hike News",
+    "Delimitation Commission Formed: Led By Ex-Top Court Judge SC Sharma, Poll Body Chief Gyanesh Kumar A Member",
+    "China’s support to Pakistan, Yarlung Tsangpo dam undercut efforts to improve ties with India: U.S. report",
+    "Madurai Central Prison riot: Prisoners leave three jail staff injured",
     "Army, Air Force intensify rescue operations in avalanche-hit Ladakh's Minamarg",
-    "Andhra student found murdered in JNU hostel room; no weapon recovered, police probe circumstances",
-    "From US, UK to new horizons: How 2026 reshaped the Indian dream of going abroad",
-    "Centre constitutes delimitation commission; CEC Gyanesh Kumar to serve as ex officio member",
-    "No More Toll Plaza Stops? Nitin Gadkari Announces Big Highway Plan",
-    "Heavy snow, avalanches hit Himachal, Uttarakhand; 326 roads shut, tourists stranded",
-    "Two Killed as CNG Cylinder Explodes While Filling Gas at Pump in Gujarat’s Chhotaudepur",
+    "Trump's Phuket trap: How Iran army personnel were left 'stranded' at airport",
+    "Icy New Year Ahead: Cold Wave Conditions To Persist Across North India, Fog Alert Issued",
+    "JNU BTech student from Andhra found dead in hostel room, police probe murder",
+    "Rythu Bharosa Funds For 71 Lakh Farmers On Feb 8: CM Revanth",
+    "What did Sheikh Hasina achieve by a failed attempt to return to Bangladesh?",
+    "‘Parliament discussion exposed lies’: PM Modi slams Opposition over ‘tribal’ debate",
+    "Anthropic finds out SpaceX was using Claude to train Grok: A complaint to SpaceX leaders, access cut at T",
     "U.S. President Donald Trump says Rubio having ‘extremely good talks’ with Cuba",
+    "What Comes Next for Cuba After the U.S. Strikes on Havana",
     "Russia and Ukraine begin prisoner swap, escalate attacks before ceasefire",
-    "\"Muslim In US, Not In Pak\": Ahmadi Man To Trump About Religious Persecution",
-    "Ex Israel PM Netanyahu delays exit from official residence, Eisenkot stays in hotel",
     "Sumitomo Mitsui to Take Control of India’s Yes Bank",
     "Tata Trusts row: Charity commissioner seeks full records of Neville Tata's appointment as trustee",
-    "Gold loan stress shifts to bigger-ticket borrowers; share of loans above Rs 5 lakh more than doubles: RBI",
-    "Deadline to disclose foreign assets extended to January 31. What you should know",
+    "Stock Market Highlights, Dec 30: Sensex ends 635 pts down at 81,546, Nifty closes at 25,078; BSE, Shriram Finance lose most",
+    "The worst hacks, breaches, and cyberattacks of 2026",
     "Transcript: What next for tech in 2027?",
-    "What a Year Writing About AI Taught Becca Caddy About Being Human",
     "Report: Samsung will unveil the Galaxy S27 series on February 17 - GSMArena.com news",
-    "Apple iPhone 18e May Boast Key Camera Upgrade, Closing Gap With iPhone 18",
+    "iPhone 18e may be the first Apple's 'e' lineup model to get Camera Control button",
+    "Apple's titanium iPhone 20 Pro special edition could shrink a bit - GSMArena.com news",
+    "Tamil sleeper hit Irandu Vaanam outearns Bollywood star vehicle King at the box office despite having fewer shows | Hindustan Times",
     "King Crosses 400 Crore Worldwide, Extends Shah Rukh Khan's Dream Run as It Heads Towards 500 Crore Mark",
-    "Irandu Vaanam vs Premalu - Two Remarkable Box Office Journeys for Mamitha Baiju",
     "Dune to show in China after premiere cancelled over Dalai Lama row"
   ],
   "quiz": [
     {
-      "blanked": "King Crosses 400 Crore Worldwide, Extends Shah Rukh ______ Dream Run as It Heads Towards 500 Crore Mark",
-      "answer": "Khans",
+      "blanked": "Report: ______ will unveil the Galaxy S27 series on February 17 - GSMArena.com news",
+      "answer": "Samsung",
       "options": [
-        "Across",
-        "Mark",
-        "Khans",
-        "Commission"
-      ]
-    },
-    {
-      "blanked": "Army, Air Force intensify rescue operations in avalanche-hit ______ Minamarg",
-      "answer": "Ladakhs",
-      "options": [
-        "RBI",
-        "31.",
-        "Linked",
-        "Ladakhs"
-      ]
-    },
-    {
-      "blanked": "No More Toll ______ Stops? Nitin Gadkari Announces Big Highway Plan",
-      "answer": "Plaza",
-      "options": [
-        "Gap",
-        "Plaza",
-        "Across",
-        "Milder"
-      ]
-    },
-    {
-      "blanked": "Live Cricket Score, Schedule, Latest News, ______ & Videos",
-      "answer": "Stats",
-      "options": [
-        "Baiju",
-        "Stats",
-        "31.",
-        "Hai"
-      ]
-    },
-    {
-      "blanked": "\"Muslim In US, Not In Pak\": Ahmadi ______ To Trump About Religious Persecution",
-      "answer": "Man",
-      "options": [
-        "Indias",
-        "Stats",
-        "Man",
-        "Ukraine"
-      ]
-    },
-    {
-      "blanked": "From US, UK to new horizons: ______ 2026 reshaped the Indian dream of going abroad",
-      "answer": "How",
-      "options": [
-        "Taught",
-        "Nitin",
-        "How",
-        "Crore"
-      ]
-    },
-    {
-      "blanked": "Apple iPhone 18e May Boast Key Camera Upgrade, ______ Gap With iPhone 18",
-      "answer": "Closing",
-      "options": [
-        "Closing",
-        "Videos",
-        "Vaanam",
+        "Samsung",
+        "Yarlung",
+        "Precision",
         "Score"
       ]
     },
     {
-      "blanked": "Black Holes Could Burrow ______ The Bellies of Giant Stars And Form 'Black Hole Stars'",
-      "answer": "Into",
+      "blanked": "Tamil sleeper hit Irandu ______ outearns Bollywood star vehicle King at the box office despite having fewer shows | Hindustan Times",
+      "answer": "Vaanam",
       "options": [
-        "Into",
-        "Expand",
-        "Year",
-        "Being"
+        "Judge",
+        "Vaanam",
+        "Galaxy",
+        "Paris"
       ]
     },
     {
-      "blanked": "Antiviral Response Linked to Milder Asthma ______ in Children",
-      "answer": "Attacks",
+      "blanked": "Army, Air Force intensify rescue operations in avalanche-hit Ladakh's ______",
+      "answer": "Minamarg",
       "options": [
-        "Charity",
+        "Strikes",
+        "Donald",
+        "Minamarg",
+        "Conditions"
+      ]
+    },
+    {
+      "blanked": "King Crosses 400 ______ Worldwide, Extends Shah Rukh Khan's Dream Run as It Heads Towards 500 Crore Mark",
+      "answer": "Crore",
+      "options": [
+        "Market",
+        "Crore",
+        "Developments",
+        "Body"
+      ]
+    },
+    {
+      "blanked": "iPhone 18e may be the first Apple's 'e' lineup model to get Camera ______ button",
+      "answer": "Control",
+      "options": [
+        "Control",
+        "Oncology",
+        "Mars",
+        "Sensex"
+      ]
+    },
+    {
+      "blanked": "U.S. President Donald Trump says Rubio having ‘extremely good talks’ with ______",
+      "answer": "Cuba",
+      "options": [
+        "Ladakhs",
         "Cuba",
-        "Milder",
-        "Attacks"
+        "Gyanesh",
+        "Strategies"
+      ]
+    },
+    {
+      "blanked": "Svetlana Nikic: 10 ______ Oncology Developments That Defined 2026",
+      "answer": "Precision",
+      "options": [
+        "Precision",
+        "Minamarg",
+        "Videos",
+        "Strategies"
+      ]
+    },
+    {
+      "blanked": "The worst hacks, breaches, and cyberattacks of ______",
+      "answer": "2026",
+      "options": [
+        "Poll",
+        "2026",
+        "Prisoners",
+        "Precision"
+      ]
+    },
+    {
+      "blanked": "Icy New Year Ahead: Cold Wave Conditions To ______ Across North India, Fog Alert Issued",
+      "answer": "Persist",
+      "options": [
+        "Persist",
+        "Next",
+        "Paris",
+        "Health"
+      ]
+    },
+    {
+      "blanked": "Trump's Phuket trap: ______ Iran army personnel were left 'stranded' at airport",
+      "answer": "How",
+      "options": [
+        "Sheikh",
+        "How",
+        "Tatas",
+        "Score"
       ]
     },
     {
       "blanked": "Dune to show in ______ after premiere cancelled over Dalai Lama row",
       "answer": "China",
       "options": [
-        "Indian",
-        "Children",
+        "Heads",
         "China",
-        "Key"
+        "King",
+        "Times"
       ]
     },
     {
-      "blanked": "Report: ______ will unveil the Galaxy S27 series on February 17 - GSMArena.com news",
-      "answer": "Samsung",
+      "blanked": "World Blitz Chess Championship: No medal for ______ as Magnus Carlsen extends his own record with 10th title",
+      "answer": "India",
       "options": [
-        "Samsung",
-        "Neville",
-        "Big",
-        "Precision"
-      ]
-    },
-    {
-      "blanked": "Life on ______ could be hiding just millimeters beneath the surface",
-      "answer": "Mars",
-      "options": [
-        "Mars",
-        "Being",
-        "Worldwide",
-        "Lama"
+        "Should",
+        "Cosmic",
+        "India",
+        "Extends"
       ]
     }
   ]
