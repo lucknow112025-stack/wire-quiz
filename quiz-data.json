@@ -1,153 +1,153 @@
 {
-  "generatedAt": "2027-01-01T09:42:48.787Z",
+  "generatedAt": "2027-01-01T22:54:49.866Z",
   "source": "Google News (India edition)",
   "headlineCount": 38,
   "headlines": [
-    "J&K avalanche LIVE updates: Army airlifts 75 people from avalanche-hit Gurez sector; 107 rescued",
-    "Oil prices spike after reports Trump considering new strikes on Iran",
-    "New Year celebrations LIVE: India rings in 2027 as PM Modi wishes everyone a happy and successful life",
-    "China's nuclear stockpile stalls in 600s, Pentagon questions 2030 target",
-    "Out With Family, Indian Man Drowns At Melbourne Beach. Relatives Seek Help",
-    "World welcomes 2027 with fireworks and hopes for peace",
-    "India, Pakistan to swap nuclear info today: Inside the 36-yr old tradition",
-    "You've added years to her life: Anupam Kher thanks PM Modi as he meets his mother",
-    "Two Indian seafarers missing after projectile strikes oil tanker near Strait of Hormuz",
-    "IAF mobilises helicopters across avalanche-hit Kashmir and Ladakh as Gurez toll mounts - videos",
-    "‘Surrender? Never’: Cuba president defies Trump after US strikes, claims ‘pots and pans’ factory hit",
-    "China vows countermeasures over US law banning Chinese cars",
-    "Bangladesh PM Tarique Rahman sends New Year gifts to PM Modi, 5 other SAARC leaders",
-    "Pakistan: Dozens killed as Baloch rebels target army post",
-    "Market Pulse: Key triggers to watch before the January 1 trading session",
-    "GST collections surge 24% to Rs 2.16 lakh crore in December",
-    "Nifty at 30,000, Sensex at 1 lakh: D-Street sets sights on new highs in 2027",
-    "ICICI Bank latest to face digital outage; disruption affects bank’s mobile app, internet banking services",
+    "Deep snow hampers rescue efforts in avalanche-hit Kashmir region",
+    "Ties with India will be reset this year, says Bangladesh PM in New Year wish to PM Modi",
+    "Rahul Gandhi’s tough line on allies raises Ekla Chalo question but the party’s poll performance calls for caution",
+    "How Iran survived Khamenei’s killing: Inside secret Plan 110 and Strait of Hormuz order",
+    "Indian-origin nurse stabbed to death at Canada hospital",
+    "\"Not In People's Interest\": Ex-Maldives President Slams Muizzu's India Remarks",
+    "\"Congress only safe, secure party\": Estranged wife of Mohd Shami-Hasin Jahan ready to take him on in UP polls",
+    "Mumbai-Ahmedabad bullet train project first stretch to be opened for public in 2027 second half",
+    "'44 Seats Not Acceptable': Congress' Rajendra Gautam Throws 'Self-Respect' Jibe At Samajwadi Party",
+    "Rs 40,000 if SP wins: Akhilesh Yadav's big poll promise to women, poor UP families",
+    "Russia, Ukraine accuse each other of thousands of New Year truce violations",
+    "Israeli attacks kill 20 Palestinians in deadly start to new year in Gaza",
+    "Iran ‘loaded, locked’ as Trump reportedly mulls new strikes",
+    "Trump Bombed Cuba Over \"Powerful\" Weapons. They Cost Rs 6,000 On Amazon",
+    "RBI to issue ₹10 and ₹20 denomination notes with enhanced security features",
+    "After petrol and ATF, govt cuts windfall tax on diesel exports to zero from January 1",
+    "Gross GST collections grew 24% to ₹2.16 lakh crore in December",
+    "FIIs and DIIs begin 2027 as net sellers for Indian equities",
     "Hackers race to weaponise recently discovered iOS vulnerabilities, researchers say",
-    "Apple iPhone 18 appears in new renders with redesigned rear panel and unchanged Dynamic Island",
-    "New report points to a 10% Galaxy S27 price hike across the lineup - GSMArena.com news",
-    "iPhone attack code sat on 2,000+ websites, including Roll Call, ReconX says",
-    "Mysaa Box Office Collection Day 1",
-    "'Spirit' pre-teaser: Prabhas and Triptii Dimri turn up the heat with romantic midnight glimpse of Sandeep",
-    "Irandu Vaanam box office collection day 7: Vishnu Vishal and Mamitha Baiju's film races past ₹56 crore, surpasses Youth, Blast's lifetime haul | Hindustan Times"
+    "Galaxy S27 Ultra and Galaxy S27 Pro dummy units show off Samsung's new design - GSMArena.com news",
+    "STLA 2.64SPLOPENV - Euronext Markets: Real-time Stock Market Data | live",
+    "Secondhand electronics marketplaces boomed in 2026 as device prices soared",
+    "Jumanji: Open World North America Box Office: Set To Surpass The Marvels' Entire Run In Just 7 Days",
+    "Salman Khan’s New Year photo with Iulia Vantur sparks fresh romance rumours",
+    "Mahhi Vij Cries Inconsolably After Father's Death, Ex-Husband Jay Bhanushali Consoles Her"
   ],
   "quiz": [
     {
-      "blanked": "Mysaa Box Office ______ Day 1",
-      "answer": "Collection",
+      "blanked": "We ______ Water the Roots of the Tree of Knowledge",
+      "answer": "Must",
       "options": [
-        "Videos",
+        "Iulia",
+        "Shami-Hasin",
+        "Party",
+        "Must"
+      ]
+    },
+    {
+      "blanked": "STLA 2.64SPLOPENV - ______ Markets: Real-time Stock Market Data | live",
+      "answer": "Euronext",
+      "options": [
+        "Entire",
+        "Euronext",
+        "Must",
+        "Consoles"
+      ]
+    },
+    {
+      "blanked": "Indian-origin nurse stabbed to death at ______ hospital",
+      "answer": "Canada",
+      "options": [
+        "Increased",
+        "Canada",
+        "Acceptable",
+        "Iulia"
+      ]
+    },
+    {
+      "blanked": "Matheesha Pathirana returns to Sri ______ squad for NZ T20Is",
+      "answer": "Lanka",
+      "options": [
+        "Peoples",
+        "Lanka",
         "Collection",
-        "Pulse",
-        "Test"
+        "Kashmir"
       ]
     },
     {
-      "blanked": "The first major meteor shower of the year peaks this weekend. ______ a shooting star to welcome in the new year",
-      "answer": "Spot",
+      "blanked": "Mysaa ______ Office Collection Day 1",
+      "answer": "Box",
       "options": [
-        "Commerce",
-        "Spot",
-        "Highlights",
-        "ISS"
+        "Lanka",
+        "Vij",
+        "6000",
+        "Box"
       ]
     },
     {
-      "blanked": "‘Surrender? Never’: Cuba president defies ______ after US strikes, claims ‘pots and pans’ factory hit",
+      "blanked": "Iran ‘loaded, locked’ as ______ reportedly mulls new strikes",
       "answer": "Trump",
       "options": [
-        "24%",
-        "Imaging",
-        "Man",
-        "Trump"
+        "Trump",
+        "Chalo",
+        "Akhilesh",
+        "Powerful"
       ]
     },
     {
-      "blanked": "World welcomes ______ with fireworks and hopes for peace",
-      "answer": "2027",
+      "blanked": "After petrol and ATF, govt cuts windfall tax on diesel exports to zero from ______ 1",
+      "answer": "January",
       "options": [
-        "Blasts",
-        "Model",
-        "30000",
-        "2027"
+        "Plan",
+        "What",
+        "ATF",
+        "January"
       ]
     },
     {
-      "blanked": "The State of Menopause in Review for 2026: The Claims, the ______ and the Consequences",
-      "answer": "Commerce",
+      "blanked": "WHO says household contact of MERS patient in ______ tests positive",
+      "answer": "China",
       "options": [
-        "Commerce",
-        "Vishal",
-        "News",
-        "World"
+        "2027",
+        "Linked",
+        "Just",
+        "China"
       ]
     },
     {
-      "blanked": "Ignoring constipation could invite bigger health problems: Dr Pratik ______",
-      "answer": "Tibdewal",
+      "blanked": "Astronaut's Space Selfie During ISS ______ Repair",
+      "answer": "Pump",
       "options": [
-        "Tibdewal",
-        "Review",
-        "Baijus",
-        "Stars"
+        "Market",
+        "Gautam",
+        "Ex-Maldives",
+        "Pump"
       ]
     },
     {
-      "blanked": "iPhone attack code sat on ______ websites, including Roll Call, ReconX says",
-      "answer": "2000",
+      "blanked": "Scientists released a natural scent into Australia's Great ______ Reef and filmed a wild crown-of-thorns",
+      "answer": "Barrier",
       "options": [
-        "2000",
-        "10%",
-        "Iran",
-        "Dynamic"
+        "Just",
+        "Barrier",
+        "Rajendra",
+        "You"
       ]
     },
     {
-      "blanked": "New report points to a ______ Galaxy S27 price hike across the lineup - GSMArena.com news",
-      "answer": "10%",
+      "blanked": "Sports Ministry calls ______ franchises for January 13 meeting in Delhi",
+      "answer": "IPL",
       "options": [
+        "ATF",
+        "Start",
+        "IPL",
+        "Set"
+      ]
+    },
+    {
+      "blanked": "Galaxy S27 ______ and Galaxy S27 Pro dummy units show off Samsung's new design - GSMArena.com news",
+      "answer": "Ultra",
+      "options": [
+        "Mohammed",
+        "Ultra",
         "Indian",
-        "Highlights",
-        "10%",
-        "Ladakh"
-      ]
-    },
-    {
-      "blanked": "J&K avalanche LIVE updates: Army airlifts 75 people from avalanche-hit Gurez sector; ______ rescued",
-      "answer": "107",
-      "options": [
-        "Year",
-        "107",
-        "Highlights",
-        "Cricket"
-      ]
-    },
-    {
-      "blanked": "You've added years to her life: Anupam Kher thanks PM ______ as he meets his mother",
-      "answer": "Modi",
-      "options": [
-        "Pratik",
-        "Chinese",
-        "Modi",
-        "Hormuz"
-      ]
-    },
-    {
-      "blanked": "Ben Stokes Approves PSL Financial Model, Has ______ Message For Pakistan Stars",
-      "answer": "Clear",
-      "options": [
-        "Family",
-        "Clear",
-        "Videos",
-        "News"
-      ]
-    },
-    {
-      "blanked": "China's nuclear stockpile stalls in 600s, Pentagon questions ______ target",
-      "answer": "2030",
-      "options": [
-        "2026",
-        "Stats",
-        "2030",
-        "Never"
+        "Canada"
       ]
     }
   ]
